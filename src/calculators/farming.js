@@ -1,0 +1,95 @@
+import {
+  BATTLES_PER_REFRESH,
+  MAX_STARS,
+  NODE_DROP_RATE,
+  SHARDS_TO_7_STARS,
+  STAR_SHARD_TOTALS,
+} from '../constants.js';
+import { isWholeNumber } from './input.js';
+
+/**
+ * @typedef {object} FarmingUnit
+ * @property {string} name
+ * @property {'character' | 'ship'} combatType
+ * @property {string[]} locations
+ * @property {number} nodes                 energy nodes the unit drops from
+ * @property {number} shardsPerDrop         shards per successful node drop
+ * @property {number} shipmentShardsPerDay  shards a day from store shipments
+ */
+
+/**
+ * @typedef {object} FarmingResult
+ * @property {'done' | 'unfarmable' | 'ok'} status
+ *   done: already at 7 stars. unfarmable: no node and no shipment source, so no day count.
+ * @property {number} shardsNeeded
+ * @property {number} battlesPerDay
+ * @property {number} nodeShardsPerDay
+ * @property {number} shipmentShardsPerDay
+ * @property {number} shardsPerDay
+ * @property {number | null} days  null when status is 'unfarmable'
+ * @property {string[]} notes
+ */
+
+/**
+ * Shards still needed for 7 stars.
+ *
+ * @param {number | null} stars   current star level, 0-7
+ * @param {number | null} shards  shards collected toward the next star (blank = 0)
+ * @returns {number | null} null when the star level is missing or invalid
+ */
+export function shardsRemaining(stars, shards) {
+  if (!isWholeNumber(stars) || stars > MAX_STARS) return null;
+  const extra = shards ?? 0;
+  if (!isWholeNumber(extra)) return null;
+  return Math.max(0, SHARDS_TO_7_STARS - STAR_SHARD_TOTALS[stars] - extra);
+}
+
+/**
+ * Node attempts per day: one free set plus one set per refresh.
+ *
+ * @param {number | null} refreshes  blank = 0
+ * @returns {number | null}
+ */
+export function battlesPerDay(refreshes) {
+  const count = refreshes ?? 0;
+  if (!isWholeNumber(count)) return null;
+  return BATTLES_PER_REFRESH * (1 + count);
+}
+
+/**
+ * Days to farm a unit to 7 stars.
+ *
+ * @param {object} input
+ * @param {FarmingUnit | null | undefined} input.unit
+ * @param {number | null} input.stars
+ * @param {number | null} input.shards
+ * @param {number | null} input.refreshes
+ * @returns {FarmingResult | null} null means "no result yet" (missing or invalid input)
+ */
+export function calculateFarming({ unit, stars, shards, refreshes }) {
+  if (!unit) return null;
+  const shardsNeeded = shardsRemaining(stars, shards);
+  const battles = battlesPerDay(refreshes);
+  if (shardsNeeded === null || battles === null) return null;
+
+  const nodeShardsPerDay = unit.nodes * battles * NODE_DROP_RATE * unit.shardsPerDrop;
+  const shipmentShardsPerDay = unit.shipmentShardsPerDay;
+  const shardsPerDay = nodeShardsPerDay + shipmentShardsPerDay;
+
+  const notes = [];
+  if (unit.nodes === 0) notes.push('This unit is not accessible through energy nodes.');
+  else if (unit.shardsPerDrop === 1) notes.push('Unit not accelerated (only drops 1 shard).');
+
+  const result = {
+    shardsNeeded,
+    battlesPerDay: battles,
+    nodeShardsPerDay,
+    shipmentShardsPerDay,
+    shardsPerDay,
+    notes,
+  };
+
+  if (shardsNeeded === 0) return { ...result, status: 'done', days: 0 };
+  if (!(shardsPerDay > 0)) return { ...result, status: 'unfarmable', days: null };
+  return { ...result, status: 'ok', days: shardsNeeded / shardsPerDay };
+}
