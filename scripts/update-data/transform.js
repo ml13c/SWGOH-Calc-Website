@@ -20,11 +20,13 @@ export const CREDITS_ID = 'GRIND';
 
 /**
  * Build a key -> text map from a Comlink localization response.
- * Handles both shapes we've seen:
+ * Accepts:
  *   - a map of file name -> file text, with lines like "UNIT_VADER_NAME|Darth Vader"
- *     (Comlink /localization with unzip: true, English bundle)
+ *     (Comlink /localization with unzip: true, English bundle, per the Comlink docs)
  *   - an already-parsed key -> text map (the swgoh-utils/gamedata dump)
- * TODO(verify): the first shape is from the Comlink docs; confirm on the first Action run.
+ * The first real Comlink run (December 2026) gave every unit and material the same
+ * English name as the dump, so the Comlink response is read correctly. The update
+ * script's log now names the shape it received (see describeLocalizationShape).
  *
  * @param {Record<string, unknown>} response
  * @returns {Map<string, string>}

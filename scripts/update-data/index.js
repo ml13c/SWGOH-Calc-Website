@@ -10,7 +10,7 @@
 import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { metaSchema, relicsSchema, unitsSchema } from '../../src/data/schemas.js';
-import { checkRelics, checkUnits, farmingCoverage } from './checks.js';
+import { checkRelics, checkUnits, farmingCoverage, namesMovedToAnotherUnit } from './checks.js';
 import { comlinkSource, gamedataDirSource } from './sources.js';
 import { buildRelicCosts, buildUnits } from './transform.js';
 
@@ -34,8 +34,9 @@ function schemaErrors(file, schema, data) {
 }
 
 /** Markdown for the GitHub Actions job summary (also printed to the console). */
-function summaryMarkdown({ sourceLabel, version, errors, written, units, relics, coverage }) {
+function summaryMarkdown({ sourceLabel, version, notes, errors, written, units, relics, coverage, moved }) {
   const lines = [`## Monthly data update`, '', `Source: ${sourceLabel}, game data version \`${version}\``, ''];
+  if (notes.length) lines.push(...notes.map((note) => `- ${note}`), '');
   if (errors.length) {
     lines.push('### ❌ Aborted: nothing was written', '', ...errors.map((error) => `- ${error}`), '');
     return lines.join('\n');
@@ -60,6 +61,10 @@ function summaryMarkdown({ sourceLabel, version, errors, written, units, relics,
     coverage.farmingWithoutUnit.map((unit) => `${unit.name} — \`${unit.key}\``),
   );
   list('Units with a location flagged as outdated', coverage.outdated.map((unit) => unit.name));
+  list(
+    'Names now used by a different unit (move the farming.json entry to the renamed unit)',
+    moved.map((unit) => `${unit.name} — \`${unit.key}\` was ${unit.previousBaseId}, now ${unit.baseId}`),
+  );
   return lines.join('\n');
 }
 
@@ -71,7 +76,7 @@ async function main() {
   const comlinkUrl = process.env.COMLINK_URL || 'http://localhost:3000';
   const sourceLabel = gamedataDir ? 'swgoh-utils/gamedata' : 'comlink';
   console.log(gamedataDir ? `Reading game data from ${gamedataDir}` : `Fetching game data from Comlink at ${comlinkUrl}`);
-  const { version, gameData, texts } = gamedataDir ? gamedataDirSource(gamedataDir) : await comlinkSource(comlinkUrl);
+  const { version, gameData, texts, notes } = gamedataDir ? gamedataDirSource(gamedataDir) : await comlinkSource(comlinkUrl);
 
   const previousUnits = readJson('units.json');
   const previousRelics = readJson('relics.json');
@@ -123,11 +128,13 @@ async function main() {
   const summary = summaryMarkdown({
     sourceLabel,
     version,
+    notes,
     errors,
     written,
     units,
     relics: relicsFile,
     coverage: farming ? farmingCoverage(units, farming) : { missingFarming: [], farmingWithoutUnit: [], outdated: [] },
+    moved: namesMovedToAnotherUnit(units, previousUnits?.units ?? null),
   });
   console.log(`\n${summary}`);
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`);

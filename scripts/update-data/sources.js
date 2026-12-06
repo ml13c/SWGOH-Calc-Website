@@ -66,9 +66,32 @@ export async function comlinkSource(baseUrl) {
     unzip: true,
   });
 
-  // TODO(verify): Comlink returns the collections at the top level; accept a `data` wrapper too.
+  // Verified by the first real run (December 2026): it parsed both responses and produced
+  // exactly the same units and relic costs as the swgoh-utils/gamedata dump. The run log
+  // didn't record which accepted shape Comlink sent, so `notes` now says, and we still
+  // accept both: collections at the top level, or under `data`.
   const collections = data.units ? data : (data.data ?? {});
-  return { version, gameData: pick(collections), texts: parseLocalization(localization) };
+  return {
+    version,
+    gameData: pick(collections),
+    texts: parseLocalization(localization),
+    notes: [`Comlink /data: ${describeDataShape(data)}`, `Comlink /localization: ${describeLocalizationShape(localization)}`],
+  };
+}
+
+/** @param {object} data Comlink /data response */
+export function describeDataShape(data) {
+  if (Array.isArray(data?.units)) return 'collections at the top level';
+  if (Array.isArray(data?.data?.units)) return 'collections under "data"';
+  return `unexpected shape (keys: ${Object.keys(data ?? {}).slice(0, 5).join(', ') || 'none'})`;
+}
+
+/** @param {object} localization Comlink /localization response */
+export function describeLocalizationShape(localization) {
+  const fileName = Object.keys(localization ?? {}).find((name) => /ENG_US/i.test(name));
+  if (!fileName) return `flat key -> text map (${Object.keys(localization ?? {}).length} keys)`;
+  const value = localization[fileName];
+  return typeof value === 'string' ? `"${fileName}" as KEY|value text` : `"${fileName}" as a key -> text map`;
 }
 
 /** @param {string} dir folder containing files from swgoh-utils/gamedata */
@@ -93,6 +116,7 @@ export function gamedataDirSource(dir) {
       table: unwrap('table.json'),
     }),
     texts: parseLocalization({ 'Loc_ENG_US.txt': unwrap('Loc_ENG_US.txt.json') }),
+    notes: [],
   };
 }
 

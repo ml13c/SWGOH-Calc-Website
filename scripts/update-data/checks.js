@@ -69,3 +69,21 @@ export function farmingCoverage(units, farming) {
       .map(([key, unit]) => ({ key, name: unit.name })),
   };
 }
+
+/**
+ * Keys whose name now belongs to a different game unit. This happens when the game
+ * renames a unit and gives its old name to a new one: "Ahsoka Tano" became "Ahsoka Tano
+ * (Snips)" and the Galactic Legend took "Ahsoka Tano". farming.json is keyed by name, so
+ * its entry silently starts describing the wrong unit. Not fatal: listed in the summary.
+ *
+ * @param {{ key: string, baseId: string, name: string }[]} units
+ * @param {{ key: string, baseId: string }[] | null} previousUnits
+ * @returns {{ key: string, name: string, previousBaseId: string, baseId: string }[]}
+ */
+export function namesMovedToAnotherUnit(units, previousUnits) {
+  if (!previousUnits) return [];
+  const previous = new Map(previousUnits.map((unit) => [unit.key, unit.baseId]));
+  return units
+    .filter((unit) => previous.has(unit.key) && previous.get(unit.key) !== unit.baseId)
+    .map((unit) => ({ key: unit.key, name: unit.name, previousBaseId: previous.get(unit.key), baseId: unit.baseId }));
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { checkRelics, checkUnits, farmingCoverage } from './checks.js';
+import { checkRelics, checkUnits, farmingCoverage, namesMovedToAnotherUnit } from './checks.js';
 
 const makeUnits = (count) =>
   Array.from({ length: count }, (_, i) => ({ key: `unit-${i}`, baseId: `UNIT${i}`, name: `Unit ${i}`, combatType: 'character' }));
@@ -37,6 +37,23 @@ describe('checkRelics', () => {
   it('fails if the max relic level goes down', () => {
     expect(checkRelics({ levels: levels(10) }, { levels: levels(9) })).toEqual([]);
     expect(checkRelics({ levels: levels(9) }, { levels: levels(10) })).toEqual(['max relic level dropped from 10 to 9']);
+  });
+});
+
+describe('namesMovedToAnotherUnit', () => {
+  // Real case: the game renamed AHSOKATANO to "Ahsoka Tano (Snips)" and gave "Ahsoka Tano"
+  // to the Galactic Legend, GLAHSOKATANO.
+  it('lists keys whose name now belongs to a different game unit', () => {
+    const before = [{ key: 'ahsoka-tano', baseId: 'AHSOKATANO', name: 'Ahsoka Tano' }];
+    const after = [
+      { key: 'ahsoka-tano', baseId: 'GLAHSOKATANO', name: 'Ahsoka Tano' },
+      { key: 'ahsoka-tano-snips', baseId: 'AHSOKATANO', name: 'Ahsoka Tano (Snips)' },
+    ];
+    expect(namesMovedToAnotherUnit(after, before)).toEqual([
+      { key: 'ahsoka-tano', name: 'Ahsoka Tano', previousBaseId: 'AHSOKATANO', baseId: 'GLAHSOKATANO' },
+    ]);
+    expect(namesMovedToAnotherUnit(after, after)).toEqual([]);
+    expect(namesMovedToAnotherUnit(after, null)).toEqual([]);
   });
 });
 
