@@ -1,0 +1,325 @@
+{
+  "source": "Migrated from the 2023 site (legacy/index.js).",
+  "checked": "2023-11-27",
+  "dailyCrystals": 95,
+  "fleetArena": [
+    {
+      "fromRank": 1,
+      "toRank": 1,
+      "crystals": 400
+    },
+    {
+      "fromRank": 2,
+      "toRank": 2,
+      "crystals": 375
+    },
+    {
+      "fromRank": 3,
+      "toRank": 3,
+      "crystals": 350
+    },
+    {
+      "fromRank": 4,
+      "toRank": 4,
+      "crystals": 325
+    },
+    {
+      "fromRank": 5,
+      "toRank": 5,
+      "crystals": 300
+    },
+    {
+      "fromRank": 6,
+      "toRank": 10,
+      "crystals": 200
+    },
+    {
+      "fromRank": 11,
+      "toRank": 20,
+      "crystals": 100
+    },
+    {
+      "fromRank": 21,
+      "toRank": 50,
+      "crystals": 50
+    }
+  ],
+  "territoryBattle": {
+    "name": "Rise of the Empire",
+    "maxStars": 55,
+    "crystalsByStars": {
+      "1": 250,
+      "2": 275,
+      "3": 300,
+      "4": 325,
+      "5": 350,
+      "6": 375,
+      "7": 400,
+      "8": 425,
+      "9": 450,
+      "10": 475,
+      "11": 500,
+      "12": 525,
+      "13": 550,
+      "14": 575,
+      "15": 600,
+      "16": 625,
+      "17": 650,
+      "18": 675,
+      "19": 700,
+      "20": 725,
+      "21": 750,
+      "22": 775,
+      "23": 800,
+      "24": 825,
+      "25": 850,
+      "26": 875,
+      "27": 900,
+      "28": 925,
+      "29": 950,
+      "30": 975,
+      "31": 1000,
+      "32": 1025,
+      "33": 1050,
+      "34": 1075,
+      "35": 1100,
+      "36": 1125,
+      "37": 1150,
+      "38": 1175,
+      "39": 1200,
+      "40": 1225,
+      "41": 1250,
+      "42": 1275,
+      "43": 1300,
+      "44": 1325,
+      "45": 1350,
+      "46": 1375,
+      "47": 1400,
+      "48": 1425,
+      "49": 1450,
+      "50": 1475,
+      "51": 1500,
+      "52": 1525,
+      "53": 1550,
+      "54": 1575,
+      "55": 1600
+    }
+  },
+  "gacWeekly": [
+    {
+      "fromRank": 1,
+      "toRank": 1,
+      "crystals": 750,
+      "wins": 3,
+      "losses": 0
+    },
+    {
+      "fromRank": 2,
+      "toRank": 4,
+      "crystals": 500,
+      "wins": 2,
+      "losses": 1
+    },
+    {
+      "fromRank": 5,
+      "toRank": 7,
+      "crystals": 250,
+      "wins": 1,
+      "losses": 2
+    },
+    {
+      "fromRank": 8,
+      "toRank": 8,
+      "crystals": 100,
+      "wins": 0,
+      "losses": 3
+    }
+  ],
+  "gacLeagues": {
+    "Kyber": [
+      {
+        "division": 1,
+        "daily": 260,
+        "roundWin": 350,
+        "roundLoss": 900,
+        "championship": 125
+      },
+      {
+        "division": 2,
+        "daily": 240,
+        "roundWin": 350,
+        "roundLoss": 825,
+        "championship": 125
+      },
+      {
+        "division": 3,
+        "daily": 220,
+        "roundWin": 350,
+        "roundLoss": 750,
+        "championship": 125
+      },
+      {
+        "division": 4,
+        "daily": 200,
+        "roundWin": 350,
+        "roundLoss": 675,
+        "championship": 125
+      },
+      {
+        "division": 5,
+        "daily": 180,
+        "roundWin": 350,
+        "roundLoss": 600,
+        "championship": 125
+      }
+    ],
+    "Aurodium": [
+      {
+        "division": 1,
+        "daily": 170,
+        "roundWin": 350,
+        "roundLoss": 550,
+        "championship": 125
+      },
+      {
+        "division": 2,
+        "daily": 160,
+        "roundWin": 350,
+        "roundLoss": 510,
+        "championship": 125
+      },
+      {
+        "division": 3,
+        "daily": 150,
+        "roundWin": 350,
+        "roundLoss": 470,
+        "championship": 125
+      },
+      {
+        "division": 4,
+        "daily": 140,
+        "roundWin": 350,
+        "roundLoss": 430,
+        "championship": 125
+      },
+      {
+        "division": 5,
+        "daily": 130,
+        "roundWin": 350,
+        "roundLoss": 390,
+        "championship": 125
+      }
+    ],
+    "Chromium": [
+      {
+        "division": 1,
+        "daily": 125,
+        "roundWin": 350,
+        "roundLoss": 350,
+        "championship": 125
+      },
+      {
+        "division": 2,
+        "daily": 120,
+        "roundWin": 350,
+        "roundLoss": 320,
+        "championship": 125
+      },
+      {
+        "division": 3,
+        "daily": 115,
+        "roundWin": 350,
+        "roundLoss": 290,
+        "championship": 125
+      },
+      {
+        "division": 4,
+        "daily": 110,
+        "roundWin": 350,
+        "roundLoss": 260,
+        "championship": 125
+      },
+      {
+        "division": 5,
+        "daily": 105,
+        "roundWin": 350,
+        "roundLoss": 230,
+        "championship": 125
+      }
+    ],
+    "Bronzium": [
+      {
+        "division": 1,
+        "daily": 100,
+        "roundWin": 350,
+        "roundLoss": 200,
+        "championship": 125
+      },
+      {
+        "division": 2,
+        "daily": 95,
+        "roundWin": 350,
+        "roundLoss": 180,
+        "championship": 125
+      },
+      {
+        "division": 3,
+        "daily": 90,
+        "roundWin": 350,
+        "roundLoss": 160,
+        "championship": 125
+      },
+      {
+        "division": 4,
+        "daily": 85,
+        "roundWin": 350,
+        "roundLoss": 140,
+        "championship": 125
+      },
+      {
+        "division": 5,
+        "daily": 80,
+        "roundWin": 350,
+        "roundLoss": 120,
+        "championship": 125
+      }
+    ],
+    "Carbonite": [
+      {
+        "division": 1,
+        "daily": 75,
+        "roundWin": 350,
+        "roundLoss": 110,
+        "championship": 125
+      },
+      {
+        "division": 2,
+        "daily": 70,
+        "roundWin": 350,
+        "roundLoss": 100,
+        "championship": 125
+      },
+      {
+        "division": 3,
+        "daily": 65,
+        "roundWin": 350,
+        "roundLoss": 90,
+        "championship": 125
+      },
+      {
+        "division": 4,
+        "daily": 60,
+        "roundWin": 350,
+        "roundLoss": 80,
+        "championship": 125
+      },
+      {
+        "division": 5,
+        "daily": 55,
+        "roundWin": 350,
+        "roundLoss": 70,
+        "championship": 125
+      }
+    ]
+  }
+}

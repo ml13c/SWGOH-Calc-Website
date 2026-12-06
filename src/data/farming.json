@@ -1,0 +1,3476 @@
+{
+  "source": "Migrated from the 2023 site (legacy/index.js), originally compiled by hand from swgoh.gg unit pages.",
+  "checked": "2023-11-27",
+  "keyFormat": "name-slug",
+  "units": {
+    "0-0-0": {
+      "name": "0-0-0",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 2-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "50r-t": {
+      "name": "50R-T",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 3-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "aayla-secura": {
+      "name": "Aayla Secura",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 5-B",
+        "Fanatical Devotion",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "admiral-ackbar": {
+      "name": "Admiral Ackbar",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Guild Events Store",
+        "Rebel Roundup",
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "admiral-piett": {
+      "name": "Admiral Piett",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 6-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "admiral-raddus": {
+      "name": "Admiral Raddus",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 4-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "admiral-trench": {
+      "name": "Admiral Trench",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Conquest Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "ahsoka-tano": {
+      "name": "Ahsoka Tano",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles Store",
+        "Fleet Arena Store",
+        "Light Side Battles: 1-B (Hard)",
+        "Places of Power"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "ahsoka-tano-fulcrum": {
+      "name": "Ahsoka Tano (Fulcrum)",
+      "combatType": "character",
+      "locations": [
+        "Fanatical Devotion",
+        "Fleet Arena Store",
+        "Galactic Bounties II"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "ahsoka-tano-s-jedi-starfighter": {
+      "name": "Ahsoka Tano's Jedi Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "amilyn-holdo": {
+      "name": "Amilyn Holdo",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 7-C (Hard)",
+        "Galactic Bounties II"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "anakin-s-eta-2-starfighter": {
+      "name": "Anakin's Eta-2 Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 1-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "arc-trooper": {
+      "name": "ARC Trooper",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 5-G"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "asajj-ventress": {
+      "name": "Asajj Ventress",
+      "combatType": "character",
+      "locations": [
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "aurra-sing": {
+      "name": "Aurra Sing",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 7-C"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "b-28-extinction-class-bomber": {
+      "name": "B-28 Extinction-class Bomber",
+      "combatType": "ship",
+      "locations": [
+        "Light Side Battles: 6-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "b1-battle-droid": {
+      "name": "B1 Battle Droid",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 5-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "b2-super-battle-droid": {
+      "name": "B2 Super Battle Droid",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 6-D",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "barriss-offee": {
+      "name": "Barriss Offee",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Dark Side Battles: 5-C (Hard)",
+        "Fanatical Devotion",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "bastila-shan": {
+      "name": "Bastila Shan",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 5-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "bastila-shan-fallen": {
+      "name": "Bastila Shan (Fallen)",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 7-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "baze-malbus": {
+      "name": "Baze Malbus",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 9-C (Hard)",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "bb-8": {
+      "name": "BB-8",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Pieces and Plans"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "ben-solo": {
+      "name": "Ben Solo",
+      "combatType": "character",
+      "locations": [
+        "Conquest Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "biggs-darklighter": {
+      "name": "Biggs Darklighter",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles: 3-G",
+        "Fleet Arena Store",
+        "Galactic War Store",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "biggs-darklighter-s-x-wing": {
+      "name": "Biggs Darklighter's X-wing",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "bistan": {
+      "name": "Bistan",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles Store",
+        "Fleet Arena Store",
+        "Guild Events Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "bistan-s-u-wing": {
+      "name": "Bistan's U-wing",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "bo-katan-kryze": {
+      "name": "Bo-Katan Kryze",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 6-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "boba-fett": {
+      "name": "Boba Fett",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles Store",
+        "Dark Side Battles: 2-B (Hard)",
+        "Fleet Arena Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "boba-fett-scion-of-jango": {
+      "name": "Boba Fett, Scion of Jango",
+      "combatType": "character",
+      "locations": [
+        "Guild Events Store",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "bodhi-rook": {
+      "name": "Bodhi Rook",
+      "combatType": "character",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "bossk": {
+      "name": "Bossk",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 9-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "boushh-leia-organa": {
+      "name": "Boushh (Leia Organa)",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 2-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "bt-1": {
+      "name": "BT-1",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 2-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "btl-b-y-wing-starfighter": {
+      "name": "BTL-B Y-wing Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Light Side Battles: 7-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "c-3po": {
+      "name": "C-3PO",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Contact Protocol"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "cad-bane": {
+      "name": "Cad Bane",
+      "combatType": "character",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "cal-kestis": {
+      "name": "Cal Kestis",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 1-F"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "canderous-ordo": {
+      "name": "Canderous Ordo",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 5-C"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "captain-drogan": {
+      "name": "Captain Drogan",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 6-F"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "captain-han-solo": {
+      "name": "Captain Han Solo",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 7-D",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "captain-phasma": {
+      "name": "Captain Phasma",
+      "combatType": "character",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "captain-rex": {
+      "name": "Captain Rex",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 3-F (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "cara-dune": {
+      "name": "Cara Dune",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 5-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "carth-onasi": {
+      "name": "Carth Onasi",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 8-E"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "cassian-andor": {
+      "name": "Cassian Andor",
+      "combatType": "character",
+      "locations": [
+        "Guild Events Store",
+        "Rebel Roundup",
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "cassian-s-u-wing": {
+      "name": "Cassian's U-wing",
+      "combatType": "ship",
+      "locations": [
+        "Cantina Battles Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "cc-2224-cody": {
+      "name": "CC-2224 \"Cody\"",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "cere-junda": {
+      "name": "Cere Junda",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 3-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "chewbacca": {
+      "name": "Chewbacca",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: One Famous Wookiee"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "chief-chirpa": {
+      "name": "Chief Chirpa",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 5-D",
+        "Forest Moon"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "chief-nebit": {
+      "name": "Chief Nebit",
+      "combatType": "character",
+      "locations": [
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "chimaera": {
+      "name": "Chimaera",
+      "combatType": "ship",
+      "locations": [
+        "Imperial Chimaera"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "chirrut-imwe": {
+      "name": "Chirrut Îmwe",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "chopper": {
+      "name": "Chopper",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles Store",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "clone-sergeant-phase-i": {
+      "name": "Clone Sergeant - Phase I",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Fleet Arena Store",
+        "Guild Activity Store",
+        "Light Side Battles: 5-C (Hard)",
+        "Places of Power"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "clone-sergeant-s-arc-170": {
+      "name": "Clone Sergeant's ARC-170",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "clone-wars-chewbacca": {
+      "name": "Clone Wars Chewbacca",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles: 2-F"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "colonel-starck": {
+      "name": "Colonel Starck",
+      "combatType": "character",
+      "locations": [
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "commander-ahsoka-tano": {
+      "name": "Commander Ahsoka Tano",
+      "combatType": "character",
+      "locations": [
+        "Guild Events Store",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "commander-luke-skywalker": {
+      "name": "Commander Luke Skywalker",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Luke Skywalker Hero's Journey"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "coruscant-underworld-police": {
+      "name": "Coruscant Underworld Police",
+      "combatType": "character",
+      "locations": [
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "count-dooku": {
+      "name": "Count Dooku",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Fleet Arena Store",
+        "Guild Activity Store",
+        "Light Side Battles: 5-C (Hard)",
+        "Places of Power"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "ct-21-0408-echo": {
+      "name": "CT-21-0408 \"Echo\"",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "ct-5555-fives": {
+      "name": "CT-5555 \"Fives\"",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles Store",
+        "Dark Side Battles: 2-D (Hard)",
+        "Fleet Arena Store",
+        "Places of Power"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "ct-7567-rex": {
+      "name": "CT-7567 \"Rex\"",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Guild Activity Store",
+        "Places of Power"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "dark-trooper": {
+      "name": "Dark Trooper",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 1-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "dark-trooper-moff-gideon": {
+      "name": "Dark Trooper Moff Gideon",
+      "combatType": "character",
+      "locations": [
+        "Conquest"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "darth-malak": {
+      "name": "Darth Malak",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Star Forge Showdown",
+        "Guild Events Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "darth-malgus": {
+      "name": "Darth Malgus",
+      "combatType": "character",
+      "locations": [
+        "Conquest Store",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "darth-maul": {
+      "name": "Darth Maul",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "darth-nihilus": {
+      "name": "Darth Nihilus",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 9-A (Hard)",
+        "Secrets and Shadows"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "darth-revan": {
+      "name": "Darth Revan",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Scourge of the Old Republic"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "darth-sidious": {
+      "name": "Darth Sidious",
+      "combatType": "character",
+      "locations": [
+        "Secrets and Shadows",
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "darth-sion": {
+      "name": "Darth Sion",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 9-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "darth-talon": {
+      "name": "Darth Talon",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 7-G"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "darth-traya": {
+      "name": "Darth Traya",
+      "combatType": "character",
+      "locations": [
+        "Hyperdrive Bundle",
+        "The Sith Triumvirate",
+        "Guild Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "darth-vader": {
+      "name": "Darth Vader",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Hyperdrive Bundle",
+        "Military Might",
+        "Achievements"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "dash-rendar": {
+      "name": "Dash Rendar",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 7-E"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "dathcha": {
+      "name": "Dathcha",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Galactic War Store",
+        "Light Side Battles: 3-F (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "death-trooper": {
+      "name": "Death Trooper",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 8-A",
+        "Military Might"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "dengar": {
+      "name": "Dengar",
+      "combatType": "character",
+      "locations": [
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "director-krennic": {
+      "name": "Director Krennic",
+      "combatType": "character",
+      "locations": [
+        "Guild Events Store",
+        "Light Side Battles: 9-D (Hard)",
+        "Military Might"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "doctor-aphra": {
+      "name": "Doctor Aphra",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Rogue Archaeologist"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "droideka": {
+      "name": "Droideka",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 8-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "ebon-hawk": {
+      "name": "Ebon Hawk",
+      "combatType": "ship",
+      "locations": [
+        "Cantina Battles: 8-E"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "echo": {
+      "name": "Echo",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 7-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "eeth-koth": {
+      "name": "Eeth Koth",
+      "combatType": "character",
+      "locations": [
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "eighth-brother": {
+      "name": "Eighth Brother",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 6-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "embo": {
+      "name": "Embo",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 8-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "emperor-palpatine": {
+      "name": "Emperor Palpatine",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Emperor's Demise"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "emperor-s-shuttle": {
+      "name": "Emperor's Shuttle",
+      "combatType": "ship",
+      "locations": [
+        "Dark Side Battles: 7-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "endurance": {
+      "name": "Endurance",
+      "combatType": "ship",
+      "locations": [
+        "Capital Ship Upgrades - Mace Windu"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0.33
+    },
+    "enfys-nest": {
+      "name": "Enfys Nest",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 5-D (Hard)",
+        "Galactic Bounties II"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "ewok-elder": {
+      "name": "Ewok Elder",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Forest Moon",
+        "Guild Activity Store",
+        "Light Side Battles: 2-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "ewok-scout": {
+      "name": "Ewok Scout",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Forest Moon",
+        "Light Side Battles: 2-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "executor": {
+      "name": "Executor",
+      "combatType": "ship",
+      "locations": [
+        "Discarded Doctrine"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "executrix": {
+      "name": "Executrix",
+      "combatType": "ship",
+      "locations": [
+        "Capital Ship Upgrades - Grand Moff Tarkin"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0.33
+    },
+    "ezra-bridger": {
+      "name": "Ezra Bridger",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 2-B",
+        "Fanatical Devotion",
+        "Fleet Arena Store",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "fennec-shand": {
+      "name": "Fennec Shand",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 6-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "fifth-brother": {
+      "name": "Fifth Brother",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 4-A"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "finalizer": {
+      "name": "Finalizer",
+      "combatType": "ship",
+      "locations": [
+        "General's Command"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "finn": {
+      "name": "Finn",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 3-E",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "first-order-executioner": {
+      "name": "First Order Executioner",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 2-G"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "first-order-officer": {
+      "name": "First Order Officer",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "first-order-sf-tie-fighter": {
+      "name": "First Order SF TIE Fighter",
+      "combatType": "ship",
+      "locations": [
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "first-order-sf-tie-pilot": {
+      "name": "First Order SF TIE Pilot",
+      "combatType": "character",
+      "locations": [
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "first-order-stormtrooper": {
+      "name": "First Order Stormtrooper",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 2-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "first-order-tie-fighter": {
+      "name": "First Order TIE Fighter",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "first-order-tie-pilot": {
+      "name": "First Order TIE Pilot",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 6-B (Hard)",
+        "Fleet Arena Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "fury-class-interceptor": {
+      "name": "Fury-class Interceptor",
+      "combatType": "ship",
+      "locations": [
+        "Conquest"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "gamorrean-guard": {
+      "name": "Gamorrean Guard",
+      "combatType": "character",
+      "locations": [
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "gar-saxon": {
+      "name": "Gar Saxon",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 2-E",
+        "Guild Events Store",
+        "Military Might"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "garazeb-zeb-orrelios": {
+      "name": "Garazeb \"Zeb\" Orrelios",
+      "combatType": "character",
+      "locations": [
+        "Galactic War Store",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "gauntlet-starfighter": {
+      "name": "Gauntlet Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "general-grievous": {
+      "name": "General Grievous",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Ground War",
+        "Shard Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "general-hux": {
+      "name": "General Hux",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 6-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "general-kenobi": {
+      "name": "General Kenobi",
+      "combatType": "character",
+      "locations": [
+        "Fanatical Devotion",
+        "Hyperdrive Bundle",
+        "Tank Takedown",
+        "Guild Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "general-skywalker": {
+      "name": "General Skywalker",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Clash on Kamino",
+        "Guild Events Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "general-veers": {
+      "name": "General Veers",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Guild Events Store",
+        "Light Side Battles: 4-C (Hard)",
+        "Military Might"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "geonosian-brood-alpha": {
+      "name": "Geonosian Brood Alpha",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 8-D"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "geonosian-soldier": {
+      "name": "Geonosian Soldier",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 1-A",
+        "Fleet Arena Store",
+        "Ground War"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "geonosian-soldier-s-starfighter": {
+      "name": "Geonosian Soldier's Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "geonosian-spy": {
+      "name": "Geonosian Spy",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 4-D",
+        "Fleet Arena Store",
+        "Ground War"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "geonosian-spy-s-starfighter": {
+      "name": "Geonosian Spy's Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "ghost": {
+      "name": "Ghost",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "grand-admiral-thrawn": {
+      "name": "Grand Admiral Thrawn",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Artist of War"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "grand-inquisitor": {
+      "name": "Grand Inquisitor",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Dark Times"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "grand-master-yoda": {
+      "name": "Grand Master Yoda",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Grand Master's Training"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "grand-moff-tarkin": {
+      "name": "Grand Moff Tarkin",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Guild Events Store",
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "greedo": {
+      "name": "Greedo",
+      "combatType": "character",
+      "locations": [
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "greef-karga": {
+      "name": "Greef Karga",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 4-C (Hard)",
+        "Light Side Battles: 3-E (Hard)"
+      ],
+      "nodes": 2,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "han-solo": {
+      "name": "Han Solo",
+      "combatType": "character",
+      "locations": [
+        "Galactic Bounties I",
+        "Hyperdrive Bundle",
+        "The Pit",
+        "Guild Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "han-s-millennium-falcon": {
+      "name": "Han's Millennium Falcon",
+      "combatType": "ship",
+      "locations": [
+        "Flight of the Falcon"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "hera-syndulla": {
+      "name": "Hera Syndulla",
+      "combatType": "character",
+      "locations": [
+        "Guild Events Store",
+        "Light Side Battles: 2-F (Hard)",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "hermit-yoda": {
+      "name": "Hermit Yoda",
+      "combatType": "character",
+      "locations": [
+        "Fanatical Devotion",
+        "Guild Events Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "hk-47": {
+      "name": "HK-47",
+      "combatType": "character",
+      "locations": [
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "home-one": {
+      "name": "Home One",
+      "combatType": "ship",
+      "locations": [
+        "Capital Ship Upgrades - Admiral Ackbar"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0.33
+    },
+    "hondo-ohnaka": {
+      "name": "Hondo Ohnaka",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 1-D"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "hoth-rebel-scout": {
+      "name": "Hoth Rebel Scout",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles Store",
+        "Dark Side Battles: 6-A (Hard)",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "hoth-rebel-soldier": {
+      "name": "Hoth Rebel Soldier",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Dark Side Battles: 3-B (Hard)",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "hound-s-tooth": {
+      "name": "Hound's Tooth",
+      "combatType": "ship",
+      "locations": [
+        "Light Side Battles: 8-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "hunter": {
+      "name": "Hunter",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 5-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "hyena-bomber": {
+      "name": "Hyena Bomber",
+      "combatType": "ship",
+      "locations": [
+        "Dark Side Battles: 8-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "iden-versio": {
+      "name": "Iden Versio",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 4-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "ig-100-magnaguard": {
+      "name": "IG-100 MagnaGuard",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles: 3-C",
+        "Dark Side Battles: 6-E (Hard)",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "ig-11": {
+      "name": "IG-11",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 3-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "ig-12-and-grogu": {
+      "name": "IG-12 & Grogu",
+      "combatType": "character",
+      "locations": [
+        "N/A"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "ig-2000": {
+      "name": "IG-2000",
+      "combatType": "ship",
+      "locations": [
+        "Light Side Battles: 6-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "ig-86-sentinel-droid": {
+      "name": "IG-86 Sentinel Droid",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Dark Side Battles: 2-F (Hard)",
+        "Galactic War Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "ig-88": {
+      "name": "IG-88",
+      "combatType": "character",
+      "locations": [
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "ima-gun-di": {
+      "name": "Ima-Gun Di",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Dark Side Battles: 5-C (Hard)",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "imperial-probe-droid": {
+      "name": "Imperial Probe Droid",
+      "combatType": "character",
+      "locations": [
+        "Galactic Bounties I",
+        "Guild Events Store",
+        "Hoth Imperial Retaliation"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "imperial-super-commando": {
+      "name": "Imperial Super Commando",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 4-A (Hard)",
+        "Guild Events Store",
+        "Military Might"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "imperial-tie-bomber": {
+      "name": "Imperial TIE Bomber",
+      "combatType": "ship",
+      "locations": [
+        "Dark Side Battles: 5-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "imperial-tie-fighter": {
+      "name": "Imperial TIE Fighter",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "jabba-the-hutt": {
+      "name": "Jabba the Hutt",
+      "combatType": "character",
+      "locations": [
+        "Greetings",
+        "Exalted One"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "jango-fett": {
+      "name": "Jango Fett",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 8-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "jawa": {
+      "name": "Jawa",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Dark Side Battles: 4-F (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "jawa-engineer": {
+      "name": "Jawa Engineer",
+      "combatType": "character",
+      "locations": [
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "jawa-scavenger": {
+      "name": "Jawa Scavenger",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "jedi-consular": {
+      "name": "Jedi Consular",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles: 3-A",
+        "Dark Side Battles: 1-D (Hard)",
+        "Fleet Arena Store",
+        "Places of Power"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "jedi-consular-s-starfighter": {
+      "name": "Jedi Consular's Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "jedi-knight-anakin": {
+      "name": "Jedi Knight Anakin",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 1-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "jedi-knight-cal-kestis": {
+      "name": "Jedi Knight Cal Kestis",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Jedi Knight Cal Kestis"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "jedi-knight-guardian": {
+      "name": "Jedi Knight Guardian",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles Store",
+        "Dark Side Battles: 3-F (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "jedi-knight-luke-skywalker": {
+      "name": "Jedi Knight Luke Skywalker",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Luke Skywalker The Journey Continues"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "jedi-knight-revan": {
+      "name": "Jedi Knight Revan",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Legend of the Old Republic"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "jedi-master-kenobi": {
+      "name": "Jedi Master Kenobi",
+      "combatType": "character",
+      "locations": [
+        "What Must Be Done"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "jedi-master-luke-skywalker": {
+      "name": "Jedi Master Luke Skywalker",
+      "combatType": "character",
+      "locations": [
+        "The Journey's End"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "jolee-bindo": {
+      "name": "Jolee Bindo",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 6-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "juhani": {
+      "name": "Juhani",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 6-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "jyn-erso": {
+      "name": "Jyn Erso",
+      "combatType": "character",
+      "locations": [
+        "Guild Activity Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "k-2so": {
+      "name": "K-2SO",
+      "combatType": "character",
+      "locations": [
+        "Galactic War Store",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "kanan-jarrus": {
+      "name": "Kanan Jarrus",
+      "combatType": "character",
+      "locations": [
+        "Fanatical Devotion",
+        "Guild Events Store",
+        "Rebel Roundup",
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "ki-adi-mundi": {
+      "name": "Ki-Adi-Mundi",
+      "combatType": "character",
+      "locations": [
+        "Geonosis Republic Offensive",
+        "Guild Events Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "kit-fisto": {
+      "name": "Kit Fisto",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 4-F",
+        "Fanatical Devotion",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "krrsantan": {
+      "name": "Krrsantan",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 7-A"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "kuiil": {
+      "name": "Kuiil",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 5-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "kyle-katarn": {
+      "name": "Kyle Katarn",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 6-A"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "kylo-ren": {
+      "name": "Kylo Ren",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 4-C",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "kylo-ren-unmasked": {
+      "name": "Kylo Ren (Unmasked)",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 3-F",
+        "Light Side Battles: 1-D (Hard)"
+      ],
+      "nodes": 2,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "kylo-ren-s-command-shuttle": {
+      "name": "Kylo Ren's Command Shuttle",
+      "combatType": "ship",
+      "locations": [
+        "Light Side Battles: 9-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "l3-37": {
+      "name": "L3-37",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 5-A"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "lando-calrissian": {
+      "name": "Lando Calrissian",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 1-E",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "lando-s-millennium-falcon": {
+      "name": "Lando's Millennium Falcon",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 1-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "leia-organa": {
+      "name": "Leia Organa",
+      "combatType": "character",
+      "locations": [
+        "Galactic Legend"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "leviathan": {
+      "name": "Leviathan",
+      "combatType": "ship",
+      "locations": [
+        "Journey Guide"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "lobot": {
+      "name": "Lobot",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Light Side Battles: 4-B (Hard)",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "logray": {
+      "name": "Logray",
+      "combatType": "character",
+      "locations": [
+        "Forest Moon",
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "lord-vader": {
+      "name": "Lord Vader",
+      "combatType": "character",
+      "locations": [
+        "Lord Vader Hero's Fall"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "luke-skywalker-farmboy": {
+      "name": "Luke Skywalker (Farmboy)",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 1-B",
+        "Guild Activity Store",
+        "Guild Events Store",
+        "Light Side Battles: 7-D (Hard)",
+        "Rebel Roundup"
+      ],
+      "nodes": 2,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "luminara-unduli": {
+      "name": "Luminara Unduli",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Dark Side Battles: 2-E (Hard)",
+        "Fanatical Devotion",
+        "Galactic War Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "mace-windu": {
+      "name": "Mace Windu",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Fanatical Devotion",
+        "Fleet Arena Store",
+        "Light Side Battles: 2-E (Hard)",
+        "Squad Arena Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "magmatrooper": {
+      "name": "Magmatrooper",
+      "combatType": "character",
+      "locations": [
+        "Galactic War Store",
+        "Guild Events Store",
+        "Military Might"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "malevolence": {
+      "name": "Malevolence",
+      "combatType": "ship",
+      "locations": [
+        "Guild Events Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "mara-jade-the-emperor-s-hand": {
+      "name": "Mara Jade, The Emperor's Hand",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 6-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "marauder": {
+      "name": "Marauder",
+      "combatType": "ship",
+      "locations": [
+        "n/a"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "mark-vi-interceptor": {
+      "name": "Mark VI Interceptor",
+      "combatType": "ship",
+      "locations": [
+        "n/a"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "maul": {
+      "name": "Maul",
+      "combatType": "character",
+      "locations": [
+        "Guild Events Store",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "merrin": {
+      "name": "Merrin",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 1-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "mg-100-starfortress-sf-17": {
+      "name": "MG-100 StarFortress SF-17",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 2-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "mission-vao": {
+      "name": "Mission Vao",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 5-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "mob-enforcer": {
+      "name": "Mob Enforcer",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "moff-gideon": {
+      "name": "Moff Gideon",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 4-E",
+        "Light Side Battles: 2-D (Hard)"
+      ],
+      "nodes": 2,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "mon-mothma": {
+      "name": "Mon Mothma",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 5-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "mother-talzin": {
+      "name": "Mother Talzin",
+      "combatType": "character",
+      "locations": [
+        "Defense of Dathomir",
+        "Light Side Battles: 8-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "negotiator": {
+      "name": "Negotiator",
+      "combatType": "ship",
+      "locations": [
+        "Guild Events Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "nightsister-acolyte": {
+      "name": "Nightsister Acolyte",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 2-A",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "nightsister-initiate": {
+      "name": "Nightsister Initiate",
+      "combatType": "character",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "nightsister-spirit": {
+      "name": "Nightsister Spirit",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 7-F",
+        "Ghosts of Dathomir"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "nightsister-zombie": {
+      "name": "Nightsister Zombie",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 8-D (Hard)",
+        "Ghosts of Dathomir"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "ninth-sister": {
+      "name": "Ninth Sister",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 3-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "nute-gunray": {
+      "name": "Nute Gunray",
+      "combatType": "character",
+      "locations": [
+        "Ground War",
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "obi-wan-kenobi-old-ben": {
+      "name": "Obi-Wan Kenobi (Old Ben)",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 1-C",
+        "Guild Activity Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "old-daka": {
+      "name": "Old Daka",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles Store",
+        "Dark Side Battles: 4-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "omega": {
+      "name": "Omega",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 4-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "outrider": {
+      "name": "Outrider",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 3-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "padme-amidala": {
+      "name": "Padmé Amidala",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Aggressive Negotiations"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "pao": {
+      "name": "Pao",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "paploo": {
+      "name": "Paploo",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 3-D",
+        "Forest Moon",
+        "Galactic Bounties I",
+        "Guild Activity Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "paz-vizsla": {
+      "name": "Paz Vizsla",
+      "combatType": "character",
+      "locations": [
+        "N/A"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "phantom-ii": {
+      "name": "Phantom II",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "plo-koon": {
+      "name": "Plo Koon",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles: 4-G",
+        "Fleet Arena Store",
+        "Places of Power"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "plo-koon-s-jedi-starfighter": {
+      "name": "Plo Koon's Jedi Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "poe-dameron": {
+      "name": "Poe Dameron",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles Store",
+        "Fleet Arena Store",
+        "Light Side Battles: 7-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "poe-dameron-s-x-wing": {
+      "name": "Poe Dameron's X-wing",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "poggle-the-lesser": {
+      "name": "Poggle the Lesser",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Galactic War Store",
+        "Ground War",
+        "Light Side Battles: 4-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "princess-kneesaa": {
+      "name": "Princess Kneesaa",
+      "combatType": "character",
+      "locations": [
+        "N/A"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "princess-leia": {
+      "name": "Princess Leia",
+      "combatType": "character",
+      "locations": [
+        "Guild Events Store",
+        "Rebel Roundup",
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "profundity": {
+      "name": "Profundity",
+      "combatType": "ship",
+      "locations": [
+        "Stardust Transmission"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "qi-ra": {
+      "name": "Qi'ra",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 3-B",
+        "Galactic Bounties II"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "qui-gon-jinn": {
+      "name": "Qui-Gon Jinn",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "r2-d2": {
+      "name": "R2-D2",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Daring Droid"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "raddus": {
+      "name": "Raddus",
+      "combatType": "ship",
+      "locations": [
+        "Admiral's Maneuver"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "range-trooper": {
+      "name": "Range Trooper",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 3-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "raven-s-claw": {
+      "name": "Raven's Claw",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 2-E (Hard)"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "razor-crest": {
+      "name": "Razor Crest",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "rebel-officer-leia-organa": {
+      "name": "Rebel Officer Leia Organa",
+      "combatType": "character",
+      "locations": [
+        "Galactic Bounties I",
+        "Guild Events Store",
+        "Hoth Rebel Assault"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "rebel-y-wing": {
+      "name": "Rebel Y-wing",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 4-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "resistance-hero-finn": {
+      "name": "Resistance Hero Finn",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 8-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "resistance-hero-poe": {
+      "name": "Resistance Hero Poe",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 6-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "resistance-pilot": {
+      "name": "Resistance Pilot",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "resistance-trooper": {
+      "name": "Resistance Trooper",
+      "combatType": "character",
+      "locations": [
+        "Guild Activity Store",
+        "Light Side Battles: 3-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "resistance-x-wing": {
+      "name": "Resistance X-wing",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "rex-s-arc-170": {
+      "name": "Rex's ARC-170",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "rey": {
+      "name": "Rey",
+      "combatType": "character",
+      "locations": [
+        "Heir to the Light Side"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "rey-jedi-training": {
+      "name": "Rey (Jedi Training)",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Rey Hero's Journey"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "rey-scavenger": {
+      "name": "Rey (Scavenger)",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 5-D (Hard)",
+        "Guild Activity Store",
+        "Light Side Battles: 1-A (Hard)"
+      ],
+      "nodes": 2,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "rey-s-millennium-falcon": {
+      "name": "Rey's Millennium Falcon",
+      "combatType": "ship",
+      "locations": [
+        "Dark Side Battles: 5-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "rose-tico": {
+      "name": "Rose Tico",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 4-F (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "royal-guard": {
+      "name": "Royal Guard",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Dark Side Battles: 5-F (Hard)",
+        "Guild Events Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "sabine-wren": {
+      "name": "Sabine Wren",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 1-A (Hard)",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "sana-starros": {
+      "name": "Sana Starros",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 2-C"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "savage-opress": {
+      "name": "Savage Opress",
+      "combatType": "character",
+      "locations": [
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "saw-gerrera": {
+      "name": "Saw Gerrera",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 4-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "scarif-rebel-pathfinder": {
+      "name": "Scarif Rebel Pathfinder",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Fleet Battles: 2-C (Hard)",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "scimitar": {
+      "name": "Scimitar",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "scout-trooper": {
+      "name": "Scout Trooper",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 5-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "scythe": {
+      "name": "Scythe",
+      "combatType": "ship",
+      "locations": [
+        "Conquest Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "second-sister": {
+      "name": "Second Sister",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 4-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "seventh-sister": {
+      "name": "Seventh Sister",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 4-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "shaak-ti": {
+      "name": "Shaak Ti",
+      "combatType": "character",
+      "locations": [
+        "Fanatical Devotion",
+        "Fleet Battles: 5-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "shoretrooper": {
+      "name": "Shoretrooper",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 9-B (Hard)",
+        "Military Might"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "sith-assassin": {
+      "name": "Sith Assassin",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 6-C",
+        "Guild Activity Store",
+        "Secrets and Shadows"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "sith-empire-trooper": {
+      "name": "Sith Empire Trooper",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 8-B",
+        "Secrets and Shadows"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "sith-eternal-emperor": {
+      "name": "Sith Eternal Emperor",
+      "combatType": "character",
+      "locations": [
+        "The Final Order"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "sith-fighter": {
+      "name": "Sith Fighter",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 3-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "sith-marauder": {
+      "name": "Sith Marauder",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 6-E"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "sith-trooper": {
+      "name": "Sith Trooper",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 2-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "skiff-guard-lando-calrissian": {
+      "name": "Skiff Guard (Lando Calrissian)",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 3-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "slave-i": {
+      "name": "Slave I",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "snowtrooper": {
+      "name": "Snowtrooper",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles: 7-B",
+        "Guild Activity Store",
+        "Guild Events Store",
+        "Light Side Battles: 8-C (Hard)",
+        "Military Might"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "starkiller": {
+      "name": "Starkiller",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: The Force Unleashed"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "stormtrooper": {
+      "name": "Stormtrooper",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles Store",
+        "Guild Events Store",
+        "Light Side Battles: 3-C (Hard)",
+        "Military Might"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "stormtrooper-han": {
+      "name": "Stormtrooper Han",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles Store",
+        "Guild Events Store",
+        "Rebel Roundup"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "sun-fac": {
+      "name": "Sun Fac",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Ground War",
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 10
+    },
+    "sun-fac-s-geonosian-starfighter": {
+      "name": "Sun Fac's Geonosian Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "supreme-leader-kylo-ren": {
+      "name": "Supreme Leader Kylo Ren",
+      "combatType": "character",
+      "locations": [
+        "Heir to the Dark Side"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "t3-m4": {
+      "name": "T3-M4",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 6-B"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "talia": {
+      "name": "Talia",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles: 1-G",
+        "Dark Side Battles: 9-C (Hard)",
+        "Guild Activity Store"
+      ],
+      "nodes": 2,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "tarfful": {
+      "name": "Tarfful",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 4-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "taron-malicos": {
+      "name": "Taron Malicos",
+      "combatType": "character",
+      "locations": [
+        "Conquest"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "tech": {
+      "name": "Tech",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 5-F (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "teebo": {
+      "name": "Teebo",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Dark Side Battles: 3-D (Hard)",
+        "Forest Moon",
+        "Galactic War Store",
+        "Light Side Battles: 4-A (Hard)"
+      ],
+      "nodes": 2,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "the-armorer": {
+      "name": "The Armorer",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 9-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "the-mandalorian": {
+      "name": "The Mandalorian",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 3-C (Hard)",
+        "Fleet Battles: 5-E (Hard)"
+      ],
+      "nodes": 2,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "the-mandalorian-beskar-armor": {
+      "name": "The Mandalorian (Beskar Armor)",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: The Mandalorian Hero's Journey"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "third-sister": {
+      "name": "Third Sister",
+      "combatType": "character",
+      "locations": [
+        "Rise of the Empire"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "threepio-and-chewie": {
+      "name": "Threepio & Chewie",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 7-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "tie-advanced-x1": {
+      "name": "TIE Advanced x1",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "tie-dagger": {
+      "name": "TIE Dagger",
+      "combatType": "ship",
+      "locations": [
+        "n/a"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0
+    },
+    "tie-defender": {
+      "name": "TIE Defender",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 3-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "tie-echelon": {
+      "name": "TIE Echelon",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 4-E (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "tie-fighter-pilot": {
+      "name": "TIE Fighter Pilot",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 4-B",
+        "Fleet Arena Store",
+        "Guild Events Store",
+        "Military Might"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "tie-reaper": {
+      "name": "TIE Reaper",
+      "combatType": "ship",
+      "locations": [
+        "Light Side Battles: 9-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "tie-silencer": {
+      "name": "TIE Silencer",
+      "combatType": "ship",
+      "locations": [
+        "Cantina Battles: 3-F"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "tie-in-interceptor-prototype": {
+      "name": "TIE/IN Interceptor Prototype",
+      "combatType": "ship",
+      "locations": [
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "tusken-chieftain": {
+      "name": "Tusken Chieftain",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 6-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "tusken-raider": {
+      "name": "Tusken Raider",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Dark Side Battles: 6-C (Hard)",
+        "Galactic War Store"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "tusken-shaman": {
+      "name": "Tusken Shaman",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "tusken-warrior": {
+      "name": "Tusken Warrior",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 2-D"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "ugnaught": {
+      "name": "Ugnaught",
+      "combatType": "character",
+      "locations": [
+        "Squad Arena Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "umbaran-starfighter": {
+      "name": "Umbaran Starfighter",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "urorrur-r-r": {
+      "name": "URoRRuR'R'R",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Light Side Battles: 5-A (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "vandor-chewbacca": {
+      "name": "Vandor Chewbacca",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 4-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "veteran-smuggler-chewbacca": {
+      "name": "Veteran Smuggler Chewbacca",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 5-F"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "veteran-smuggler-han-solo": {
+      "name": "Veteran Smuggler Han Solo",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 5-E"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "visas-marr": {
+      "name": "Visas Marr",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 7-B (Hard)",
+        "Galactic Bounties II"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "vulture-droid": {
+      "name": "Vulture Droid",
+      "combatType": "ship",
+      "locations": [
+        "Light Side Battles: 4-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "wampa": {
+      "name": "Wampa",
+      "combatType": "character",
+      "locations": [
+        "Galactic Bounties I",
+        "Guild Events Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "wat-tambor": {
+      "name": "Wat Tambor",
+      "combatType": "character",
+      "locations": [
+        "Geonosis Separatist Might",
+        "Guild Events Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "wedge-antilles": {
+      "name": "Wedge Antilles",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 6-F",
+        "Fleet Arena",
+        "Store Rebel Roundup"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 5
+    },
+    "wedge-antilles-s-x-wing": {
+      "name": "Wedge Antilles's X-wing",
+      "combatType": "ship",
+      "locations": [
+        "Galactic War Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 4
+    },
+    "wicket": {
+      "name": "Wicket",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 8-A (Hard)",
+        "Endor Escalation"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "wrecker": {
+      "name": "Wrecker",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 7-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "xanadu-blood": {
+      "name": "Xanadu Blood",
+      "combatType": "ship",
+      "locations": [
+        "Light Side Battles: 8-B (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": 0
+    },
+    "young-han-solo": {
+      "name": "Young Han Solo",
+      "combatType": "character",
+      "locations": [
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "young-lando-calrissian": {
+      "name": "Young Lando Calrissian",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 1-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "zaalbar": {
+      "name": "Zaalbar",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 5-D (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    },
+    "zam-wesell": {
+      "name": "Zam Wesell",
+      "combatType": "character",
+      "locations": [
+        "Fleet Arena Store",
+        "Guild Activity Store"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "zorii-bliss": {
+      "name": "Zorii Bliss",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 1-C (Hard)"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": 0
+    }
+  }
+}
