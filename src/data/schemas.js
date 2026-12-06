@@ -1,6 +1,7 @@
 // Zod schemas for every file in src/data. Used by `npm run validate-data` and the tests.
 // Not imported by the site itself, so Zod stays out of the browser bundle.
 import { z } from 'zod';
+import { unitSlug } from '../../scripts/slug.js';
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'expected a YYYY-MM-DD date');
 const count = z.number().int().nonnegative();
@@ -39,6 +40,9 @@ export const farmingSchema = z
   .superRefine((data, ctx) => {
     const seen = new Map();
     for (const [id, unit] of Object.entries(data.units)) {
+      if (id !== unitSlug(unit.name)) {
+        ctx.addIssue({ code: 'custom', path: ['units', id], message: `key should be "${unitSlug(unit.name)}" (made from the name)` });
+      }
       const key = `${unit.combatType}:${unit.name}`;
       if (seen.has(key)) {
         ctx.addIssue({ code: 'custom', path: ['units', id, 'name'], message: `duplicate name, also used by ${seen.get(key)}` });

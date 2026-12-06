@@ -13,6 +13,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+import { unitSlug } from './slug.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const legacyJs = readFileSync(`${root}legacy/index.js`, 'utf8');
@@ -50,16 +51,6 @@ export function fixMojibake(text) {
   return decoded.includes('�') ? text : decoded;
 }
 
-/** "Darth Vader" -> "darth-vader". Accents are dropped so keys stay ASCII. */
-function slugify(name) {
-  return name
-    .normalize('NFKD')
-    .replace(/[̀-ͯ]/g, '')
-    .toLowerCase()
-    .replace(/&/g, ' and ')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
 
 function splitLocations(text) {
   return text
@@ -75,7 +66,7 @@ function splitLocations(text) {
 const units = {};
 function addUnit(combatType, name, location, nodes, shardsPerDrop, shipmentShardsPerDay) {
   const cleanName = fixMojibake(name);
-  const id = slugify(cleanName);
+  const id = unitSlug(cleanName);
   if (units[id]) throw new Error(`Duplicate unit id ${id} (${cleanName})`);
   units[id] = {
     name: cleanName,
@@ -103,8 +94,8 @@ const sortedUnits = Object.fromEntries(
 const farming = {
   source: 'Migrated from the 2023 site (legacy/index.js), originally compiled by hand from swgoh.gg unit pages.',
   checked: LEGACY_DATE,
-  // TODO(verify): keys are slugs of the display name, not swgoh.gg baseIds. Re-key to
-  // baseId (e.g. DARTHVADER) once the update script provides units.json.
+  // Keys are made from the name players see (see scripts/slug.js), not internal
+  // baseIds like DARTHVADER. The update script will map baseId -> name -> key.
   keyFormat: 'name-slug',
   units: sortedUnits,
 };

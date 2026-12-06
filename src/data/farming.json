@@ -105,7 +105,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
-    "ahsoka-tano-s-jedi-starfighter": {
+    "ahsoka-tanos-jedi-starfighter": {
       "name": "Ahsoka Tano's Jedi Starfighter",
       "combatType": "ship",
       "locations": [
@@ -126,7 +126,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
-    "anakin-s-eta-2-starfighter": {
+    "anakins-eta-2-starfighter": {
       "name": "Anakin's Eta-2 Starfighter",
       "combatType": "ship",
       "locations": [
@@ -276,7 +276,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "biggs-darklighter-s-x-wing": {
+    "biggs-darklighters-x-wing": {
       "name": "Biggs Darklighter's X-wing",
       "combatType": "ship",
       "locations": [
@@ -298,7 +298,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
-    "bistan-s-u-wing": {
+    "bistans-u-wing": {
       "name": "Bistan's U-wing",
       "combatType": "ship",
       "locations": [
@@ -505,7 +505,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
-    "cassian-s-u-wing": {
+    "cassians-u-wing": {
       "name": "Cassian's U-wing",
       "combatType": "ship",
       "locations": [
@@ -614,7 +614,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "clone-sergeant-s-arc-170": {
+    "clone-sergeants-arc-170": {
       "name": "Clone Sergeant's ARC-170",
       "combatType": "ship",
       "locations": [
@@ -992,7 +992,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
     },
-    "emperor-s-shuttle": {
+    "emperors-shuttle": {
       "name": "Emperor's Shuttle",
       "combatType": "ship",
       "locations": [
@@ -1329,7 +1329,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "geonosian-soldier-s-starfighter": {
+    "geonosian-soldiers-starfighter": {
       "name": "Geonosian Soldier's Starfighter",
       "combatType": "ship",
       "locations": [
@@ -1351,7 +1351,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "geonosian-spy-s-starfighter": {
+    "geonosian-spys-starfighter": {
       "name": "Geonosian Spy's Starfighter",
       "combatType": "ship",
       "locations": [
@@ -1447,7 +1447,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
-    "han-s-millennium-falcon": {
+    "hans-millennium-falcon": {
       "name": "Han's Millennium Falcon",
       "combatType": "ship",
       "locations": [
@@ -1537,7 +1537,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "hound-s-tooth": {
+    "hounds-tooth": {
       "name": "Hound's Tooth",
       "combatType": "ship",
       "locations": [
@@ -1600,7 +1600,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
-    "ig-12-and-grogu": {
+    "ig-12-grogu": {
       "name": "IG-12 & Grogu",
       "combatType": "character",
       "locations": [
@@ -1764,7 +1764,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "jedi-consular-s-starfighter": {
+    "jedi-consulars-starfighter": {
       "name": "Jedi Consular's Starfighter",
       "combatType": "ship",
       "locations": [
@@ -1977,7 +1977,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
-    "kylo-ren-s-command-shuttle": {
+    "kylo-rens-command-shuttle": {
       "name": "Kylo Ren's Command Shuttle",
       "combatType": "ship",
       "locations": [
@@ -2009,7 +2009,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "lando-s-millennium-falcon": {
+    "landos-millennium-falcon": {
       "name": "Lando's Millennium Falcon",
       "combatType": "ship",
       "locations": [
@@ -2135,7 +2135,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
     },
-    "mara-jade-the-emperor-s-hand": {
+    "mara-jade-the-emperors-hand": {
       "name": "Mara Jade, The Emperor's Hand",
       "combatType": "character",
       "locations": [
@@ -2432,7 +2432,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "plo-koon-s-jedi-starfighter": {
+    "plo-koons-jedi-starfighter": {
       "name": "Plo Koon's Jedi Starfighter",
       "combatType": "ship",
       "locations": [
@@ -2454,7 +2454,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "poe-dameron-s-x-wing": {
+    "poe-damerons-x-wing": {
       "name": "Poe Dameron's X-wing",
       "combatType": "ship",
       "locations": [
@@ -2509,7 +2509,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
     },
-    "qi-ra": {
+    "qira": {
       "name": "Qi'ra",
       "combatType": "character",
       "locations": [
@@ -2560,7 +2560,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
-    "raven-s-claw": {
+    "ravens-claw": {
       "name": "Raven's Claw",
       "combatType": "ship",
       "locations": [
@@ -2654,7 +2654,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
     },
-    "rex-s-arc-170": {
+    "rexs-arc-170": {
       "name": "Rex's ARC-170",
       "combatType": "ship",
       "locations": [
@@ -2696,7 +2696,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "rey-s-millennium-falcon": {
+    "reys-millennium-falcon": {
       "name": "Rey's Millennium Falcon",
       "combatType": "ship",
       "locations": [
@@ -3000,7 +3000,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 10
     },
-    "sun-fac-s-geonosian-starfighter": {
+    "sun-facs-geonosian-starfighter": {
       "name": "Sun Fac's Geonosian Starfighter",
       "combatType": "ship",
       "locations": [
@@ -3128,7 +3128,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
     },
-    "threepio-and-chewie": {
+    "threepio-chewie": {
       "name": "Threepio & Chewie",
       "combatType": "character",
       "locations": [
@@ -3284,7 +3284,7 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
     },
-    "urorrur-r-r": {
+    "urorrurrr": {
       "name": "URoRRuR'R'R",
       "combatType": "character",
       "locations": [
@@ -3380,7 +3380,7 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
-    "wedge-antilles-s-x-wing": {
+    "wedge-antilless-x-wing": {
       "name": "Wedge Antilles's X-wing",
       "combatType": "ship",
       "locations": [
