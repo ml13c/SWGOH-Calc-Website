@@ -1,5 +1,5 @@
 {
-  "source": "Game data from github.com/swgoh-utils/gamedata (same data as swgoh-comlink) (relic_promotion_table recipes). Cumulative totals from relic 0.",
+  "source": "Game data from swgoh-comlink (relic_promotion_table recipes). Cumulative totals from relic 0.",
   "checked": "2026-12-06",
   "materialNames": {
     "SCV_001": "Carbonite Circuit Board",
