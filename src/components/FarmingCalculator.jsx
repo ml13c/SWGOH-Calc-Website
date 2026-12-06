@@ -1,5 +1,5 @@
 import { useId, useState } from 'react';
-import { battlesPerDay, calculateFarming, shardsRemaining } from '../calculators/farming.js';
+import { battlesPerDay, calculateFarming, outdatedLocationWarnings, shardsRemaining } from '../calculators/farming.js';
 import { parseWholeNumber } from '../calculators/input.js';
 import { MAX_STARS } from '../constants.js';
 import farming from '../data/farming.json';
@@ -44,6 +44,7 @@ export default function FarmingCalculator({ combatType }) {
     shardsInvalid || refreshesInvalid
       ? null
       : calculateFarming({ unit, stars: starCount, shards: shardCount, refreshes: refreshCount });
+  const warnings = outdatedLocationWarnings(unit, farming.outdatedLocations);
 
   return (
     <>
@@ -114,6 +115,13 @@ export default function FarmingCalculator({ combatType }) {
               {Noun}: {unit.name}
             </p>
             <p>Location: {unit.locations.join(', ') || 'unknown'}</p>
+            {warnings.map((warning) => (
+              <p key={warning.location} className={styles.hint}>
+                ⚠ {warning.location} is out of date: {warning.reason}
+                {warning.affectsDays &&
+                  ` The day count below includes ${unit.shipmentShardsPerDay} shipment shards a day that may have come from this store, so it may be too low.`}
+              </p>
+            ))}
           </>
         )}
         {result?.status === 'ok' && (

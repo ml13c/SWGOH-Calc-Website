@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import farming from '../data/farming.json';
-import { battlesPerDay, calculateFarming, shardsRemaining } from './farming.js';
+import { battlesPerDay, calculateFarming, outdatedLocationWarnings, shardsRemaining } from './farming.js';
 import { parseWholeNumber } from './input.js';
 
 const nodeUnit = {
@@ -105,6 +105,32 @@ describe('calculateFarming', () => {
         expectFiniteNumbers(result);
       }
     }
+  });
+});
+
+describe('outdatedLocationWarnings', () => {
+  const outdated = { 'Squad Arena Store': { reason: 'Squad Arena was retired.', since: '2026-05-04' } };
+
+  it('warns about flagged locations, and says when the day count relies on that store', () => {
+    const storeOnly = { ...shipmentUnit, locations: ['Squad Arena Store'] };
+    expect(outdatedLocationWarnings(storeOnly, outdated)).toEqual([
+      { location: 'Squad Arena Store', reason: 'Squad Arena was retired.', affectsDays: true },
+    ]);
+    const noShipments = { ...unfarmableUnit, locations: ['Squad Arena Store'] };
+    expect(outdatedLocationWarnings(noShipments, outdated)[0].affectsDays).toBe(false);
+  });
+
+  it('returns nothing for units without flagged locations or with no flags at all', () => {
+    expect(outdatedLocationWarnings(nodeUnit, outdated)).toEqual([]);
+    expect(outdatedLocationWarnings(nodeUnit, undefined)).toEqual([]);
+    expect(outdatedLocationWarnings(null, outdated)).toEqual([]);
+  });
+
+  it('flags the 17 Squad Arena Store units in farming.json', () => {
+    const flagged = Object.values(farming.units).filter(
+      (unit) => outdatedLocationWarnings(unit, farming.outdatedLocations).length > 0,
+    );
+    expect(flagged.length).toBe(17);
   });
 });
 

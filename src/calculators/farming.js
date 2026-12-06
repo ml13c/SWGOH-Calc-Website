@@ -57,6 +57,32 @@ export function battlesPerDay(refreshes) {
 }
 
 /**
+ * @typedef {object} OutdatedLocationWarning
+ * @property {string} location
+ * @property {string} reason
+ * @property {boolean} affectsDays  the day count includes shipment shards that may have come from here
+ */
+
+/**
+ * Warnings for a unit's locations that farming.json flags as out of date
+ * (e.g. Squad Arena Store after Squad Arena was retired).
+ *
+ * @param {FarmingUnit | null | undefined} unit
+ * @param {Record<string, { reason: string }> | undefined} outdatedLocations
+ * @returns {OutdatedLocationWarning[]}
+ */
+export function outdatedLocationWarnings(unit, outdatedLocations) {
+  if (!unit || !outdatedLocations) return [];
+  return unit.locations
+    .filter((location) => outdatedLocations[location])
+    .map((location) => ({
+      location,
+      reason: outdatedLocations[location].reason,
+      affectsDays: unit.shipmentShardsPerDay > 0 && /store$/i.test(location),
+    }));
+}
+
+/**
  * Days to farm a unit to 7 stars.
  *
  * @param {object} input

@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from 'react-router';
 import styles from './App.module.css';
 import Sidebar from './components/Sidebar.jsx';
 import Starfield from './components/Starfield.jsx';
+import farming from './data/farming.json';
 import meta from './data/meta.json';
 import Characters from './pages/Characters.jsx';
 import Contact from './pages/Contact.jsx';
@@ -23,7 +24,9 @@ export default function App() {
       <Sidebar />
       <main className={styles.main}>
         <h1>SWGOH Farming Calculator</h1>
-        <p>Data updated: {formatDate(meta.dataUpdated)}</p>
+        <p>
+          Data updated: {formatDate(meta.dataUpdated)} · Farm locations last checked: {formatDate(farming.checked)}
+        </p>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/characters" element={<Characters />} />

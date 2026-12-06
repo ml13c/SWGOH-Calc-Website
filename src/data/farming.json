@@ -2,6 +2,12 @@
   "source": "Migrated from the 2023 site (legacy/index.js), originally compiled by hand from swgoh.gg unit pages.",
   "checked": "2023-11-27",
   "keyFormat": "name-slug",
+  "outdatedLocations": {
+    "Squad Arena Store": {
+      "reason": "Squad Arena was retired in the May 2026 update and replaced by Era Arena, so this store may no longer sell these shards.",
+      "since": "2026-05-04"
+    }
+  },
   "units": {
     "0-0-0": {
       "name": "0-0-0",
