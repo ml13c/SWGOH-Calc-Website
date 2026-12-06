@@ -8,6 +8,8 @@ const LEVELS = Object.keys(relics.levels)
   .map(Number)
   .sort((a, b) => a - b);
 
+const number = new Intl.NumberFormat('en-US');
+
 export default function Relics() {
   const [current, setCurrent] = useState('');
   const [desired, setDesired] = useState('');
@@ -77,16 +79,26 @@ export default function Relics() {
             <ul className={styles.list}>
               {result.materials.map((material) => (
                 <li key={material.key}>
-                  {material.name}: {material.amount}
+                  {material.name}: {number.format(material.amount)}
                 </li>
               ))}
             </ul>
-            <p className={styles.result}>Days to farm Flawed: {Math.round(result.signalDays.Flawed)}</p>
-            <p>Days to farm Incomplete: {Math.round(result.signalDays.Incomplete)}</p>
-            <p>Days to farm Fragmented: {Math.round(result.signalDays.Fragmented)}</p>
-            <p>
-              Total days to farm signal data: <strong>{Math.round(result.totalSignalDays)}</strong>
-            </p>
+            {result.signal.length > 0 && (
+              <>
+                <div className={styles.result}>
+                  {result.signal.map((item) => (
+                    <p key={item.key}>
+                      Days to farm {item.name}:{' '}
+                      {item.days === null ? <span className={styles.hint}>no drop rate known yet</span> : Math.round(item.days)}
+                    </p>
+                  ))}
+                </div>
+                <p>
+                  Total days to farm signal data: <strong>{Math.round(result.totalSignalDays)}</strong>
+                  {result.unknownSignal.length > 0 && ` (not counting ${result.unknownSignal.join(', ')})`}
+                </p>
+              </>
+            )}
           </>
         )}
       </div>

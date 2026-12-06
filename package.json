@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "lint": "eslint .",
+    "update-data": "node scripts/update-data/index.js",
     "validate-data": "node scripts/validate-data.js",
     "migrate-legacy": "node scripts/migrate-legacy.js"
   },

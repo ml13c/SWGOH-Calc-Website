@@ -3,11 +3,13 @@ import farming from './farming.json';
 import meta from './meta.json';
 import relics from './relics.json';
 import rewards from './rewards.json';
-import { farmingSchema, farmingUnitSchema, metaSchema, relicsSchema, rewardsSchema } from './schemas.js';
+import { farmingSchema, farmingUnitSchema, metaSchema, relicsSchema, rewardsSchema, unitsSchema } from './schemas.js';
+import units from './units.json';
 
 describe('data files', () => {
   it.each([
     ['farming.json', farmingSchema, farming],
+    ['units.json', unitsSchema, units],
     ['relics.json', relicsSchema, relics],
     ['rewards.json', rewardsSchema, rewards],
     ['meta.json', metaSchema, meta],

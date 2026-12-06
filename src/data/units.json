@@ -1,0 +1,2952 @@
+{
+  "source": "Game data from github.com/swgoh-utils/gamedata (same data as swgoh-comlink)",
+  "units": [
+    {
+      "key": "0-0-0",
+      "baseId": "TRIPLEZERO",
+      "name": "0-0-0",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "4-lom",
+      "baseId": "4LOM",
+      "name": "4-LOM",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "50r-t",
+      "baseId": "50RT",
+      "name": "50R-T",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "aayla-secura",
+      "baseId": "AAYLASECURA",
+      "name": "Aayla Secura",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "adelphi-ranger",
+      "baseId": "ADELPHIRANGER",
+      "name": "Adelphi Ranger",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "admiral-ackbar",
+      "baseId": "ADMIRALACKBAR",
+      "name": "Admiral Ackbar",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "admiral-piett",
+      "baseId": "ADMIRALPIETT",
+      "name": "Admiral Piett",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "admiral-raddus",
+      "baseId": "ADMIRALRADDUS",
+      "name": "Admiral Raddus",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "admiral-trench",
+      "baseId": "TRENCH",
+      "name": "Admiral Trench",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ahsoka-tano",
+      "baseId": "GLAHSOKATANO",
+      "name": "Ahsoka Tano",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ahsoka-tano-fulcrum",
+      "baseId": "FULCRUMAHSOKA",
+      "name": "Ahsoka Tano (Fulcrum)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ahsoka-tano-snips",
+      "baseId": "AHSOKATANO",
+      "name": "Ahsoka Tano (Snips)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ahsoka-tanos-jedi-starfighter",
+      "baseId": "JEDISTARFIGHTERAHSOKATANO",
+      "name": "Ahsoka Tano's Jedi Starfighter",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "amilyn-holdo",
+      "baseId": "AMILYNHOLDO",
+      "name": "Amilyn Holdo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "anakins-eta-2-starfighter",
+      "baseId": "JEDISTARFIGHTERANAKIN",
+      "name": "Anakin's Eta-2 Starfighter",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "arc-trooper",
+      "baseId": "ARCTROOPER501ST",
+      "name": "ARC Trooper",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "asajj-ventress",
+      "baseId": "ASAJVENTRESS",
+      "name": "Asajj Ventress",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "asajj-ventress-dark-disciple",
+      "baseId": "ASAJJDARKDISCIPLE",
+      "name": "Asajj Ventress (Dark Disciple)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "aurra-sing",
+      "baseId": "AURRA_SING",
+      "name": "Aurra Sing",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "b-28-extinction-class-bomber",
+      "baseId": "SITHBOMBER",
+      "name": "B-28 Extinction-class Bomber",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "b1-battle-droid",
+      "baseId": "B1BATTLEDROIDV2",
+      "name": "B1 Battle Droid",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "b2-super-battle-droid",
+      "baseId": "B2SUPERBATTLEDROID",
+      "name": "B2 Super Battle Droid",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "bail-organa",
+      "baseId": "BAILORGANA",
+      "name": "Bail Organa",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "barriss-offee",
+      "baseId": "BARRISSOFFEE",
+      "name": "Barriss Offee",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "bastila-shan",
+      "baseId": "BASTILASHAN",
+      "name": "Bastila Shan",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "bastila-shan-fallen",
+      "baseId": "BASTILASHANDARK",
+      "name": "Bastila Shan (Fallen)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "batcher",
+      "baseId": "BATCHERS3",
+      "name": "Batcher",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "baylan-skoll",
+      "baseId": "BAYLANSKOLL",
+      "name": "Baylan Skoll",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "baze-malbus",
+      "baseId": "BAZEMALBUS",
+      "name": "Baze Malbus",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "bb-8",
+      "baseId": "BB8",
+      "name": "BB-8",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ben-solo",
+      "baseId": "BENSOLO",
+      "name": "Ben Solo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "biggs-darklighter",
+      "baseId": "BIGGSDARKLIGHTER",
+      "name": "Biggs Darklighter",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "biggs-darklighters-x-wing",
+      "baseId": "XWINGRED3",
+      "name": "Biggs Darklighter's X-wing",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "bistan",
+      "baseId": "BISTAN",
+      "name": "Bistan",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "bistans-u-wing",
+      "baseId": "UWINGSCARIF",
+      "name": "Bistan's U-wing",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "bo-katan-mandalor",
+      "baseId": "MANDALORBOKATAN",
+      "name": "Bo-Katan (Mand'alor)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "bo-katan-kryze",
+      "baseId": "BOKATAN",
+      "name": "Bo-Katan Kryze",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "boba-fett",
+      "baseId": "BOBAFETT",
+      "name": "Boba Fett",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "boba-fett-scion-of-jango",
+      "baseId": "BOBAFETTSCION",
+      "name": "Boba Fett, Scion of Jango",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "bodhi-rook",
+      "baseId": "BODHIROOK",
+      "name": "Bodhi Rook",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "boss-nass",
+      "baseId": "BOSSNASS",
+      "name": "Boss Nass",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "bossk",
+      "baseId": "BOSSK",
+      "name": "Bossk",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "boushh-leia-organa",
+      "baseId": "BOUSHH",
+      "name": "Boushh (Leia Organa)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "brutus",
+      "baseId": "BRUTUS",
+      "name": "Brutus",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "bt-1",
+      "baseId": "BT1",
+      "name": "BT-1",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "btl-b-y-wing-starfighter",
+      "baseId": "YWINGCLONEWARS",
+      "name": "BTL-B Y-wing Starfighter",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "c-3po",
+      "baseId": "C3POLEGENDARY",
+      "name": "C-3PO",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "cad-bane",
+      "baseId": "CADBANE",
+      "name": "Cad Bane",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "cal-kestis",
+      "baseId": "CALKESTIS",
+      "name": "Cal Kestis",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "canderous-ordo",
+      "baseId": "CANDEROUSORDO",
+      "name": "Canderous Ordo",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "captain-carson-teva",
+      "baseId": "CARSONTEVA",
+      "name": "Captain Carson Teva",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "captain-drogan",
+      "baseId": "CAPTAINDROGAN",
+      "name": "Captain Drogan",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "captain-enoch",
+      "baseId": "CAPTAINENOCH",
+      "name": "Captain Enoch",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "captain-han-solo",
+      "baseId": "HOTHHAN",
+      "name": "Captain Han Solo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "captain-ithano",
+      "baseId": "ITHANO",
+      "name": "Captain Ithano",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "captain-phasma",
+      "baseId": "PHASMA",
+      "name": "Captain Phasma",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "captain-rex",
+      "baseId": "CAPTAINREX",
+      "name": "Captain Rex",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "captain-silvo",
+      "baseId": "CAPTAINSILVO",
+      "name": "Captain Silvo",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "captain-tarpals",
+      "baseId": "CAPTAINTARPALS",
+      "name": "Captain Tarpals",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "cara-dune",
+      "baseId": "CARADUNE",
+      "name": "Cara Dune",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "carth-onasi",
+      "baseId": "CARTHONASI",
+      "name": "Carth Onasi",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "cassian-andor",
+      "baseId": "CASSIANANDOR",
+      "name": "Cassian Andor",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "cassian-andor-undercover",
+      "baseId": "CASSIANUNDERCOVER",
+      "name": "Cassian Andor (Undercover)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "cassians-u-wing",
+      "baseId": "UWINGROGUEONE",
+      "name": "Cassian's U-wing",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "cc-1119-appo",
+      "baseId": "APPO",
+      "name": "CC-1119 \"Appo\"",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "cc-2224-cody",
+      "baseId": "CC2224",
+      "name": "CC-2224 \"Cody\"",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "cere-junda",
+      "baseId": "CEREJUNDA",
+      "name": "Cere Junda",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "chewbacca",
+      "baseId": "CHEWBACCALEGENDARY",
+      "name": "Chewbacca",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "chief-chirpa",
+      "baseId": "CHIEFCHIRPA",
+      "name": "Chief Chirpa",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "chief-nebit",
+      "baseId": "CHIEFNEBIT",
+      "name": "Chief Nebit",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "chimaera",
+      "baseId": "CAPITALCHIMAERA",
+      "name": "Chimaera",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "chirrut-imwe",
+      "baseId": "CHIRRUTIMWE",
+      "name": "Chirrut Îmwe",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "chopper",
+      "baseId": "CHOPPERS3",
+      "name": "Chopper",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "cinta-kaz",
+      "baseId": "CINTA",
+      "name": "Cinta Kaz",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "clone-sergeant-phase-i",
+      "baseId": "CLONESERGEANTPHASEI",
+      "name": "Clone Sergeant - Phase I",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "clone-sergeants-arc-170",
+      "baseId": "ARC170CLONESERGEANT",
+      "name": "Clone Sergeant's ARC-170",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "clone-wars-chewbacca",
+      "baseId": "CLONEWARSCHEWBACCA",
+      "name": "Clone Wars Chewbacca",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "cobb-vanth",
+      "baseId": "COBBVANTH",
+      "name": "Cobb Vanth",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "colonel-starck",
+      "baseId": "COLONELSTARCK",
+      "name": "Colonel Starck",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "colonel-ward",
+      "baseId": "BISHOP",
+      "name": "Colonel Ward",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "comeuppance",
+      "baseId": "COMEUPPANCE",
+      "name": "Comeuppance",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "commander-ahsoka-tano",
+      "baseId": "COMMANDERAHSOKA",
+      "name": "Commander Ahsoka Tano",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "commander-luke-skywalker",
+      "baseId": "COMMANDERLUKESKYWALKER",
+      "name": "Commander Luke Skywalker",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "coruscant-underworld-police",
+      "baseId": "CORUSCANTUNDERWORLDPOLICE",
+      "name": "Coruscant Underworld Police",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "count-dooku",
+      "baseId": "COUNTDOOKU",
+      "name": "Count Dooku",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "crosshair-scarred",
+      "baseId": "CROSSHAIRS3",
+      "name": "Crosshair (Scarred)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ct-21-0408-echo",
+      "baseId": "CT210408",
+      "name": "CT-21-0408 \"Echo\"",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ct-5555-fives",
+      "baseId": "CT5555",
+      "name": "CT-5555 \"Fives\"",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ct-7567-rex",
+      "baseId": "CT7567",
+      "name": "CT-7567 \"Rex\"",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "cx-2",
+      "baseId": "OPERATIVE",
+      "name": "CX-2",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "dark-trooper",
+      "baseId": "DARKTROOPER",
+      "name": "Dark Trooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "dark-trooper-moff-gideon",
+      "baseId": "MOFFGIDEONS3",
+      "name": "Dark Trooper Moff Gideon",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-bane",
+      "baseId": "DARTHBANE",
+      "name": "Darth Bane",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-jar-jar",
+      "baseId": "DARTHJARJAR",
+      "name": "Darth Jar Jar",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-malak",
+      "baseId": "DARTHMALAK",
+      "name": "Darth Malak",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-malgus",
+      "baseId": "DARTHMALGUS",
+      "name": "Darth Malgus",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-maul",
+      "baseId": "MAUL",
+      "name": "Darth Maul",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-nihilus",
+      "baseId": "DARTHNIHILUS",
+      "name": "Darth Nihilus",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-revan",
+      "baseId": "DARTHREVAN",
+      "name": "Darth Revan",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-sidious",
+      "baseId": "DARTHSIDIOUS",
+      "name": "Darth Sidious",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-sion",
+      "baseId": "DARTHSION",
+      "name": "Darth Sion",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-talon",
+      "baseId": "DARTHTALON",
+      "name": "Darth Talon",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-traya",
+      "baseId": "DARTHTRAYA",
+      "name": "Darth Traya",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-vader",
+      "baseId": "VADER",
+      "name": "Darth Vader",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "darth-vader-duels-end",
+      "baseId": "VADERDUELSEND",
+      "name": "Darth Vader (Duel's End)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "dash-rendar",
+      "baseId": "DASHRENDAR",
+      "name": "Dash Rendar",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "dathcha",
+      "baseId": "DATHCHA",
+      "name": "Dathcha",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "death-trooper",
+      "baseId": "DEATHTROOPER",
+      "name": "Death Trooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "death-trooper-peridea",
+      "baseId": "DEATHTROOPERPERIDEA",
+      "name": "Death Trooper (Peridea)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "dedra-meero",
+      "baseId": "DEDRAMEERO",
+      "name": "Dedra Meero",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "dengar",
+      "baseId": "DENGAR",
+      "name": "Dengar",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "depa-billaba",
+      "baseId": "DEPABILLABA",
+      "name": "Depa Billaba",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "director-krennic",
+      "baseId": "DIRECTORKRENNIC",
+      "name": "Director Krennic",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "disguised-clone-trooper",
+      "baseId": "DISGUISEDCLONETROOPER",
+      "name": "Disguised Clone Trooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "doctor-aphra",
+      "baseId": "DOCTORAPHRA",
+      "name": "Doctor Aphra",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "droideka",
+      "baseId": "DROIDEKA",
+      "name": "Droideka",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ebon-hawk",
+      "baseId": "EBONHAWK",
+      "name": "Ebon Hawk",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "echo",
+      "baseId": "BADBATCHECHO",
+      "name": "Echo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "edrio-two-tubes",
+      "baseId": "EDRIOTWOTUBES",
+      "name": "Edrio Two Tubes",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "eeth-koth",
+      "baseId": "EETHKOTH",
+      "name": "Eeth Koth",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "eighth-brother",
+      "baseId": "EIGHTHBROTHER",
+      "name": "Eighth Brother",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "embo",
+      "baseId": "EMBO",
+      "name": "Embo",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "embo-keibu",
+      "baseId": "EMBOANDKEIBU",
+      "name": "Embo & Keibu",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "emperor-palpatine",
+      "baseId": "EMPERORPALPATINE",
+      "name": "Emperor Palpatine",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "emperors-shuttle",
+      "baseId": "EMPERORSSHUTTLE",
+      "name": "Emperor's Shuttle",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "endurance",
+      "baseId": "CAPITALJEDICRUISER",
+      "name": "Endurance",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "enfys-nest",
+      "baseId": "ENFYSNEST",
+      "name": "Enfys Nest",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ewok-elder",
+      "baseId": "EWOKELDER",
+      "name": "Ewok Elder",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ewok-scout",
+      "baseId": "EWOKSCOUT",
+      "name": "Ewok Scout",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "executor",
+      "baseId": "CAPITALEXECUTOR",
+      "name": "Executor",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "executrix",
+      "baseId": "CAPITALSTARDESTROYER",
+      "name": "Executrix",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "ezra-bridger",
+      "baseId": "EZRABRIDGERS3",
+      "name": "Ezra Bridger",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ezra-bridger-exile",
+      "baseId": "EZRAEXILE",
+      "name": "Ezra Bridger (Exile)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "fennec-shand",
+      "baseId": "FENNECSHAND",
+      "name": "Fennec Shand",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "fifth-brother",
+      "baseId": "FIFTHBROTHER",
+      "name": "Fifth Brother",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "finalizer",
+      "baseId": "CAPITALFINALIZER",
+      "name": "Finalizer",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "finn",
+      "baseId": "FINN",
+      "name": "Finn",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "first-order-executioner",
+      "baseId": "FIRSTORDEREXECUTIONER",
+      "name": "First Order Executioner",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "first-order-officer",
+      "baseId": "FIRSTORDEROFFICERMALE",
+      "name": "First Order Officer",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "first-order-sf-tie-fighter",
+      "baseId": "TIEFIGHTERFOSF",
+      "name": "First Order SF TIE Fighter",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "first-order-sf-tie-pilot",
+      "baseId": "FIRSTORDERSPECIALFORCESPILOT",
+      "name": "First Order SF TIE Pilot",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "first-order-stormtrooper",
+      "baseId": "FIRSTORDERTROOPER",
+      "name": "First Order Stormtrooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "first-order-tie-fighter",
+      "baseId": "TIEFIGHTERFIRSTORDER",
+      "name": "First Order TIE Fighter",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "first-order-tie-pilot",
+      "baseId": "FIRSTORDERTIEPILOT",
+      "name": "First Order TIE Pilot",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "fury-class-interceptor",
+      "baseId": "FURYCLASSINTERCEPTOR",
+      "name": "Fury-class Interceptor",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "gamorrean-guard",
+      "baseId": "GAMORREANGUARD",
+      "name": "Gamorrean Guard",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "gar-saxon",
+      "baseId": "GARSAXON",
+      "name": "Gar Saxon",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "garazeb-zeb-orrelios",
+      "baseId": "ZEBS3",
+      "name": "Garazeb \"Zeb\" Orrelios",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "gauntlet-starfighter",
+      "baseId": "GAUNTLETSTARFIGHTER",
+      "name": "Gauntlet Starfighter",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "general-draven",
+      "baseId": "GENERALDRAVEN",
+      "name": "General Draven",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "general-grievous",
+      "baseId": "GRIEVOUS",
+      "name": "General Grievous",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "general-hux",
+      "baseId": "GENERALHUX",
+      "name": "General Hux",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "general-kenobi",
+      "baseId": "GENERALKENOBI",
+      "name": "General Kenobi",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "general-merrick",
+      "baseId": "GENERALMERRICK",
+      "name": "General Merrick",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "general-skywalker",
+      "baseId": "GENERALSKYWALKER",
+      "name": "General Skywalker",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "general-syndulla",
+      "baseId": "GENERALSYNDULLA",
+      "name": "General Syndulla",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "general-veers",
+      "baseId": "VEERS",
+      "name": "General Veers",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "geonosian-brood-alpha",
+      "baseId": "GEONOSIANBROODALPHA",
+      "name": "Geonosian Brood Alpha",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "geonosian-soldier",
+      "baseId": "GEONOSIANSOLDIER",
+      "name": "Geonosian Soldier",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "geonosian-soldiers-starfighter",
+      "baseId": "GEONOSIANSTARFIGHTER2",
+      "name": "Geonosian Soldier's Starfighter",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "geonosian-spy",
+      "baseId": "GEONOSIANSPY",
+      "name": "Geonosian Spy",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "geonosian-spys-starfighter",
+      "baseId": "GEONOSIANSTARFIGHTER3",
+      "name": "Geonosian Spy's Starfighter",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "ghost",
+      "baseId": "GHOST",
+      "name": "Ghost",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "grand-admiral-thrawn",
+      "baseId": "GRANDADMIRALTHRAWN",
+      "name": "Grand Admiral Thrawn",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "grand-inquisitor",
+      "baseId": "GRANDINQUISITOR",
+      "name": "Grand Inquisitor",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "grand-master-yoda",
+      "baseId": "GRANDMASTERYODA",
+      "name": "Grand Master Yoda",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "grand-moff-tarkin",
+      "baseId": "GRANDMOFFTARKIN",
+      "name": "Grand Moff Tarkin",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "great-mothers",
+      "baseId": "GREATMOTHERS",
+      "name": "Great Mothers",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "greedo",
+      "baseId": "GREEDO",
+      "name": "Greedo",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "greef-karga",
+      "baseId": "GREEFKARGA",
+      "name": "Greef Karga",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "grogu-anzellans",
+      "baseId": "GOPHERANTS",
+      "name": "Grogu & Anzellans",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "gungan-boomadier",
+      "baseId": "BOOMADIER",
+      "name": "Gungan Boomadier",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "gungan-phalanx",
+      "baseId": "GUNGANPHALANX",
+      "name": "Gungan Phalanx",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "han-solo",
+      "baseId": "HANSOLO",
+      "name": "Han Solo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "hans-millennium-falcon",
+      "baseId": "MILLENNIUMFALCON",
+      "name": "Han's Millennium Falcon",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "hera-syndulla",
+      "baseId": "HERASYNDULLAS3",
+      "name": "Hera Syndulla",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "hermit-yoda",
+      "baseId": "HERMITYODA",
+      "name": "Hermit Yoda",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "hk-47",
+      "baseId": "HK47",
+      "name": "HK-47",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "home-one",
+      "baseId": "CAPITALMONCALAMARICRUISER",
+      "name": "Home One",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "hondo-ohnaka",
+      "baseId": "HONDO",
+      "name": "Hondo Ohnaka",
+      "combatType": "character",
+      "alignment": "neutral"
+    },
+    {
+      "key": "hoth-rebel-scout",
+      "baseId": "HOTHREBELSCOUT",
+      "name": "Hoth Rebel Scout",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "hoth-rebel-soldier",
+      "baseId": "HOTHREBELSOLDIER",
+      "name": "Hoth Rebel Soldier",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "hounds-tooth",
+      "baseId": "HOUNDSTOOTH",
+      "name": "Hound's Tooth",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "hunter",
+      "baseId": "BADBATCHHUNTER",
+      "name": "Hunter",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "hunter-mercenary",
+      "baseId": "HUNTERS3",
+      "name": "Hunter (Mercenary)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "huyang",
+      "baseId": "HUYANG",
+      "name": "Huyang",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "hyena-bomber",
+      "baseId": "HYENABOMBER",
+      "name": "Hyena Bomber",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "iden-versio",
+      "baseId": "IDENVERSIOEMPIRE",
+      "name": "Iden Versio",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ig-100-magnaguard",
+      "baseId": "MAGNAGUARD",
+      "name": "IG-100 MagnaGuard",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ig-11",
+      "baseId": "IG11",
+      "name": "IG-11",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ig-12-grogu",
+      "baseId": "IG12",
+      "name": "IG-12 & Grogu",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ig-2000",
+      "baseId": "IG2000",
+      "name": "IG-2000",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "ig-86-sentinel-droid",
+      "baseId": "IG86SENTINELDROID",
+      "name": "IG-86 Sentinel Droid",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ig-88",
+      "baseId": "IG88",
+      "name": "IG-88",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ig-90",
+      "baseId": "IG90",
+      "name": "IG-90",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ima-gun-di",
+      "baseId": "IMAGUNDI",
+      "name": "Ima-Gun Di",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "imperial-probe-droid",
+      "baseId": "IMPERIALPROBEDROID",
+      "name": "Imperial Probe Droid",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "imperial-super-commando",
+      "baseId": "IMPERIALSUPERCOMMANDO",
+      "name": "Imperial Super Commando",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "imperial-tie-bomber",
+      "baseId": "TIEBOMBERIMPERIAL",
+      "name": "Imperial TIE Bomber",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "imperial-tie-fighter",
+      "baseId": "TIEFIGHTERIMPERIAL",
+      "name": "Imperial TIE Fighter",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "inquisitor-barriss",
+      "baseId": "INQUISITORBARRISS",
+      "name": "Inquisitor Barriss",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "jabba-the-hutt",
+      "baseId": "JABBATHEHUTT",
+      "name": "Jabba the Hutt",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "jango-fett",
+      "baseId": "JANGOFETT",
+      "name": "Jango Fett",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "jar-jar-binks",
+      "baseId": "JARJARBINKS",
+      "name": "Jar Jar Binks",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jawa",
+      "baseId": "JAWA",
+      "name": "Jawa",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jawa-engineer",
+      "baseId": "JAWAENGINEER",
+      "name": "Jawa Engineer",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jawa-scavenger",
+      "baseId": "JAWASCAVENGER",
+      "name": "Jawa Scavenger",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jaxxon",
+      "baseId": "JAXXON",
+      "name": "Jaxxon",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-consular",
+      "baseId": "JEDIKNIGHTCONSULAR",
+      "name": "Jedi Consular",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-consulars-starfighter",
+      "baseId": "JEDISTARFIGHTERCONSULAR",
+      "name": "Jedi Consular's Starfighter",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-knight-anakin",
+      "baseId": "ANAKINKNIGHT",
+      "name": "Jedi Knight Anakin",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-knight-cal-kestis",
+      "baseId": "JEDIKNIGHTCAL",
+      "name": "Jedi Knight Cal Kestis",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-knight-guardian",
+      "baseId": "JEDIKNIGHTGUARDIAN",
+      "name": "Jedi Knight Guardian",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-knight-luke-skywalker",
+      "baseId": "JEDIKNIGHTLUKE",
+      "name": "Jedi Knight Luke Skywalker",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-knight-revan",
+      "baseId": "JEDIKNIGHTREVAN",
+      "name": "Jedi Knight Revan",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-master-kenobi",
+      "baseId": "JEDIMASTERKENOBI",
+      "name": "Jedi Master Kenobi",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-master-luke-skywalker",
+      "baseId": "GRANDMASTERLUKE",
+      "name": "Jedi Master Luke Skywalker",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jedi-master-mace-windu",
+      "baseId": "JEDIMASTERMACEWINDU",
+      "name": "Jedi Master Mace Windu",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jocasta-nu",
+      "baseId": "JOCASTANU",
+      "name": "Jocasta Nu",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jolee-bindo",
+      "baseId": "JOLEEBINDO",
+      "name": "Jolee Bindo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "juhani",
+      "baseId": "JUHANI",
+      "name": "Juhani",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jyn-erso",
+      "baseId": "JYNERSO",
+      "name": "Jyn Erso",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "jyn-erso-undercover",
+      "baseId": "JYNERSOUNDERCOVER",
+      "name": "Jyn Erso (Undercover)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "k-2so",
+      "baseId": "K2SO",
+      "name": "K-2SO",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "kanan-jarrus",
+      "baseId": "KANANJARRUSS3",
+      "name": "Kanan Jarrus",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "kelleran-beq",
+      "baseId": "KELLERANBEQ",
+      "name": "Kelleran Beq",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "ki-adi-mundi",
+      "baseId": "KIADIMUNDI",
+      "name": "Ki-Adi-Mundi",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "kit-fisto",
+      "baseId": "KITFISTO",
+      "name": "Kit Fisto",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "kix",
+      "baseId": "KIX",
+      "name": "Kix",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "kleya-marki",
+      "baseId": "KLEYA",
+      "name": "Kleya Marki",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "krrsantan",
+      "baseId": "KRRSANTAN",
+      "name": "Krrsantan",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "kuiil",
+      "baseId": "KUIIL",
+      "name": "Kuiil",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "kx-security-droid",
+      "baseId": "KXSECURITYDROID",
+      "name": "KX Security Droid",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "kyle-katarn",
+      "baseId": "KYLEKATARN",
+      "name": "Kyle Katarn",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "kylo-ren",
+      "baseId": "KYLOREN",
+      "name": "Kylo Ren",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "kylo-ren-unmasked",
+      "baseId": "KYLORENUNMASKED",
+      "name": "Kylo Ren (Unmasked)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "kylo-rens-command-shuttle",
+      "baseId": "COMMANDSHUTTLE",
+      "name": "Kylo Ren's Command Shuttle",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "l3-37",
+      "baseId": "L3_37",
+      "name": "L3-37",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "lando-calrissian",
+      "baseId": "ADMINISTRATORLANDO",
+      "name": "Lando Calrissian",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "landos-millennium-falcon",
+      "baseId": "MILLENNIUMFALCONPRISTINE",
+      "name": "Lando's Millennium Falcon",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "leia-jedi-training",
+      "baseId": "LEIAJEDITRAINING",
+      "name": "Leia (Jedi Training)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "leia-organa",
+      "baseId": "GLLEIA",
+      "name": "Leia Organa",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "leviathan",
+      "baseId": "CAPITALLEVIATHAN",
+      "name": "Leviathan",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "lobot",
+      "baseId": "LOBOT",
+      "name": "Lobot",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "logray",
+      "baseId": "LOGRAY",
+      "name": "Logray",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "lord-vader",
+      "baseId": "LORDVADER",
+      "name": "Lord Vader",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "luke-skywalker-farmboy",
+      "baseId": "LUKESKYWALKER",
+      "name": "Luke Skywalker (Farmboy)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "luminara-unduli",
+      "baseId": "LUMINARAUNDULI",
+      "name": "Luminara Unduli",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "luthen-rael",
+      "baseId": "LUTHENRAEL",
+      "name": "Luthen Rael",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "mace-windu",
+      "baseId": "MACEWINDU",
+      "name": "Mace Windu",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "magmatrooper",
+      "baseId": "MAGMATROOPER",
+      "name": "Magmatrooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "major-partagaz",
+      "baseId": "MAJORPARTAGAZ",
+      "name": "Major Partagaz",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "malevolence",
+      "baseId": "CAPITALMALEVOLENCE",
+      "name": "Malevolence",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "mara-jade-skywalker",
+      "baseId": "MARAJADESKYWALKER",
+      "name": "Mara Jade Skywalker",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "mara-jade-the-emperors-hand",
+      "baseId": "MARAJADE",
+      "name": "Mara Jade, The Emperor's Hand",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "marauder",
+      "baseId": "MARAUDER",
+      "name": "Marauder",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "mark-vi-interceptor",
+      "baseId": "SITHSUPREMACYCLASS",
+      "name": "Mark VI Interceptor",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "marrok",
+      "baseId": "MARROK",
+      "name": "Marrok",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "master-qui-gon",
+      "baseId": "MASTERQUIGON",
+      "name": "Master Qui-Gon",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "maul",
+      "baseId": "MAULS7",
+      "name": "Maul",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "maul-hate-fueled",
+      "baseId": "MAULHATEFUELED",
+      "name": "Maul (Hate-Fueled)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "maz-kanata",
+      "baseId": "MAZKANATA",
+      "name": "Maz Kanata",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "mercenary-guard-droid-b1",
+      "baseId": "B1MERCDROID",
+      "name": "Mercenary Guard Droid (B1)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "merrin",
+      "baseId": "MERRIN",
+      "name": "Merrin",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "mg-100-starfortress-sf-17",
+      "baseId": "MG100STARFORTRESSSF17",
+      "name": "MG-100 StarFortress SF-17",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "mission-vao",
+      "baseId": "MISSIONVAO",
+      "name": "Mission Vao",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "mob-enforcer",
+      "baseId": "HUMANTHUG",
+      "name": "Mob Enforcer",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "moff-gideon",
+      "baseId": "MOFFGIDEONS1",
+      "name": "Moff Gideon",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "mon-mothma",
+      "baseId": "MONMOTHMA",
+      "name": "Mon Mothma",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "morgan-elsbeth",
+      "baseId": "MORGANELSBETH",
+      "name": "Morgan Elsbeth",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "moroff",
+      "baseId": "MOROFF",
+      "name": "Moroff",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "mother-talzin",
+      "baseId": "MOTHERTALZIN",
+      "name": "Mother Talzin",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "negotiator",
+      "baseId": "CAPITALNEGOTIATOR",
+      "name": "Negotiator",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "night-trooper",
+      "baseId": "NIGHTTROOPER",
+      "name": "Night Trooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "nightsister-acolyte",
+      "baseId": "NIGHTSISTERACOLYTE",
+      "name": "Nightsister Acolyte",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "nightsister-initiate",
+      "baseId": "NIGHTSISTERINITIATE",
+      "name": "Nightsister Initiate",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "nightsister-spirit",
+      "baseId": "NIGHTSISTERSPIRIT",
+      "name": "Nightsister Spirit",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "nightsister-zombie",
+      "baseId": "NIGHTSISTERZOMBIE",
+      "name": "Nightsister Zombie",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ninth-sister",
+      "baseId": "NINTHSISTER",
+      "name": "Ninth Sister",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "nute-gunray",
+      "baseId": "NUTEGUNRAY",
+      "name": "Nute Gunray",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "obi-wan-kenobi-old-ben",
+      "baseId": "OLDBENKENOBI",
+      "name": "Obi-Wan Kenobi (Old Ben)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "old-daka",
+      "baseId": "DAKA",
+      "name": "Old Daka",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "omega",
+      "baseId": "BADBATCHOMEGA",
+      "name": "Omega",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "omega-fugitive",
+      "baseId": "OMEGAS3",
+      "name": "Omega (Fugitive)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "outrider",
+      "baseId": "OUTRIDER",
+      "name": "Outrider",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "padawan-obi-wan",
+      "baseId": "PADAWANOBIWAN",
+      "name": "Padawan Obi-Wan",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "padawan-sabine-wren",
+      "baseId": "PADAWANSABINE",
+      "name": "Padawan Sabine Wren",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "padme-amidala",
+      "baseId": "PADMEAMIDALA",
+      "name": "Padmé Amidala",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "pao",
+      "baseId": "PAO",
+      "name": "Pao",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "paploo",
+      "baseId": "PAPLOO",
+      "name": "Paploo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "paz-vizsla",
+      "baseId": "PAZVIZSLA",
+      "name": "Paz Vizsla",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "phantom-ii",
+      "baseId": "PHANTOM2",
+      "name": "Phantom II",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "pirate-king-hondo-ohnaka",
+      "baseId": "GLHONDO",
+      "name": "Pirate King Hondo Ohnaka",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "plo-koon",
+      "baseId": "PLOKOON",
+      "name": "Plo Koon",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "plo-koons-jedi-starfighter",
+      "baseId": "BLADEOFDORIN",
+      "name": "Plo Koon's Jedi Starfighter",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "poe-dameron",
+      "baseId": "POE",
+      "name": "Poe Dameron",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "poe-damerons-x-wing",
+      "baseId": "XWINGBLACKONE",
+      "name": "Poe Dameron's X-wing",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "poggle-the-lesser",
+      "baseId": "POGGLETHELESSER",
+      "name": "Poggle the Lesser",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "princess-kneesaa",
+      "baseId": "PRINCESSKNEESAA",
+      "name": "Princess Kneesaa",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "princess-leia",
+      "baseId": "PRINCESSLEIA",
+      "name": "Princess Leia",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "profundity",
+      "baseId": "CAPITALPROFUNDITY",
+      "name": "Profundity",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "punishing-one",
+      "baseId": "PUNISHINGONE",
+      "name": "Punishing One",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "qira",
+      "baseId": "QIRA",
+      "name": "Qi'ra",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "queen-amidala",
+      "baseId": "QUEENAMIDALA",
+      "name": "Queen Amidala",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "qui-gon-jinn",
+      "baseId": "QUIGONJINN",
+      "name": "Qui-Gon Jinn",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "quiggold",
+      "baseId": "QUIGGOLD",
+      "name": "Quiggold",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "r2-d2",
+      "baseId": "R2D2_LEGENDARY",
+      "name": "R2-D2",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "r5-d4",
+      "baseId": "R5D4",
+      "name": "R5-D4",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "raddus",
+      "baseId": "CAPITALRADDUS",
+      "name": "Raddus",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "range-trooper",
+      "baseId": "RANGETROOPER",
+      "name": "Range Trooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ravens-claw",
+      "baseId": "RAVENSCLAW",
+      "name": "Raven's Claw",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "razor-crest",
+      "baseId": "RAZORCREST",
+      "name": "Razor Crest",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "rc-1262-scorch",
+      "baseId": "SCORCH",
+      "name": "RC-1262 \"Scorch\"",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "rebel-b-wing",
+      "baseId": "BWINGREBEL",
+      "name": "Rebel B-wing",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "rebel-officer-leia-organa",
+      "baseId": "HOTHLEIA",
+      "name": "Rebel Officer Leia Organa",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "rebel-y-wing",
+      "baseId": "YWINGREBEL",
+      "name": "Rebel Y-wing",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "resistance-hero-finn",
+      "baseId": "EPIXFINN",
+      "name": "Resistance Hero Finn",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "resistance-hero-poe",
+      "baseId": "EPIXPOE",
+      "name": "Resistance Hero Poe",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "resistance-pilot",
+      "baseId": "RESISTANCEPILOT",
+      "name": "Resistance Pilot",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "resistance-trooper",
+      "baseId": "RESISTANCETROOPER",
+      "name": "Resistance Trooper",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "resistance-x-wing",
+      "baseId": "XWINGRESISTANCE",
+      "name": "Resistance X-wing",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "rexs-arc-170",
+      "baseId": "ARC170REX",
+      "name": "Rex's ARC-170",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "rey",
+      "baseId": "GLREY",
+      "name": "Rey",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "rey-dark-side-vision",
+      "baseId": "DARKREY",
+      "name": "Rey (Dark Side Vision)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "rey-jedi-training",
+      "baseId": "REYJEDITRAINING",
+      "name": "Rey (Jedi Training)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "rey-scavenger",
+      "baseId": "REY",
+      "name": "Rey (Scavenger)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "reys-millennium-falcon",
+      "baseId": "MILLENNIUMFALCONEP7",
+      "name": "Rey's Millennium Falcon",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "rogue-one",
+      "baseId": "ROGUEONESHIP",
+      "name": "Rogue One",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "rose-tico",
+      "baseId": "ROSETICO",
+      "name": "Rose Tico",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "rotta-the-hutt",
+      "baseId": "RACCOON",
+      "name": "Rotta the Hutt",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "royal-guard",
+      "baseId": "ROYALGUARD",
+      "name": "Royal Guard",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "sabine-wren",
+      "baseId": "SABINEWRENS3",
+      "name": "Sabine Wren",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "sana-starros",
+      "baseId": "SANASTARROS",
+      "name": "Sana Starros",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "satele-shan",
+      "baseId": "SATELESHAN",
+      "name": "Satele Shan",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "savage-opress",
+      "baseId": "SAVAGEOPRESS",
+      "name": "Savage Opress",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "saw-gerrera",
+      "baseId": "SAWGERRERA",
+      "name": "Saw Gerrera",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "scarif-rebel-pathfinder",
+      "baseId": "SCARIFREBEL",
+      "name": "Scarif Rebel Pathfinder",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "scimitar",
+      "baseId": "SITHINFILTRATOR",
+      "name": "Scimitar",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "scout-trooper",
+      "baseId": "SCOUTTROOPER_V3",
+      "name": "Scout Trooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "scythe",
+      "baseId": "SCYTHE",
+      "name": "Scythe",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "second-sister",
+      "baseId": "SECONDSISTER",
+      "name": "Second Sister",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "sergeant-melshi",
+      "baseId": "SERGEANTMELSHI",
+      "name": "Sergeant Melshi",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "seventh-sister",
+      "baseId": "SEVENTHSISTER",
+      "name": "Seventh Sister",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "shaak-ti",
+      "baseId": "SHAAKTI",
+      "name": "Shaak Ti",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "shin-hati",
+      "baseId": "SHINHATI",
+      "name": "Shin Hati",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "shoretrooper",
+      "baseId": "SHORETROOPER",
+      "name": "Shoretrooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "sith-assassin",
+      "baseId": "SITHASSASSIN",
+      "name": "Sith Assassin",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "sith-empire-trooper",
+      "baseId": "SITHTROOPER",
+      "name": "Sith Empire Trooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "sith-eternal-emperor",
+      "baseId": "SITHPALPATINE",
+      "name": "Sith Eternal Emperor",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "sith-fighter",
+      "baseId": "SITHFIGHTER",
+      "name": "Sith Fighter",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "sith-marauder",
+      "baseId": "SITHMARAUDER",
+      "name": "Sith Marauder",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "sith-trooper",
+      "baseId": "FOSITHTROOPER",
+      "name": "Sith Trooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "skiff-guard-lando-calrissian",
+      "baseId": "UNDERCOVERLANDO",
+      "name": "Skiff Guard (Lando Calrissian)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "slave-i",
+      "baseId": "SLAVE1",
+      "name": "Slave I",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "sm-33",
+      "baseId": "SM33",
+      "name": "SM-33",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "snowtrooper",
+      "baseId": "SNOWTROOPER",
+      "name": "Snowtrooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "snowtrooper-commander",
+      "baseId": "REMNANTSNOWCOMMANDER",
+      "name": "Snowtrooper Commander",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "stap",
+      "baseId": "STAP",
+      "name": "STAP",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "starkiller",
+      "baseId": "STARKILLER",
+      "name": "Starkiller",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "starkiller-luke-concept",
+      "baseId": "LUKESTARKILLER",
+      "name": "Starkiller (Luke Concept)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "stormtrooper",
+      "baseId": "STORMTROOPER",
+      "name": "Stormtrooper",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "stormtrooper-concept",
+      "baseId": "STORMTROOPERCONCEPT",
+      "name": "Stormtrooper (Concept)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "stormtrooper-han",
+      "baseId": "STORMTROOPERHAN",
+      "name": "Stormtrooper Han",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "stormtrooper-luke",
+      "baseId": "STORMTROOPERLUKE",
+      "name": "Stormtrooper Luke",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "sun-fac",
+      "baseId": "SUNFAC",
+      "name": "Sun Fac",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "sun-facs-geonosian-starfighter",
+      "baseId": "GEONOSIANSTARFIGHTER1",
+      "name": "Sun Fac's Geonosian Starfighter",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "supreme-leader-kylo-ren",
+      "baseId": "SUPREMELEADERKYLOREN",
+      "name": "Supreme Leader Kylo Ren",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "t3-m4",
+      "baseId": "T3_M4",
+      "name": "T3-M4",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "talia",
+      "baseId": "TALIA",
+      "name": "Talia",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "tarfful",
+      "baseId": "TARFFUL",
+      "name": "Tarfful",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "taron-malicos",
+      "baseId": "TARONMALICOS",
+      "name": "Taron Malicos",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "tech",
+      "baseId": "BADBATCHTECH",
+      "name": "Tech",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "teebo",
+      "baseId": "TEEBO",
+      "name": "Teebo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "temple-guard",
+      "baseId": "VANGUARDTEMPLEGUARD",
+      "name": "Temple Guard",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "the-armorer",
+      "baseId": "ARMORER",
+      "name": "The Armorer",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "the-mandalorian",
+      "baseId": "THEMANDALORIAN",
+      "name": "The Mandalorian",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "the-mandalorian-beskar-armor",
+      "baseId": "THEMANDALORIANBESKARARMOR",
+      "name": "The Mandalorian (Beskar Armor)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "the-mandalorian-and-grogu",
+      "baseId": "GLMANDOGROGU",
+      "name": "The Mandalorian and Grogu",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "the-ronin",
+      "baseId": "THERONIN",
+      "name": "The Ronin",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "the-stranger",
+      "baseId": "STRANGER",
+      "name": "The Stranger",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "third-sister",
+      "baseId": "THIRDSISTER",
+      "name": "Third Sister",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "threepio-chewie",
+      "baseId": "C3POCHEWBACCA",
+      "name": "Threepio & Chewie",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "tie-advanced-x1",
+      "baseId": "TIEADVANCED",
+      "name": "TIE Advanced x1",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "tie-dagger",
+      "baseId": "TIEDAGGER",
+      "name": "TIE Dagger",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "tie-defender",
+      "baseId": "TIEDEFENDER",
+      "name": "TIE Defender",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "tie-echelon",
+      "baseId": "FIRSTORDERTIEECHELON",
+      "name": "TIE Echelon",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "tie-fighter-pilot",
+      "baseId": "TIEFIGHTERPILOT",
+      "name": "TIE Fighter Pilot",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "tie-reaper",
+      "baseId": "TIEREAPER",
+      "name": "TIE Reaper",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "tie-silencer",
+      "baseId": "TIESILENCER",
+      "name": "TIE Silencer",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "tie-in-interceptor-prototype",
+      "baseId": "TIEINTERCEPTOR",
+      "name": "TIE/IN Interceptor Prototype",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "tusken-chieftain",
+      "baseId": "TUSKENCHIEFTAIN",
+      "name": "Tusken Chieftain",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "tusken-raider",
+      "baseId": "TUSKENRAIDER",
+      "name": "Tusken Raider",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "tusken-shaman",
+      "baseId": "TUSKENSHAMAN",
+      "name": "Tusken Shaman",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "tusken-warrior",
+      "baseId": "TUSKENHUNTRESS",
+      "name": "Tusken Warrior",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "ugnaught",
+      "baseId": "UGNAUGHT",
+      "name": "Ugnaught",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "umbaran-starfighter",
+      "baseId": "UMBARANSTARFIGHTER",
+      "name": "Umbaran Starfighter",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "urorrurrr",
+      "baseId": "URORRURRR",
+      "name": "URoRRuR'R'R",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "vandor-chewbacca",
+      "baseId": "YOUNGCHEWBACCA",
+      "name": "Vandor Chewbacca",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "vane",
+      "baseId": "VANE",
+      "name": "Vane",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "vel-sartha",
+      "baseId": "VEL",
+      "name": "Vel Sartha",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "veteran-smuggler-chewbacca",
+      "baseId": "SMUGGLERCHEWBACCA",
+      "name": "Veteran Smuggler Chewbacca",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "veteran-smuggler-han-solo",
+      "baseId": "SMUGGLERHAN",
+      "name": "Veteran Smuggler Han Solo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "visas-marr",
+      "baseId": "VISASMARR",
+      "name": "Visas Marr",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "vulture-droid",
+      "baseId": "VULTUREDROID",
+      "name": "Vulture Droid",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "wampa",
+      "baseId": "WAMPA",
+      "name": "Wampa",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "wat-tambor",
+      "baseId": "WATTAMBOR",
+      "name": "Wat Tambor",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "wedge-antilles",
+      "baseId": "WEDGEANTILLES",
+      "name": "Wedge Antilles",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "wedge-antilless-x-wing",
+      "baseId": "XWINGRED2",
+      "name": "Wedge Antilles's X-wing",
+      "combatType": "ship",
+      "alignment": "light"
+    },
+    {
+      "key": "wicket",
+      "baseId": "WICKET",
+      "name": "Wicket",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "wrecker",
+      "baseId": "BADBATCHWRECKER",
+      "name": "Wrecker",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "wrecker-mercenary",
+      "baseId": "WRECKERS3",
+      "name": "Wrecker (Mercenary)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "xanadu-blood",
+      "baseId": "XANADUBLOOD",
+      "name": "Xanadu Blood",
+      "combatType": "ship",
+      "alignment": "dark"
+    },
+    {
+      "key": "yoda-dark-side-vision",
+      "baseId": "YODADSV",
+      "name": "Yoda (Dark Side Vision)",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "yoda-chewie",
+      "baseId": "YODACHEWBACCA",
+      "name": "Yoda & Chewie",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "young-han-solo",
+      "baseId": "YOUNGHAN",
+      "name": "Young Han Solo",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "young-lando-calrissian",
+      "baseId": "YOUNGLANDO",
+      "name": "Young Lando Calrissian",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "zaalbar",
+      "baseId": "ZAALBAR",
+      "name": "Zaalbar",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "zam-wesell",
+      "baseId": "ZAMWESELL",
+      "name": "Zam Wesell",
+      "combatType": "character",
+      "alignment": "dark"
+    },
+    {
+      "key": "zeb-orrelios-new-republic-pilot",
+      "baseId": "RANGERZEB",
+      "name": "Zeb Orrelios (New Republic Pilot)",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "zorii-bliss",
+      "baseId": "ZORIIBLISS_V2",
+      "name": "Zorii Bliss",
+      "combatType": "character",
+      "alignment": "light"
+    },
+    {
+      "key": "zuckuss",
+      "baseId": "ZUCKUSS",
+      "name": "Zuckuss",
+      "combatType": "character",
+      "alignment": "dark"
+    }
+  ]
+}

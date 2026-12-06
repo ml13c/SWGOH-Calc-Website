@@ -7,9 +7,18 @@ import {
 import { isWholeNumber } from './input.js';
 
 /**
- * @typedef {object} RelicData
- * @property {Record<string, string>} materialNames            material key -> display name
- * @property {Record<string, Record<string, number>>} levels    relic level -> cumulative cost
+ * @typedef {object} RelicData  shape of src/data/relics.json
+ * @property {Record<string, string>} materialNames             material id -> display name
+ * @property {string[]} signalData                               ids of the signal data materials
+ * @property {Record<string, Record<string, number>>} levels     relic level -> cumulative cost
+ */
+
+/**
+ * @typedef {object} SignalDays
+ * @property {string} key
+ * @property {string} name
+ * @property {number} amount        still needed
+ * @property {number | null} days   null when there is no known drop rate
  */
 
 /**
@@ -17,8 +26,9 @@ import { isWholeNumber } from './input.js';
  * @property {'ok'} status
  * @property {{ key: string, name: string, amount: number }[]} materials  only materials still needed
  * @property {number} cantinaBattlesPerDay
- * @property {Record<'Fragmented' | 'Incomplete' | 'Flawed', number>} signalDays
- * @property {number} totalSignalDays
+ * @property {SignalDays[]} signal      signal data still needed, with days to farm each
+ * @property {number} totalSignalDays   sum over signal data with a known drop rate
+ * @property {string[]} unknownSignal   names of needed signal data with no known drop rate
  */
 
 /**
@@ -41,10 +51,11 @@ export function cantinaBattlesPerDay(refreshes) {
  * @param {number | null} input.current
  * @param {number | null} input.desired
  * @param {number | null} input.cantinaRefreshes
+ * @param {Record<string, number>} [input.dropRates]  signal data per battle; defaults to constants.js
  * @returns {RelicResult | { status: 'invalid', message: string } | null}
  *   null means "no result yet"
  */
-export function calculateRelics({ relics, current, desired, cantinaRefreshes }) {
+export function calculateRelics({ relics, current, desired, cantinaRefreshes, dropRates = SIGNAL_DATA_PER_BATTLE }) {
   if (!isWholeNumber(current) || !isWholeNumber(desired)) return null;
   const from = relics.levels[String(current)];
   const to = relics.levels[String(desired)];
@@ -60,11 +71,14 @@ export function calculateRelics({ relics, current, desired, cantinaRefreshes }) 
     .map(([key, name]) => ({ key, name, amount: to[key] - from[key] }))
     .filter((material) => material.amount > 0);
 
-  const signalDays = /** @type {RelicResult['signalDays']} */ ({});
-  for (const [key, perBattle] of Object.entries(SIGNAL_DATA_PER_BATTLE)) {
-    signalDays[key] = Math.max(0, to[key] - from[key]) / (perBattle * battles);
-  }
-  const totalSignalDays = Object.values(signalDays).reduce((sum, days) => sum + days, 0);
+  const signal = materials
+    .filter((material) => relics.signalData.includes(material.key))
+    .map((material) => {
+      const perBattle = dropRates[material.key];
+      return { ...material, days: perBattle > 0 ? material.amount / (perBattle * battles) : null };
+    });
+  const totalSignalDays = signal.reduce((sum, item) => sum + (item.days ?? 0), 0);
+  const unknownSignal = signal.filter((item) => item.days === null).map((item) => item.name);
 
-  return { status: 'ok', materials, cantinaBattlesPerDay: battles, signalDays, totalSignalDays };
+  return { status: 'ok', materials, cantinaBattlesPerDay: battles, signal, totalSignalDays, unknownSignal };
 }

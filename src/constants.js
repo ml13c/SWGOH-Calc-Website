@@ -33,14 +33,18 @@ export const CANTINA_ENERGY_PER_REFRESH = 120;
 export const CANTINA_ENERGY_PER_BATTLE = 16;
 
 /**
- * Average signal data dropped per Cantina battle.
+ * Average signal data dropped per Cantina battle, keyed by the game's material id
+ * (names come from relics.json).
  * Source: legacy site relic calculator (2023).
- * TODO(verify): these were estimates; no official drop rates.
+ * TODO(verify): these were estimates; no official drop rates. The Cantina was reworked in
+ * the May 2026 update, so they may be out of date.
+ * TODO(verify): Corrupted Signal Data (RM_004, needed for Relic 10) has no drop rate yet,
+ * so the calculator lists it without a day count.
  */
 export const SIGNAL_DATA_PER_BATTLE = {
-  Fragmented: 1.3,
-  Incomplete: 0.9,
-  Flawed: 0.6,
+  RM_001: 1.3, // Fragmented Signal Data
+  RM_002: 0.9, // Incomplete Signal Data
+  RM_003: 0.6, // Flawed Signal Data
 };
 
 /**
