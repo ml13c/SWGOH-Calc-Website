@@ -1,5 +1,5 @@
 {
-  "source": "Migrated from the 2023 site (legacy/index.js), originally compiled by hand from swgoh.gg unit pages.",
+  "source": "Migrated from the 2023 site (legacy/index.js), originally compiled by hand from swgoh.gg unit pages. Units added in December 2026 (each with its own \"checked\" date) come from the game's own campaign, Journey Guide and Conquest data (swgoh-utils/gamedata, game version 0.41.1); their store shipments are not checked yet (null).",
   "checked": "2023-11-27",
   "keyFormat": "name-slug",
   "outdatedLocations": {
@@ -18,6 +18,18 @@
       "nodes": 1,
       "shardsPerDrop": 1,
       "shipmentShardsPerDay": 0
+    },
+    "4-lom": {
+      "name": "4-LOM",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 2-F (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "50r-t": {
       "name": "50R-T",
@@ -40,6 +52,18 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
+    },
+    "adelphi-ranger": {
+      "name": "Adelphi Ranger",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 7-B (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "admiral-ackbar": {
       "name": "Admiral Ackbar",
@@ -89,15 +113,12 @@
       "name": "Ahsoka Tano",
       "combatType": "character",
       "locations": [
-        "Bronzium Data Card",
-        "Cantina Battles Store",
-        "Fleet Arena Store",
-        "Light Side Battles: 1-B (Hard)",
-        "Places of Power"
+        "Journey Guide: I Am No Jedi"
       ],
-      "nodes": 1,
-      "shardsPerDrop": 2,
-      "shipmentShardsPerDay": 5
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0,
+      "checked": "2026-12-06"
     },
     "ahsoka-tano-fulcrum": {
       "name": "Ahsoka Tano (Fulcrum)",
@@ -109,6 +130,20 @@
       ],
       "nodes": 0,
       "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 5
+    },
+    "ahsoka-tano-snips": {
+      "name": "Ahsoka Tano (Snips)",
+      "combatType": "character",
+      "locations": [
+        "Bronzium Data Card",
+        "Cantina Battles Store",
+        "Fleet Arena Store",
+        "Light Side Battles: 1-B (Hard)",
+        "Places of Power"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
     "ahsoka-tanos-jedi-starfighter": {
@@ -162,6 +197,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "asajj-ventress-dark-disciple": {
+      "name": "Asajj Ventress (Dark Disciple)",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 9-B (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "aurra-sing": {
       "name": "Aurra Sing",
       "combatType": "character",
@@ -203,6 +250,17 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
+    "bail-organa": {
+      "name": "Bail Organa",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "barriss-offee": {
       "name": "Barriss Offee",
       "combatType": "character",
@@ -235,6 +293,29 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "batcher": {
+      "name": "Batcher",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 4-C (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "baylan-skoll": {
+      "name": "Baylan Skoll",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: One Must Destroy in Order to Create"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "baze-malbus": {
       "name": "Baze Malbus",
@@ -314,6 +395,17 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
     },
+    "bo-katan-mandalor": {
+      "name": "Bo-Katan (Mand'alor)",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Battle for Mandalore"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "bo-katan-kryze": {
       "name": "Bo-Katan Kryze",
       "combatType": "character",
@@ -358,6 +450,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
     },
+    "boss-nass": {
+      "name": "Boss Nass",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 8-D (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "bossk": {
       "name": "Bossk",
       "combatType": "character",
@@ -377,6 +481,18 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "brutus": {
+      "name": "Brutus",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 2-A (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "bt-1": {
       "name": "BT-1",
@@ -438,6 +554,18 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "captain-carson-teva": {
+      "name": "Captain Carson Teva",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 8-F (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "captain-drogan": {
       "name": "Captain Drogan",
       "combatType": "character",
@@ -447,6 +575,19 @@
       "nodes": 1,
       "shardsPerDrop": 1,
       "shipmentShardsPerDay": 0
+    },
+    "captain-enoch": {
+      "name": "Captain Enoch",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 8-C (Hard)",
+        "Marquee event",
+        "Peridea Patrol"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "captain-han-solo": {
       "name": "Captain Han Solo",
@@ -458,6 +599,18 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
+    },
+    "captain-ithano": {
+      "name": "Captain Ithano",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 1-A (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "captain-phasma": {
       "name": "Captain Phasma",
@@ -478,6 +631,30 @@
       "nodes": 1,
       "shardsPerDrop": 1,
       "shipmentShardsPerDay": 0
+    },
+    "captain-silvo": {
+      "name": "Captain Silvo",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 6-A",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "captain-tarpals": {
+      "name": "Captain Tarpals",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 2-A",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "cara-dune": {
       "name": "Cara Dune",
@@ -511,6 +688,17 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "cassian-andor-undercover": {
+      "name": "Cassian Andor (Undercover)",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: The Price of Hope"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "cassians-u-wing": {
       "name": "Cassian's U-wing",
       "combatType": "ship",
@@ -520,6 +708,18 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
+    },
+    "cc-1119-appo": {
+      "name": "CC-1119 \"Appo\"",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 2-E (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "cc-2224-cody": {
       "name": "CC-2224 \"Cody\"",
@@ -606,6 +806,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "cinta-kaz": {
+      "name": "Cinta Kaz",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 6-F (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "clone-sergeant-phase-i": {
       "name": "Clone Sergeant - Phase I",
       "combatType": "character",
@@ -641,6 +853,17 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "cobb-vanth": {
+      "name": "Cobb Vanth",
+      "combatType": "character",
+      "locations": [
+        "Conquest"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "colonel-starck": {
       "name": "Colonel Starck",
       "combatType": "character",
@@ -650,6 +873,29 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
+    },
+    "colonel-ward": {
+      "name": "Colonel Ward",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 7-E (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "comeuppance": {
+      "name": "Comeuppance",
+      "combatType": "ship",
+      "locations": [
+        "Cantina Battles: 3-A"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "commander-ahsoka-tano": {
       "name": "Commander Ahsoka Tano",
@@ -696,6 +942,18 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "crosshair-scarred": {
+      "name": "Crosshair (Scarred)",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 7-D (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "ct-21-0408-echo": {
       "name": "CT-21-0408 \"Echo\"",
       "combatType": "character",
@@ -733,6 +991,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "cx-2": {
+      "name": "CX-2",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 3-C (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "dark-trooper": {
       "name": "Dark Trooper",
       "combatType": "character",
@@ -752,6 +1022,29 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
+    },
+    "darth-bane": {
+      "name": "Darth Bane",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "darth-jar-jar": {
+      "name": "Darth Jar Jar",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Terrible Tings"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "darth-malak": {
       "name": "Darth Malak",
@@ -863,6 +1156,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "darth-vader-duels-end": {
+      "name": "Darth Vader (Duel's End)",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 9-F (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "dash-rendar": {
       "name": "Dash Rendar",
       "combatType": "character",
@@ -896,6 +1201,31 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "death-trooper-peridea": {
+      "name": "Death Trooper (Peridea)",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 8-A (Hard)",
+        "Marquee event",
+        "Peridea Patrol"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "dedra-meero": {
+      "name": "Dedra Meero",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 8-E (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "dengar": {
       "name": "Dengar",
       "combatType": "character",
@@ -905,6 +1235,18 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
+    },
+    "depa-billaba": {
+      "name": "Depa Billaba",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 3-E",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "director-krennic": {
       "name": "Director Krennic",
@@ -917,6 +1259,18 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
+    },
+    "disguised-clone-trooper": {
+      "name": "Disguised Clone Trooper",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 4-E",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "doctor-aphra": {
       "name": "Doctor Aphra",
@@ -958,6 +1312,17 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "edrio-two-tubes": {
+      "name": "Edrio Two Tubes",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "eeth-koth": {
       "name": "Eeth Koth",
       "combatType": "character",
@@ -987,6 +1352,17 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "embo-keibu": {
+      "name": "Embo & Keibu",
+      "combatType": "character",
+      "locations": [
+        "Conquest"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "emperor-palpatine": {
       "name": "Emperor Palpatine",
@@ -1087,6 +1463,18 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
+    },
+    "ezra-bridger-exile": {
+      "name": "Ezra Bridger (Exile)",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "fennec-shand": {
       "name": "Fennec Shand",
@@ -1254,6 +1642,17 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
     },
+    "general-draven": {
+      "name": "General Draven",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "general-grievous": {
       "name": "General Grievous",
       "combatType": "character",
@@ -1289,6 +1688,17 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "general-merrick": {
+      "name": "General Merrick",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "general-skywalker": {
       "name": "General Skywalker",
       "combatType": "character",
@@ -1299,6 +1709,19 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
+    },
+    "general-syndulla": {
+      "name": "General Syndulla",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 3-G",
+        "Coven of Shadows",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "general-veers": {
       "name": "General Veers",
@@ -1419,6 +1842,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
     },
+    "great-mothers": {
+      "name": "Great Mothers",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 8-E",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "greedo": {
       "name": "Greedo",
       "combatType": "character",
@@ -1439,6 +1874,42 @@
       "nodes": 2,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "grogu-anzellans": {
+      "name": "Grogu & Anzellans",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 8-E (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "gungan-boomadier": {
+      "name": "Gungan Boomadier",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 6-A (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "gungan-phalanx": {
+      "name": "Gungan Phalanx",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 4-D (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "han-solo": {
       "name": "Han Solo",
@@ -1563,6 +2034,31 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "hunter-mercenary": {
+      "name": "Hunter (Mercenary)",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 4-D",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "huyang": {
+      "name": "Huyang",
+      "combatType": "character",
+      "locations": [
+        "Coven of Shadows",
+        "Light Side Battles: 3-F (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "hyena-bomber": {
       "name": "Hyena Bomber",
       "combatType": "ship",
@@ -1648,6 +2144,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "ig-90": {
+      "name": "IG-90",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 8-A",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "ima-gun-di": {
       "name": "Ima-Gun Di",
       "combatType": "character",
@@ -1704,6 +2212,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
     },
+    "inquisitor-barriss": {
+      "name": "Inquisitor Barriss",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 4-C (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "jabba-the-hutt": {
       "name": "Jabba the Hutt",
       "combatType": "character",
@@ -1724,6 +2244,17 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "jar-jar-binks": {
+      "name": "Jar Jar Binks",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Bombad General"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "jawa": {
       "name": "Jawa",
@@ -1755,6 +2286,17 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
+    },
+    "jaxxon": {
+      "name": "Jaxxon",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "jedi-consular": {
       "name": "Jedi Consular",
@@ -1852,6 +2394,29 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
     },
+    "jedi-master-mace-windu": {
+      "name": "Jedi Master Mace Windu",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Beset on All Sides"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "jocasta-nu": {
+      "name": "Jocasta Nu",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "jolee-bindo": {
       "name": "Jolee Bindo",
       "combatType": "character",
@@ -1883,6 +2448,17 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "jyn-erso-undercover": {
+      "name": "Jyn Erso (Undercover)",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Where Stardust Falls"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "k-2so": {
       "name": "K-2SO",
       "combatType": "character",
@@ -1908,6 +2484,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "kelleran-beq": {
+      "name": "Kelleran Beq",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 2-E (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "ki-adi-mundi": {
       "name": "Ki-Adi-Mundi",
       "combatType": "character",
@@ -1931,6 +2519,30 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
+    "kix": {
+      "name": "Kix",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 1-D (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "kleya-marki": {
+      "name": "Kleya Marki",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 8-F (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "krrsantan": {
       "name": "Krrsantan",
       "combatType": "character",
@@ -1950,6 +2562,18 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "kx-security-droid": {
+      "name": "KX Security Droid",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 8-F",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "kyle-katarn": {
       "name": "Kyle Katarn",
@@ -2024,6 +2648,17 @@
       "nodes": 1,
       "shardsPerDrop": 1,
       "shipmentShardsPerDay": 0
+    },
+    "leia-jedi-training": {
+      "name": "Leia (Jedi Training)",
+      "combatType": "character",
+      "locations": [
+        "Conquest"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "leia-organa": {
       "name": "Leia Organa",
@@ -2105,6 +2740,18 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
+    "luthen-rael": {
+      "name": "Luthen Rael",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "mace-windu": {
       "name": "Mace Windu",
       "combatType": "character",
@@ -2131,6 +2778,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "major-partagaz": {
+      "name": "Major Partagaz",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 7-E (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "malevolence": {
       "name": "Malevolence",
       "combatType": "ship",
@@ -2140,6 +2799,18 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
+    },
+    "mara-jade-skywalker": {
+      "name": "Mara Jade Skywalker",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 5-A (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "mara-jade-the-emperors-hand": {
       "name": "Mara Jade, The Emperor's Hand",
@@ -2171,6 +2842,31 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
     },
+    "marrok": {
+      "name": "Marrok",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 8-A (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "master-qui-gon": {
+      "name": "Master Qui-Gon",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 4-F",
+        "Duel of the Fates",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "maul": {
       "name": "Maul",
       "combatType": "character",
@@ -2181,6 +2877,40 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
+    },
+    "maul-hate-fueled": {
+      "name": "Maul (Hate-Fueled)",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Web of Hate"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "maz-kanata": {
+      "name": "Maz Kanata",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "mercenary-guard-droid-b1": {
+      "name": "Mercenary Guard Droid (B1)",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "merrin": {
       "name": "Merrin",
@@ -2243,6 +2973,29 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "morgan-elsbeth": {
+      "name": "Morgan Elsbeth",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 7-B",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "moroff": {
+      "name": "Moroff",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "mother-talzin": {
       "name": "Mother Talzin",
       "combatType": "character",
@@ -2263,6 +3016,19 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
+    },
+    "night-trooper": {
+      "name": "Night Trooper",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 8-C (Hard)",
+        "Marquee event",
+        "Peridea Patrol"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "nightsister-acolyte": {
       "name": "Nightsister Acolyte",
@@ -2362,6 +3128,18 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "omega-fugitive": {
+      "name": "Omega (Fugitive)",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 3-D (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "outrider": {
       "name": "Outrider",
       "combatType": "ship",
@@ -2371,6 +3149,32 @@
       "nodes": 1,
       "shardsPerDrop": 1,
       "shipmentShardsPerDay": 0
+    },
+    "padawan-obi-wan": {
+      "name": "Padawan Obi-Wan",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 3-D",
+        "Duel of the Fates",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "padawan-sabine-wren": {
+      "name": "Padawan Sabine Wren",
+      "combatType": "character",
+      "locations": [
+        "Coven of Shadows",
+        "Dark Side Battles: 6-E (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "padme-amidala": {
       "name": "Padmé Amidala",
@@ -2424,6 +3228,17 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
+    },
+    "pirate-king-hondo-ohnaka": {
+      "name": "Pirate King Hondo Ohnaka",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Tales of the Pirate King"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0,
+      "checked": "2026-12-06"
     },
     "plo-koon": {
       "name": "Plo Koon",
@@ -2515,6 +3330,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
     },
+    "punishing-one": {
+      "name": "Punishing One",
+      "combatType": "ship",
+      "locations": [
+        "Fleet Battles: 5-F (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "qira": {
       "name": "Qi'ra",
       "combatType": "character",
@@ -2526,6 +3353,18 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "queen-amidala": {
+      "name": "Queen Amidala",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "qui-gon-jinn": {
       "name": "Qui-Gon Jinn",
       "combatType": "character",
@@ -2536,6 +3375,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "quiggold": {
+      "name": "Quiggold",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 3-D (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "r2-d2": {
       "name": "R2-D2",
       "combatType": "character",
@@ -2545,6 +3396,18 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
+    },
+    "r5-d4": {
+      "name": "R5-D4",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 9-E (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "raddus": {
       "name": "Raddus",
@@ -2585,6 +3448,30 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
+    },
+    "rc-1262-scorch": {
+      "name": "RC-1262 \"Scorch\"",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 9-D (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "rebel-b-wing": {
+      "name": "Rebel B-wing",
+      "combatType": "ship",
+      "locations": [
+        "Cantina Battles: 6-F",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "rebel-officer-leia-organa": {
       "name": "Rebel Officer Leia Organa",
@@ -2680,6 +3567,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
     },
+    "rey-dark-side-vision": {
+      "name": "Rey (Dark Side Vision)",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "rey-jedi-training": {
       "name": "Rey (Jedi Training)",
       "combatType": "character",
@@ -2712,6 +3611,18 @@
       "shardsPerDrop": 1,
       "shipmentShardsPerDay": 0
     },
+    "rogue-one": {
+      "name": "Rogue One",
+      "combatType": "ship",
+      "locations": [
+        "Light Side Battles: 7-B (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "rose-tico": {
       "name": "Rose Tico",
       "combatType": "character",
@@ -2721,6 +3632,17 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "rotta-the-hutt": {
+      "name": "Rotta the Hutt",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: Champion of the Pit"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "royal-guard": {
       "name": "Royal Guard",
@@ -2754,6 +3676,17 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "satele-shan": {
+      "name": "Satele Shan",
+      "combatType": "character",
+      "locations": [
+        "Conquest"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "savage-opress": {
       "name": "Savage Opress",
@@ -2828,6 +3761,17 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "sergeant-melshi": {
+      "name": "Sergeant Melshi",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "seventh-sister": {
       "name": "Seventh Sister",
       "combatType": "character",
@@ -2848,6 +3792,18 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "shin-hati": {
+      "name": "Shin Hati",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 9-C (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "shoretrooper": {
       "name": "Shoretrooper",
@@ -2943,6 +3899,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 4
     },
+    "sm-33": {
+      "name": "SM-33",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "snowtrooper": {
       "name": "Snowtrooper",
       "combatType": "character",
@@ -2958,6 +3926,30 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
+    "snowtrooper-commander": {
+      "name": "Snowtrooper Commander",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 5-D (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "stap": {
+      "name": "STAP",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 7-F",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "starkiller": {
       "name": "Starkiller",
       "combatType": "character",
@@ -2967,6 +3959,18 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
+    },
+    "starkiller-luke-concept": {
+      "name": "Starkiller (Luke Concept)",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 9-A (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "stormtrooper": {
       "name": "Stormtrooper",
@@ -2982,6 +3986,17 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
+    "stormtrooper-concept": {
+      "name": "Stormtrooper (Concept)",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "stormtrooper-han": {
       "name": "Stormtrooper Han",
       "combatType": "character",
@@ -2993,6 +4008,18 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
+    },
+    "stormtrooper-luke": {
+      "name": "Stormtrooper Luke",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 9-A (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "sun-fac": {
       "name": "Sun Fac",
@@ -3093,6 +4120,18 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 5
     },
+    "temple-guard": {
+      "name": "Temple Guard",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 3-B (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "the-armorer": {
       "name": "The Armorer",
       "combatType": "character",
@@ -3123,6 +4162,40 @@
       "nodes": 0,
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 0
+    },
+    "the-mandalorian-and-grogu": {
+      "name": "The Mandalorian and Grogu",
+      "combatType": "character",
+      "locations": [
+        "Journey Guide: This Is Their Way"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": 0,
+      "checked": "2026-12-06"
+    },
+    "the-ronin": {
+      "name": "The Ronin",
+      "combatType": "character",
+      "locations": [
+        "Marquee event"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "the-stranger": {
+      "name": "The Stranger",
+      "combatType": "character",
+      "locations": [
+        "Conquest",
+        "Proving Grounds"
+      ],
+      "nodes": 0,
+      "shardsPerDrop": 0,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "third-sister": {
       "name": "Third Sister",
@@ -3311,6 +4384,30 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "vane": {
+      "name": "Vane",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 3-B",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "vel-sartha": {
+      "name": "Vel Sartha",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 9-C",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "veteran-smuggler-chewbacca": {
       "name": "Veteran Smuggler Chewbacca",
       "combatType": "character",
@@ -3417,6 +4514,18 @@
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
     },
+    "wrecker-mercenary": {
+      "name": "Wrecker (Mercenary)",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 6-A (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "xanadu-blood": {
       "name": "Xanadu Blood",
       "combatType": "ship",
@@ -3426,6 +4535,30 @@
       "nodes": 1,
       "shardsPerDrop": 1,
       "shipmentShardsPerDay": 0
+    },
+    "yoda-dark-side-vision": {
+      "name": "Yoda (Dark Side Vision)",
+      "combatType": "character",
+      "locations": [
+        "Dark Side Battles: 9-E (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
+    "yoda-chewie": {
+      "name": "Yoda & Chewie",
+      "combatType": "character",
+      "locations": [
+        "Light Side Battles: 9-C (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     },
     "young-han-solo": {
       "name": "Young Han Solo",
@@ -3468,6 +4601,18 @@
       "shardsPerDrop": 0,
       "shipmentShardsPerDay": 5
     },
+    "zeb-orrelios-new-republic-pilot": {
+      "name": "Zeb Orrelios (New Republic Pilot)",
+      "combatType": "character",
+      "locations": [
+        "Cantina Battles: 9-F",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 1,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
+    },
     "zorii-bliss": {
       "name": "Zorii Bliss",
       "combatType": "character",
@@ -3477,6 +4622,18 @@
       "nodes": 1,
       "shardsPerDrop": 2,
       "shipmentShardsPerDay": 0
+    },
+    "zuckuss": {
+      "name": "Zuckuss",
+      "combatType": "character",
+      "locations": [
+        "Fleet Battles: 4-B (Hard)",
+        "Marquee event"
+      ],
+      "nodes": 1,
+      "shardsPerDrop": 2,
+      "shipmentShardsPerDay": null,
+      "checked": "2026-12-06"
     }
   }
 }

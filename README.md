@@ -34,6 +34,9 @@ Edited by hand:
 
 - `src/data/farming.json`: where each character and ship farms, nodes, shards per drop and shipments,
   plus `outdatedLocations` (for example the Squad Arena Store, retired in May 2026).
+  `shipmentShardsPerDay: null` means store shipments haven't been checked yet: the site then counts
+  energy nodes only and says so, or shows "unknown" when there are no nodes either. Entries with their
+  own `checked` date were checked later than the file's `checked` date.
 - `src/data/rewards.json`: Fleet Arena, Territory Battle and GAC crystal rewards.
 
 ### Monthly update

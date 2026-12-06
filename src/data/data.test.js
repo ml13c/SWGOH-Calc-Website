@@ -20,8 +20,22 @@ describe('data files', () => {
 
   it('has both characters and ships', () => {
     const types = Object.values(farming.units).map((unit) => unit.combatType);
-    expect(types.filter((t) => t === 'character').length).toBe(257);
-    expect(types.filter((t) => t === 'ship').length).toBe(66);
+    expect(types.filter((t) => t === 'character').length).toBe(351);
+    expect(types.filter((t) => t === 'ship').length).toBe(70);
+  });
+
+  // The game renamed the original Ahsoka to "Ahsoka Tano (Snips)" and gave "Ahsoka Tano" to
+  // the Galactic Legend; the 2023 farming entry (LS 1-B Hard) belongs to Snips.
+  it('keeps the Galactic Legend and the original Ahsoka Tano apart', () => {
+    expect(farming.units['ahsoka-tano']).toMatchObject({ locations: ['Journey Guide: I Am No Jedi'], nodes: 0 });
+    expect(farming.units['ahsoka-tano-snips'].locations).toContain('Light Side Battles: 1-B (Hard)');
+  });
+
+  it('gives every farming entry a unit in units.json and the same combat type', () => {
+    const byKey = new Map(units.units.map((unit) => [unit.key, unit]));
+    for (const [key, unit] of Object.entries(farming.units)) {
+      expect(byKey.get(key)?.combatType, key).toBe(unit.combatType);
+    }
   });
 
   // Legacy bug: the old site showed "Chirrut ├Ämwe" and "Padm├⌐ Amidala".
