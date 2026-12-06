@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import farming from '../data/farming.json';
-import { battlesPerDay, calculateFarming, outdatedLocationWarnings, shardsRemaining } from './farming.js';
+import {
+  SHIPMENTS_UNKNOWN_NOTE,
+  battlesPerDay,
+  calculateFarming,
+  outdatedLocationWarnings,
+  shardsRemaining,
+} from './farming.js';
 import { parseWholeNumber } from './input.js';
 
 const nodeUnit = {
@@ -81,6 +87,23 @@ describe('calculateFarming', () => {
     expect(result.status).toBe('unfarmable');
     expect(result.days).toBeNull();
     expectFiniteNumbers(result);
+  });
+
+  it('counts nodes only, and says so, when store shipments are not checked yet', () => {
+    const unit = { ...nodeUnit, shipmentShardsPerDay: null };
+    const result = calculateFarming({ unit, stars: 4, shards: 0, refreshes: 3 });
+    expect(result).toMatchObject({ status: 'ok', shipmentsUnknown: true, shipmentShardsPerDay: 0 });
+    expect(result.days).toBeCloseTo(250 / 13.2, 10);
+    expect(result.notes).toContain(SHIPMENTS_UNKNOWN_NOTE);
+    expectFiniteNumbers(result);
+  });
+
+  it('says "unknown", not "cannot be farmed", when there is no node and shipments are not checked', () => {
+    const eventUnit = { ...unfarmableUnit, shipmentShardsPerDay: null };
+    const result = calculateFarming({ unit: eventUnit, stars: 0, shards: 0, refreshes: 0 });
+    expect(result).toMatchObject({ status: 'unknown', days: null });
+    expectFiniteNumbers(result);
+    expect(calculateFarming({ unit: eventUnit, stars: 7, shards: 0, refreshes: 0 }).status).toBe('done');
   });
 
   it('reports done at 7 stars, even for units that cannot be farmed', () => {

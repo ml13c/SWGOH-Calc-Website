@@ -3,6 +3,7 @@ import { battlesPerDay, calculateFarming, outdatedLocationWarnings, shardsRemain
 import { parseWholeNumber } from '../calculators/input.js';
 import { MAX_STARS } from '../constants.js';
 import farming from '../data/farming.json';
+import { formatDate } from '../format.js';
 import styles from '../styles/Form.module.css';
 
 const STAR_OPTIONS = Array.from({ length: MAX_STARS + 1 }, (_, stars) => stars);
@@ -115,6 +116,7 @@ export default function FarmingCalculator({ combatType }) {
               {Noun}: {unit.name}
             </p>
             <p>Location: {unit.locations.join(', ') || 'unknown'}</p>
+            <p className={styles.hint}>Farm locations checked: {formatDate(unit.checked ?? farming.checked)}</p>
             {warnings.map((warning) => (
               <p key={warning.location} className={styles.hint}>
                 ⚠ {warning.location} is out of date: {warning.reason}
@@ -136,7 +138,16 @@ export default function FarmingCalculator({ combatType }) {
             remaining {result.shardsNeeded} shards from the sources listed above.
           </p>
         )}
-        {result?.status !== 'unfarmable' && result?.notes.map((note) => <p key={note}>{note}</p>)}
+        {result?.status === 'unknown' && (
+          <p>
+            Unknown: {unit.name} isn&apos;t on any energy node, and we haven&apos;t checked yet whether a store sells
+            its shards, so there is no day count. Get the remaining {result.shardsNeeded} shards from the sources listed
+            above.
+          </p>
+        )}
+        {result?.status !== 'unfarmable' &&
+          result?.status !== 'unknown' &&
+          result?.notes.map((note) => <p key={note}>{note}</p>)}
         {unit && !result && !shardsInvalid && !refreshesInvalid && (
           <p className={styles.hint}>Choose a star level to see how long it takes.</p>
         )}

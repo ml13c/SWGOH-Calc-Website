@@ -14,21 +14,29 @@ import { isWholeNumber } from './input.js';
  * @property {string[]} locations
  * @property {number} nodes                 energy nodes the unit drops from
  * @property {number} shardsPerDrop         shards per successful node drop
- * @property {number} shipmentShardsPerDay  shards a day from store shipments
+ * @property {number | null} shipmentShardsPerDay  shards a day from store shipments; null = not checked yet
+ * @property {string} [checked]             when this entry was last checked (YYYY-MM-DD)
  */
 
 /**
  * @typedef {object} FarmingResult
- * @property {'done' | 'unfarmable' | 'ok'} status
- *   done: already at 7 stars. unfarmable: no node and no shipment source, so no day count.
+ * @property {'done' | 'unfarmable' | 'unknown' | 'ok'} status
+ *   done: already at 7 stars.
+ *   unfarmable: no node and no shipment source, so no day count.
+ *   unknown: no node, and store shipments haven't been checked, so no day count yet.
+ *   ok: `days` is set. If `shipmentsUnknown`, it counts nodes only.
  * @property {number} shardsNeeded
  * @property {number} battlesPerDay
  * @property {number} nodeShardsPerDay
- * @property {number} shipmentShardsPerDay
+ * @property {number} shipmentShardsPerDay  0 when not checked yet (see shipmentsUnknown)
+ * @property {boolean} shipmentsUnknown
  * @property {number} shardsPerDay
- * @property {number | null} days  null when status is 'unfarmable'
+ * @property {number | null} days  null unless status is 'ok' or 'done'
  * @property {string[]} notes
  */
+
+export const SHIPMENTS_UNKNOWN_NOTE =
+  "Store shipments for this unit haven't been checked yet, so this counts energy nodes only. If a store sells its shards, it will be faster.";
 
 /**
  * Shards still needed for 7 stars.
@@ -99,23 +107,26 @@ export function calculateFarming({ unit, stars, shards, refreshes }) {
   if (shardsNeeded === null || battles === null) return null;
 
   const nodeShardsPerDay = unit.nodes * battles * NODE_DROP_RATE * unit.shardsPerDrop;
-  const shipmentShardsPerDay = unit.shipmentShardsPerDay;
+  const shipmentsUnknown = unit.shipmentShardsPerDay === null || unit.shipmentShardsPerDay === undefined;
+  const shipmentShardsPerDay = shipmentsUnknown ? 0 : unit.shipmentShardsPerDay;
   const shardsPerDay = nodeShardsPerDay + shipmentShardsPerDay;
 
   const notes = [];
   if (unit.nodes === 0) notes.push('This unit is not accessible through energy nodes.');
   else if (unit.shardsPerDrop === 1) notes.push('Unit not accelerated (only drops 1 shard).');
+  if (shipmentsUnknown && nodeShardsPerDay > 0) notes.push(SHIPMENTS_UNKNOWN_NOTE);
 
   const result = {
     shardsNeeded,
     battlesPerDay: battles,
     nodeShardsPerDay,
     shipmentShardsPerDay,
+    shipmentsUnknown,
     shardsPerDay,
     notes,
   };
 
   if (shardsNeeded === 0) return { ...result, status: 'done', days: 0 };
-  if (!(shardsPerDay > 0)) return { ...result, status: 'unfarmable', days: null };
+  if (!(shardsPerDay > 0)) return { ...result, status: shipmentsUnknown ? 'unknown' : 'unfarmable', days: null };
   return { ...result, status: 'ok', days: shardsNeeded / shardsPerDay };
 }

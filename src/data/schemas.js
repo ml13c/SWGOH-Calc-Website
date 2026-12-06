@@ -31,7 +31,11 @@ export const farmingUnitSchema = z
     locations: z.array(cleanText),
     nodes: count,
     shardsPerDrop: count,
-    shipmentShardsPerDay: z.number().nonnegative(),
+    // null = not checked yet (no game data source for store shipments). The site then
+    // counts nodes only and says so, or shows "unknown" if there are no nodes either.
+    shipmentShardsPerDay: z.number().nonnegative().nullable(),
+    // When this entry was last checked, if later than the file's `checked` date.
+    checked: isoDate.optional(),
   })
   .strict()
   .refine((unit) => unit.nodes === 0 || unit.shardsPerDrop > 0, {

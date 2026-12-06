@@ -10,12 +10,14 @@ import Crystals from './pages/Crystals.jsx';
 import Home from './pages/Home.jsx';
 import Relics from './pages/Relics.jsx';
 import Ships from './pages/Ships.jsx';
+import { formatDate } from './format.js';
 
-/** "2023-11-27" -> "11/27/2023", without going through Date (no time-zone shifts). */
-function formatDate(isoDate) {
-  const [year, month, day] = isoDate.split('-');
-  return `${month}/${day}/${year}`;
-}
+// Most entries date from the 2023 site; units added later carry their own `checked` date.
+const latestUnitCheck = Object.values(farming.units)
+  .map((unit) => unit.checked)
+  .filter((date) => date && date > farming.checked)
+  .sort()
+  .at(-1);
 
 export default function App() {
   return (
@@ -25,7 +27,8 @@ export default function App() {
       <main className={styles.main}>
         <h1>SWGOH Farming Calculator</h1>
         <p>
-          Data updated: {formatDate(meta.dataUpdated)} · Farm locations last checked: {formatDate(farming.checked)}
+          Data updated: {formatDate(meta.dataUpdated)} · Farm locations checked: {formatDate(farming.checked)}
+          {latestUnitCheck && ` (newer units: ${formatDate(latestUnitCheck)})`}
         </p>
         <Routes>
           <Route path="/" element={<Home />} />
