@@ -1,0 +1,74 @@
+/* Global element styles, carried over from legacy/style.css so the remake looks the same. */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, system-ui, sans-serif;
+}
+
+/*
+ * The 2023 stylesheet also had a dotted radial-gradient pattern here, but it listed
+ * `black` as a background-image layer, which is invalid CSS, so browsers dropped the
+ * whole declaration and the live site has only ever shown plain black.
+ */
+html,
+body {
+  background-color: black;
+  color: white;
+  min-height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: rgb(201, 206, 57);
+}
+
+p,
+label,
+li {
+  color: white;
+}
+
+a {
+  color: #8ab4f8;
+}
+
+/* Laptop */
+@media screen and (min-width: 1100px) {
+  h1, h2, h3, h4 { font-size: 3vw; }
+  p, label, li { font-size: 1.5vw; }
+  select, input { font-size: 1vw; }
+}
+
+/* Tablet */
+@media screen and (max-width: 1099px) {
+  h1, h2, h3, h4 { font-size: 4.5vw; }
+  p, label, li { font-size: 3vw; }
+  select, input { font-size: 2.5vw; }
+}
+
+/* Phone */
+@media screen and (max-width: 990px) {
+  h1, h2, h3, h4 { font-size: 6.5vw; }
+  p, label, li { font-size: 4vw; }
+  select, input { font-size: 4vw; }
+}
+
+:focus-visible {
+  outline: 2px solid rgb(201, 206, 57);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

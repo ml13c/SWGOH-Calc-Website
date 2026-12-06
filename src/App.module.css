@@ -1,0 +1,20 @@
+.main {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  margin-left: 180px;
+  padding: 1rem;
+}
+
+.footer {
+  margin-top: 2rem;
+  padding: 3px;
+  text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+  .main {
+    margin-left: 0;
+    padding-bottom: calc(58px + 1rem + env(safe-area-inset-bottom));
+  }
+}

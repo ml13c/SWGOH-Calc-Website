@@ -1,0 +1,36 @@
+/* Shared by the calculator pages. Spacing follows the 2023 site: a question line,
+   then the control, then any live read-out underneath. */
+
+.page {
+  padding-bottom: 1rem;
+}
+
+.field {
+  margin-top: 0.25rem;
+}
+
+.field label {
+  margin-right: 0.3em;
+}
+
+.field select,
+.field input {
+  max-width: 100%;
+}
+
+.hint {
+  color: #ffcc66;
+}
+
+.result {
+  margin-top: 1rem;
+}
+
+.result strong {
+  color: rgb(201, 206, 57);
+  font-weight: 600;
+}
+
+.list {
+  list-style: none;
+}
