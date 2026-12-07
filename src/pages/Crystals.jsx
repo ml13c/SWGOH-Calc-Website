@@ -1,8 +1,10 @@
-import { useState } from 'react';
+import { useLocation } from 'react-router';
+import ShareButton from '../components/ShareButton.jsx';
 import { calculateCrystals } from '../calculators/crystals.js';
 import { parseWholeNumber } from '../calculators/input.js';
 import rewards from '../data/rewards.json';
 import styles from '../styles/Form.module.css';
+import { useQueryState } from '../urlState.js';
 
 const LEAGUE_ORDER = ['Carbonite', 'Bronzium', 'Chromium', 'Aurodium', 'Kyber'];
 const LEAGUES = [
@@ -10,17 +12,25 @@ const LEAGUES = [
   ...Object.keys(rewards.gacLeagues).filter((league) => !LEAGUE_ORDER.includes(league)),
 ];
 const DIVISION_NAMES = ['I', 'II', 'III', 'IV', 'V'];
-const TB_STARS = Array.from({ length: rewards.territoryBattle.maxStars }, (_, index) => index + 1);
-const GAC_RANKS = Array.from({ length: rewards.gacWeekly.at(-1).toRank }, (_, index) => index + 1);
+const TB_STARS = Array.from({ length: rewards.territoryBattle.maxStars }, (_, index) => String(index + 1));
+const GAC_RANKS = Array.from({ length: rewards.gacWeekly.at(-1).toRank }, (_, index) => String(index + 1));
 
 const number = new Intl.NumberFormat('en-US');
 
 export default function Crystals() {
-  const [fleetRank, setFleetRank] = useState('');
-  const [tbStars, setTbStars] = useState('');
-  const [gacRank, setGacRank] = useState('1');
-  const [league, setLeague] = useState(LEAGUES[0]);
-  const [division, setDivision] = useState('1');
+  // In the URL, so the address is a share link: #/crystals?fleet=12&tb=30&gac=2&league=Kyber&division=1
+  // Values that don't fit the reward tables (an old or edited link) fall back to the defaults.
+  const location = useLocation();
+  const [fleetRank, setFleetRank] = useQueryState('fleet');
+  const [tbParam, setTbStars] = useQueryState('tb');
+  const [gacParam, setGacRank] = useQueryState('gac', '1');
+  const [leagueParam, setLeague] = useQueryState('league', LEAGUES[0]);
+  const [divisionParam, setDivision] = useQueryState('division', '1');
+  const tbStars = TB_STARS.includes(tbParam) ? tbParam : '';
+  const gacRank = GAC_RANKS.includes(gacParam) ? gacParam : '1';
+  const league = LEAGUES.includes(leagueParam) ? leagueParam : LEAGUES[0];
+  const divisions = rewards.gacLeagues[league].map((row) => String(row.division));
+  const division = divisions.includes(divisionParam) ? divisionParam : divisions[0];
 
   const fleetRankNumber = parseWholeNumber(fleetRank);
   const fleetRankInvalid = fleetRank.trim() !== '' && (fleetRankNumber === null || fleetRankNumber < 1);
@@ -98,7 +108,7 @@ export default function Crystals() {
       <div className={styles.field}>
         <select id="gac-division" value={division} onChange={(event) => setDivision(event.target.value)}>
           {rewards.gacLeagues[league].map((row) => (
-            <option key={row.division} value={row.division}>
+            <option key={row.division} value={String(row.division)}>
               {DIVISION_NAMES[row.division - 1] ?? row.division}
             </option>
           ))}
@@ -119,6 +129,7 @@ export default function Crystals() {
           <p>
             Monthly crystal income: <strong>{number.format(result.monthly)}</strong>
           </p>
+          <ShareButton key={location.search} title="Monthly crystal income" />
         </div>
       )}
     </section>

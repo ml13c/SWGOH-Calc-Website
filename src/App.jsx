@@ -33,9 +33,9 @@ export default function App() {
         </p>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/characters" element={<Characters />} />
+          <Route path="/characters/:unitKey?" element={<Characters />} />
           <Route path="/relics" element={<Relics />} />
-          <Route path="/ships" element={<Ships />} />
+          <Route path="/ships/:unitKey?" element={<Ships />} />
           <Route path="/crystals" element={<Crystals />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<Navigate to="/" replace />} />

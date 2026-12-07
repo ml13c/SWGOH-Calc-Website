@@ -1,19 +1,27 @@
-import { useState } from 'react';
+import { useLocation } from 'react-router';
+import ShareButton from '../components/ShareButton.jsx';
 import { parseWholeNumber } from '../calculators/input.js';
 import { calculateRelics } from '../calculators/relics.js';
 import relics from '../data/relics.json';
 import styles from '../styles/Form.module.css';
+import { useQueryState } from '../urlState.js';
 
 const LEVELS = Object.keys(relics.levels)
   .map(Number)
   .sort((a, b) => a - b);
+const CURRENT_OPTIONS = LEVELS.slice(0, -1).map(String);
+const DESIRED_OPTIONS = LEVELS.slice(1).map(String);
 
 const number = new Intl.NumberFormat('en-US');
 
 export default function Relics() {
-  const [current, setCurrent] = useState('');
-  const [desired, setDesired] = useState('');
-  const [refreshes, setRefreshes] = useState('');
+  // In the URL, so the address is a share link: #/relics?from=5&to=9&refresh=1
+  const location = useLocation();
+  const [currentParam, setCurrent] = useQueryState('from');
+  const [desiredParam, setDesired] = useQueryState('to');
+  const [refreshes, setRefreshes] = useQueryState('refresh');
+  const current = CURRENT_OPTIONS.includes(currentParam) ? currentParam : '';
+  const desired = DESIRED_OPTIONS.includes(desiredParam) ? desiredParam : '';
 
   const refreshCount = parseWholeNumber(refreshes);
   const refreshesInvalid = refreshes.trim() !== '' && refreshCount === null;
@@ -35,7 +43,7 @@ export default function Relics() {
       <div className={styles.field}>
         <select id="relic-current" value={current} onChange={(event) => setCurrent(event.target.value)}>
           <option value="" />
-          {LEVELS.slice(0, -1).map((level) => (
+          {CURRENT_OPTIONS.map((level) => (
             <option key={level} value={level}>
               {level}
             </option>
@@ -49,7 +57,7 @@ export default function Relics() {
       <div className={styles.field}>
         <select id="relic-desired" value={desired} onChange={(event) => setDesired(event.target.value)}>
           <option value="" />
-          {LEVELS.slice(1).map((level) => (
+          {DESIRED_OPTIONS.map((level) => (
             <option key={level} value={level}>
               {level}
             </option>
@@ -99,6 +107,7 @@ export default function Relics() {
                 </p>
               </>
             )}
+            <ShareButton key={location.search} title={`Relic ${current} to ${desired} materials`} />
           </>
         )}
       </div>
