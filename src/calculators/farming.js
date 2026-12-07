@@ -24,6 +24,7 @@ import { isWholeNumber } from './input.js';
  * @property {'light' | 'dark' | 'neutral'} alignment
  * @property {'attacker' | 'support' | 'tank' | 'healer' | 'capital'} role
  * @property {boolean} leader
+ * @property {string[]} factions            faction tags players see in the game (Empire, Sith, ...)
  * @property {NodeDrop[]} nodes             energy nodes that drop the unit (from game data)
  * @property {string[]} locations           node labels first, then stores, events, ...
  * @property {number | null} shipmentShardsPerDay  shards a day from store shipments; null = not checked yet
@@ -34,7 +35,7 @@ import { isWholeNumber } from './input.js';
 /**
  * Merge the three data sources for one unit.
  *
- * @param {{ key: string, name: string, combatType: 'character' | 'ship', alignment: string, role: string, leader: boolean }} unit  from units.json
+ * @param {{ key: string, name: string, combatType: 'character' | 'ship', alignment: string, role: string, leader: boolean, factions?: string[] }} unit  from units.json
  * @param {NodeDrop[] | undefined} nodeDrops    nodes.json `units[key]`
  * @param {{ locations: string[], shipmentShardsPerDay: number | null, checked?: string, formerNodes?: string[] } | undefined} entry
  *   farming.json `units[key]`, if anyone has checked this unit's store info
@@ -50,6 +51,7 @@ export function farmingUnit(unit, nodeDrops, entry, farmingChecked) {
     alignment: unit.alignment,
     role: unit.role,
     leader: unit.leader,
+    factions: unit.factions ?? [],
     nodes,
     locations: [...nodes.map((drop) => drop.location), ...(entry?.locations ?? [])],
     shipmentShardsPerDay: entry ? entry.shipmentShardsPerDay : null,

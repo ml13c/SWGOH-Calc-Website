@@ -192,6 +192,7 @@ describe('farmingUnit', () => {
       shipmentShardsPerDay: null,
       storeInfoChecked: '2026-12-06',
       formerNodes: [],
+      factions: [],
     });
   });
 

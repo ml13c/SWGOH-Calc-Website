@@ -83,18 +83,30 @@ export function searchText(text) {
  * @property {string} [side]    'light' | 'dark' | 'neutral' | '' (any)
  * @property {string} [role]    a ROLE_OPTIONS value, or '' (any)
  * @property {string} [source]  a SOURCE_OPTIONS value, or '' (any)
+ * @property {string} [faction] a faction tag (factionOptions), or '' (any)
  */
+
+/**
+ * Faction tags used by these units, sorted: the options for the faction filter.
+ *
+ * @param {{ factions: string[] }[]} units
+ * @returns {string[]}
+ */
+export function factionOptions(units) {
+  return [...new Set(units.flatMap((unit) => unit.factions))].sort((a, b) => a.localeCompare(b, 'en'));
+}
 
 /**
  * @param {(FarmingUnit & { alignment: string, role: string, leader: boolean })[]} units
  * @param {UnitFilters} filters
  */
-export function filterUnits(units, { query = '', side = '', role = '', source = '' }) {
+export function filterUnits(units, { query = '', side = '', role = '', source = '', faction = '' }) {
   const words = searchText(query).split(' ').filter(Boolean);
   return units.filter((unit) => {
     if (side && unit.alignment !== side) return false;
     if (role === 'leader' ? !unit.leader : role && unit.role !== role) return false;
     if (source && !farmSources(unit).has(source)) return false;
+    if (faction && !unit.factions.includes(faction)) return false;
     if (words.length) {
       const name = searchText(unit.name);
       if (!words.every((word) => name.includes(word))) return false;
