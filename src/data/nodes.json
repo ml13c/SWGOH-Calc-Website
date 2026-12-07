@@ -1,0 +1,1517 @@
+{
+  "source": "Game data from github.com/swgoh-utils/gamedata (same data as swgoh-comlink) (campaign missions: Light Side, Dark Side, Cantina and Fleet Battles; repeatable shard rewards)",
+  "units": {
+    "0-0-0": [
+      {
+        "location": "Dark Side Battles: 2-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "4-lom": [
+      {
+        "location": "Dark Side Battles: 2-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "50r-t": [
+      {
+        "location": "Dark Side Battles: 3-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "aayla-secura": [
+      {
+        "location": "Cantina Battles: 5-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "adelphi-ranger": [
+      {
+        "location": "Dark Side Battles: 7-B (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "admiral-piett": [
+      {
+        "location": "Light Side Battles: 6-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "admiral-raddus": [
+      {
+        "location": "Dark Side Battles: 4-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ahsoka-tano-snips": [
+      {
+        "location": "Light Side Battles: 1-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "amilyn-holdo": [
+      {
+        "location": "Dark Side Battles: 7-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "anakins-eta-2-starfighter": [
+      {
+        "location": "Fleet Battles: 1-B (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "arc-trooper": [
+      {
+        "location": "Cantina Battles: 5-G",
+        "shardsPerWin": 2
+      }
+    ],
+    "asajj-ventress-dark-disciple": [
+      {
+        "location": "Dark Side Battles: 9-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "aurra-sing": [
+      {
+        "location": "Cantina Battles: 7-C",
+        "shardsPerWin": 2
+      }
+    ],
+    "b-28-extinction-class-bomber": [
+      {
+        "location": "Light Side Battles: 6-C (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "b1-battle-droid": [
+      {
+        "location": "Fleet Battles: 5-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "b2-super-battle-droid": [
+      {
+        "location": "Cantina Battles: 6-D",
+        "shardsPerWin": 2
+      }
+    ],
+    "barriss-offee": [
+      {
+        "location": "Dark Side Battles: 5-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "bastila-shan": [
+      {
+        "location": "Dark Side Battles: 5-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "bastila-shan-fallen": [
+      {
+        "location": "Dark Side Battles: 7-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "batcher": [
+      {
+        "location": "Fleet Battles: 4-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "baze-malbus": [
+      {
+        "location": "Cantina Battles: 5-F",
+        "shardsPerWin": 2
+      },
+      {
+        "location": "Light Side Battles: 5-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "bistans-u-wing": [
+      {
+        "location": "Fleet Battles: 3-B (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "bo-katan-kryze": [
+      {
+        "location": "Dark Side Battles: 6-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "boba-fett": [
+      {
+        "location": "Dark Side Battles: 2-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "boss-nass": [
+      {
+        "location": "Dark Side Battles: 8-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "bossk": [
+      {
+        "location": "Light Side Battles: 8-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "boushh-leia-organa": [
+      {
+        "location": "Dark Side Battles: 2-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "brutus": [
+      {
+        "location": "Fleet Battles: 2-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "bt-1": [
+      {
+        "location": "Dark Side Battles: 2-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "btl-b-y-wing-starfighter": [
+      {
+        "location": "Light Side Battles: 7-C (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "cad-bane": [
+      {
+        "location": "Light Side Battles: 8-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "cal-kestis": [
+      {
+        "location": "Cantina Battles: 1-F",
+        "shardsPerWin": 2
+      }
+    ],
+    "canderous-ordo": [
+      {
+        "location": "Cantina Battles: 5-C",
+        "shardsPerWin": 2
+      }
+    ],
+    "captain-carson-teva": [
+      {
+        "location": "Dark Side Battles: 8-F (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "captain-drogan": [
+      {
+        "location": "Cantina Battles: 6-F",
+        "shardsPerWin": 2
+      }
+    ],
+    "captain-enoch": [
+      {
+        "location": "Light Side Battles: 8-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "captain-han-solo": [
+      {
+        "location": "Cantina Battles: 7-D",
+        "shardsPerWin": 2
+      }
+    ],
+    "captain-ithano": [
+      {
+        "location": "Fleet Battles: 1-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "captain-rex": [
+      {
+        "location": "Dark Side Battles: 3-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "captain-silvo": [
+      {
+        "location": "Cantina Battles: 6-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "captain-tarpals": [
+      {
+        "location": "Cantina Battles: 2-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "cara-dune": [
+      {
+        "location": "Dark Side Battles: 5-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "carth-onasi": [
+      {
+        "location": "Cantina Battles: 4-G",
+        "shardsPerWin": 2
+      }
+    ],
+    "cc-1119-appo": [
+      {
+        "location": "Light Side Battles: 2-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "cere-junda": [
+      {
+        "location": "Light Side Battles: 3-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "chief-chirpa": [
+      {
+        "location": "Cantina Battles: 5-D",
+        "shardsPerWin": 2
+      }
+    ],
+    "chopper": [
+      {
+        "location": "Dark Side Battles: 1-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "cinta-kaz": [
+      {
+        "location": "Dark Side Battles: 6-F (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "clone-sergeants-arc-170": [
+      {
+        "location": "Fleet Battles: 1-A (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "clone-wars-chewbacca": [
+      {
+        "location": "Cantina Battles: 2-F",
+        "shardsPerWin": 2
+      }
+    ],
+    "colonel-ward": [
+      {
+        "location": "Dark Side Battles: 7-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "comeuppance": [
+      {
+        "location": "Cantina Battles: 3-A",
+        "shardsPerWin": 1
+      }
+    ],
+    "count-dooku": [
+      {
+        "location": "Cantina Battles: 6-G",
+        "shardsPerWin": 2
+      }
+    ],
+    "crosshair-scarred": [
+      {
+        "location": "Light Side Battles: 7-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ct-5555-fives": [
+      {
+        "location": "Dark Side Battles: 2-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "cx-2": [
+      {
+        "location": "Light Side Battles: 3-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "dark-trooper": [
+      {
+        "location": "Light Side Battles: 1-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "darth-talon": [
+      {
+        "location": "Cantina Battles: 7-G",
+        "shardsPerWin": 2
+      }
+    ],
+    "darth-vader-duels-end": [
+      {
+        "location": "Dark Side Battles: 9-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "dash-rendar": [
+      {
+        "location": "Cantina Battles: 7-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "death-trooper": [
+      {
+        "location": "Cantina Battles: 8-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "death-trooper-peridea": [
+      {
+        "location": "Dark Side Battles: 8-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "dedra-meero": [
+      {
+        "location": "Dark Side Battles: 8-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "depa-billaba": [
+      {
+        "location": "Cantina Battles: 3-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "director-krennic": [
+      {
+        "location": "Light Side Battles: 9-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "disguised-clone-trooper": [
+      {
+        "location": "Cantina Battles: 4-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "droideka": [
+      {
+        "location": "Light Side Battles: 6-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ebon-hawk": [
+      {
+        "location": "Cantina Battles: 4-G",
+        "shardsPerWin": 1
+      }
+    ],
+    "echo": [
+      {
+        "location": "Light Side Battles: 7-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "eighth-brother": [
+      {
+        "location": "Light Side Battles: 2-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "emperors-shuttle": [
+      {
+        "location": "Dark Side Battles: 7-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "ewok-elder": [
+      {
+        "location": "Light Side Battles: 2-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ewok-scout": [
+      {
+        "location": "Light Side Battles: 2-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ezra-bridger": [
+      {
+        "location": "Cantina Battles: 2-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "fennec-shand": [
+      {
+        "location": "Light Side Battles: 6-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "fifth-brother": [
+      {
+        "location": "Cantina Battles: 4-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "first-order-executioner": [
+      {
+        "location": "Cantina Battles: 2-G",
+        "shardsPerWin": 2
+      }
+    ],
+    "first-order-stormtrooper": [
+      {
+        "location": "Light Side Battles: 2-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "first-order-tie-pilot": [
+      {
+        "location": "Dark Side Battles: 6-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "gar-saxon": [
+      {
+        "location": "Cantina Battles: 2-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "garazeb-zeb-orrelios": [
+      {
+        "location": "Cantina Battles: 1-G",
+        "shardsPerWin": 2
+      }
+    ],
+    "gauntlet-starfighter": [
+      {
+        "location": "Fleet Battles: 4-A (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "general-grievous": [
+      {
+        "location": "Cantina Battles: 9-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "general-syndulla": [
+      {
+        "location": "Cantina Battles: 3-G",
+        "shardsPerWin": 2
+      }
+    ],
+    "general-veers": [
+      {
+        "location": "Light Side Battles: 4-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "geonosian-brood-alpha": [
+      {
+        "location": "Cantina Battles: 8-D",
+        "shardsPerWin": 2
+      }
+    ],
+    "geonosian-soldier": [
+      {
+        "location": "Cantina Battles: 1-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "geonosian-soldiers-starfighter": [
+      {
+        "location": "Light Side Battles: 9-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "ghost": [
+      {
+        "location": "Light Side Battles: 2-F (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "great-mothers": [
+      {
+        "location": "Cantina Battles: 8-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "greef-karga": [
+      {
+        "location": "Light Side Battles: 3-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "grogu-anzellans": [
+      {
+        "location": "Light Side Battles: 8-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "gungan-boomadier": [
+      {
+        "location": "Light Side Battles: 6-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "gungan-phalanx": [
+      {
+        "location": "Fleet Battles: 4-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "hera-syndulla": [
+      {
+        "location": "Light Side Battles: 2-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "hermit-yoda": [
+      {
+        "location": "Cantina Battles: 9-G",
+        "shardsPerWin": 2
+      }
+    ],
+    "hondo-ohnaka": [
+      {
+        "location": "Cantina Battles: 1-D",
+        "shardsPerWin": 2
+      }
+    ],
+    "hoth-rebel-scout": [
+      {
+        "location": "Dark Side Battles: 6-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "hoth-rebel-soldier": [
+      {
+        "location": "Dark Side Battles: 3-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "hounds-tooth": [
+      {
+        "location": "Light Side Battles: 8-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "hunter": [
+      {
+        "location": "Light Side Battles: 5-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "hunter-mercenary": [
+      {
+        "location": "Cantina Battles: 4-D",
+        "shardsPerWin": 2
+      }
+    ],
+    "huyang": [
+      {
+        "location": "Light Side Battles: 3-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "hyena-bomber": [
+      {
+        "location": "Dark Side Battles: 8-B (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "iden-versio": [
+      {
+        "location": "Light Side Battles: 4-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ig-100-magnaguard": [
+      {
+        "location": "Cantina Battles: 3-C",
+        "shardsPerWin": 2
+      }
+    ],
+    "ig-11": [
+      {
+        "location": "Light Side Battles: 3-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ig-12-grogu": [
+      {
+        "location": "Fleet Battles: 2-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ig-2000": [
+      {
+        "location": "Light Side Battles: 6-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "ig-88": [
+      {
+        "location": "Light Side Battles: 6-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ig-90": [
+      {
+        "location": "Cantina Battles: 8-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "ima-gun-di": [
+      {
+        "location": "Dark Side Battles: 5-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "imperial-probe-droid": [
+      {
+        "location": "Dark Side Battles: 7-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "imperial-super-commando": [
+      {
+        "location": "Fleet Battles: 4-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "imperial-tie-bomber": [
+      {
+        "location": "Dark Side Battles: 5-A (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "imperial-tie-fighter": [
+      {
+        "location": "Cantina Battles: 4-B",
+        "shardsPerWin": 1
+      }
+    ],
+    "inquisitor-barriss": [
+      {
+        "location": "Dark Side Battles: 4-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "jango-fett": [
+      {
+        "location": "Light Side Battles: 7-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "jawa": [
+      {
+        "location": "Dark Side Battles: 4-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "jedi-consular": [
+      {
+        "location": "Dark Side Battles: 1-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "jedi-consulars-starfighter": [
+      {
+        "location": "Dark Side Battles: 8-B (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "jedi-knight-anakin": [
+      {
+        "location": "Dark Side Battles: 1-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "jolee-bindo": [
+      {
+        "location": "Dark Side Battles: 6-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "kanan-jarrus": [
+      {
+        "location": "Cantina Battles: 2-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "kelleran-beq": [
+      {
+        "location": "Dark Side Battles: 2-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "kix": [
+      {
+        "location": "Light Side Battles: 1-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "kleya-marki": [
+      {
+        "location": "Light Side Battles: 8-F (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "krrsantan": [
+      {
+        "location": "Cantina Battles: 7-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "kuiil": [
+      {
+        "location": "Dark Side Battles: 5-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "kx-security-droid": [
+      {
+        "location": "Cantina Battles: 8-F",
+        "shardsPerWin": 1
+      }
+    ],
+    "kyle-katarn": [
+      {
+        "location": "Fleet Battles: 2-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "kylo-ren": [
+      {
+        "location": "Cantina Battles: 4-C",
+        "shardsPerWin": 2
+      }
+    ],
+    "kylo-ren-unmasked": [
+      {
+        "location": "Cantina Battles: 3-F",
+        "shardsPerWin": 2
+      },
+      {
+        "location": "Light Side Battles: 1-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "kylo-rens-command-shuttle": [
+      {
+        "location": "Cantina Battles: 4-C",
+        "shardsPerWin": 1
+      }
+    ],
+    "l3-37": [
+      {
+        "location": "Cantina Battles: 5-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "lando-calrissian": [
+      {
+        "location": "Cantina Battles: 1-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "landos-millennium-falcon": [
+      {
+        "location": "Fleet Battles: 1-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "lobot": [
+      {
+        "location": "Cantina Battles: 1-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "luke-skywalker-farmboy": [
+      {
+        "location": "Cantina Battles: 1-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "mace-windu": [
+      {
+        "location": "Light Side Battles: 2-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "major-partagaz": [
+      {
+        "location": "Light Side Battles: 7-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "mara-jade-skywalker": [
+      {
+        "location": "Fleet Battles: 5-A (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "mara-jade-the-emperors-hand": [
+      {
+        "location": "Light Side Battles: 6-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "marauder": [
+      {
+        "location": "Fleet Battles: 3-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "mark-vi-interceptor": [
+      {
+        "location": "Cantina Battles: 5-F",
+        "shardsPerWin": 1
+      }
+    ],
+    "marrok": [
+      {
+        "location": "Light Side Battles: 8-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "master-qui-gon": [
+      {
+        "location": "Cantina Battles: 4-F",
+        "shardsPerWin": 2
+      }
+    ],
+    "merrin": [
+      {
+        "location": "Fleet Battles: 1-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "mg-100-starfortress-sf-17": [
+      {
+        "location": "Fleet Battles: 2-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "mission-vao": [
+      {
+        "location": "Light Side Battles: 5-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "moff-gideon": [
+      {
+        "location": "Light Side Battles: 2-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "mon-mothma": [
+      {
+        "location": "Light Side Battles: 5-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "morgan-elsbeth": [
+      {
+        "location": "Cantina Battles: 7-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "mother-talzin": [
+      {
+        "location": "Light Side Battles: 8-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "night-trooper": [
+      {
+        "location": "Dark Side Battles: 8-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ninth-sister": [
+      {
+        "location": "Light Side Battles: 3-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "obi-wan-kenobi-old-ben": [
+      {
+        "location": "Cantina Battles: 1-C",
+        "shardsPerWin": 2
+      }
+    ],
+    "old-daka": [
+      {
+        "location": "Dark Side Battles: 4-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "omega-fugitive": [
+      {
+        "location": "Dark Side Battles: 3-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "outrider": [
+      {
+        "location": "Fleet Battles: 3-C (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "padawan-obi-wan": [
+      {
+        "location": "Cantina Battles: 3-D",
+        "shardsPerWin": 2
+      }
+    ],
+    "padawan-sabine-wren": [
+      {
+        "location": "Dark Side Battles: 6-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "paz-vizsla": [
+      {
+        "location": "Light Side Battles: 4-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "phantom-ii": [
+      {
+        "location": "Dark Side Battles: 1-A (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "plo-koons-jedi-starfighter": [
+      {
+        "location": "Cantina Battles: 7-F",
+        "shardsPerWin": 1
+      }
+    ],
+    "poe-dameron": [
+      {
+        "location": "Fleet Battles: 3-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "poe-damerons-x-wing": [
+      {
+        "location": "Fleet Battles: 3-A (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "poggle-the-lesser": [
+      {
+        "location": "Light Side Battles: 4-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "princess-kneesaa": [
+      {
+        "location": "Light Side Battles: 5-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "princess-leia": [
+      {
+        "location": "Dark Side Battles: 1-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "punishing-one": [
+      {
+        "location": "Fleet Battles: 5-F (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "qira": [
+      {
+        "location": "Cantina Battles: 3-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "quiggold": [
+      {
+        "location": "Fleet Battles: 3-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "r5-d4": [
+      {
+        "location": "Light Side Battles: 9-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "range-trooper": [
+      {
+        "location": "Dark Side Battles: 3-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "ravens-claw": [
+      {
+        "location": "Fleet Battles: 2-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "rc-1262-scorch": [
+      {
+        "location": "Dark Side Battles: 9-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "rebel-b-wing": [
+      {
+        "location": "Cantina Battles: 6-F",
+        "shardsPerWin": 1
+      }
+    ],
+    "rebel-officer-leia-organa": [
+      {
+        "location": "Light Side Battles: 9-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "rebel-y-wing": [
+      {
+        "location": "Fleet Battles: 4-C (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "resistance-hero-finn": [
+      {
+        "location": "Light Side Battles: 8-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "resistance-hero-poe": [
+      {
+        "location": "Light Side Battles: 6-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "resistance-trooper": [
+      {
+        "location": "Light Side Battles: 4-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "resistance-x-wing": [
+      {
+        "location": "Fleet Battles: 1-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "rey-scavenger": [
+      {
+        "location": "Dark Side Battles: 5-D (Hard)",
+        "shardsPerWin": 2
+      },
+      {
+        "location": "Light Side Battles: 1-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "reys-millennium-falcon": [
+      {
+        "location": "Dark Side Battles: 5-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "rogue-one": [
+      {
+        "location": "Light Side Battles: 7-B (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "rose-tico": [
+      {
+        "location": "Light Side Battles: 4-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "royal-guard": [
+      {
+        "location": "Dark Side Battles: 5-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "sabine-wren": [
+      {
+        "location": "Dark Side Battles: 1-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "sana-starros": [
+      {
+        "location": "Cantina Battles: 2-C",
+        "shardsPerWin": 2
+      }
+    ],
+    "saw-gerrera": [
+      {
+        "location": "Light Side Battles: 4-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "scimitar": [
+      {
+        "location": "Fleet Battles: 3-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "scout-trooper": [
+      {
+        "location": "Fleet Battles: 5-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "second-sister": [
+      {
+        "location": "Dark Side Battles: 4-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "seventh-sister": [
+      {
+        "location": "Dark Side Battles: 4-E (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "shaak-ti": [
+      {
+        "location": "Fleet Battles: 5-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "shin-hati": [
+      {
+        "location": "Dark Side Battles: 9-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "shoretrooper": [
+      {
+        "location": "Light Side Battles: 9-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "sith-assassin": [
+      {
+        "location": "Cantina Battles: 6-C",
+        "shardsPerWin": 2
+      }
+    ],
+    "sith-empire-trooper": [
+      {
+        "location": "Cantina Battles: 8-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "sith-fighter": [
+      {
+        "location": "Cantina Battles: 6-C",
+        "shardsPerWin": 1
+      }
+    ],
+    "sith-marauder": [
+      {
+        "location": "Cantina Battles: 6-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "sith-trooper": [
+      {
+        "location": "Light Side Battles: 2-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "skiff-guard-lando-calrissian": [
+      {
+        "location": "Light Side Battles: 3-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "slave-i": [
+      {
+        "location": "Fleet Battles: 2-B (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "snowtrooper-commander": [
+      {
+        "location": "Fleet Battles: 5-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "stap": [
+      {
+        "location": "Cantina Battles: 7-F",
+        "shardsPerWin": 2
+      }
+    ],
+    "starkiller-luke-concept": [
+      {
+        "location": "Light Side Battles: 9-A (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "stormtrooper-han": [
+      {
+        "location": "Cantina Battles: 2-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "stormtrooper-luke": [
+      {
+        "location": "Dark Side Battles: 9-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "sun-facs-geonosian-starfighter": [
+      {
+        "location": "Fleet Battles: 2-A (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "t3-m4": [
+      {
+        "location": "Cantina Battles: 6-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "talia": [
+      {
+        "location": "Cantina Battles: 1-G",
+        "shardsPerWin": 2
+      }
+    ],
+    "tarfful": [
+      {
+        "location": "Dark Side Battles: 4-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "tech": [
+      {
+        "location": "Light Side Battles: 5-F (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "temple-guard": [
+      {
+        "location": "Fleet Battles: 3-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "the-armorer": [
+      {
+        "location": "Light Side Battles: 9-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "the-mandalorian": [
+      {
+        "location": "Dark Side Battles: 3-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "threepio-chewie": [
+      {
+        "location": "Light Side Battles: 7-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "tie-advanced-x1": [
+      {
+        "location": "Fleet Battles: 5-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "tie-dagger": [
+      {
+        "location": "Dark Side Battles: 9-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "tie-defender": [
+      {
+        "location": "Light Side Battles: 4-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "tie-echelon": [
+      {
+        "location": "Fleet Battles: 4-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "tie-fighter-pilot": [
+      {
+        "location": "Cantina Battles: 4-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "tie-reaper": [
+      {
+        "location": "Light Side Battles: 9-B (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "tie-silencer": [
+      {
+        "location": "Cantina Battles: 3-F",
+        "shardsPerWin": 1
+      }
+    ],
+    "tusken-chieftain": [
+      {
+        "location": "Dark Side Battles: 6-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "tusken-raider": [
+      {
+        "location": "Dark Side Battles: 6-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "tusken-warrior": [
+      {
+        "location": "Cantina Battles: 2-D",
+        "shardsPerWin": 2
+      }
+    ],
+    "umbaran-starfighter": [
+      {
+        "location": "Dark Side Battles: 2-D (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "urorrurrr": [
+      {
+        "location": "Light Side Battles: 5-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "vandor-chewbacca": [
+      {
+        "location": "Dark Side Battles: 4-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "vane": [
+      {
+        "location": "Cantina Battles: 3-B",
+        "shardsPerWin": 2
+      }
+    ],
+    "vel-sartha": [
+      {
+        "location": "Cantina Battles: 9-C",
+        "shardsPerWin": 1
+      }
+    ],
+    "veteran-smuggler-chewbacca": [
+      {
+        "location": "Cantina Battles: 5-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "veteran-smuggler-han-solo": [
+      {
+        "location": "Cantina Battles: 5-E",
+        "shardsPerWin": 2
+      }
+    ],
+    "vulture-droid": [
+      {
+        "location": "Light Side Battles: 3-C (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "wampa": [
+      {
+        "location": "Cantina Battles: 9-A",
+        "shardsPerWin": 2
+      }
+    ],
+    "wicket": [
+      {
+        "location": "Dark Side Battles: 8-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "wrecker": [
+      {
+        "location": "Light Side Battles: 7-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "wrecker-mercenary": [
+      {
+        "location": "Dark Side Battles: 6-A (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "xanadu-blood": [
+      {
+        "location": "Light Side Battles: 8-B (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "yoda-chewie": [
+      {
+        "location": "Light Side Battles: 9-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "yoda-dark-side-vision": [
+      {
+        "location": "Dark Side Battles: 9-E (Hard)",
+        "shardsPerWin": 1
+      }
+    ],
+    "young-lando-calrissian": [
+      {
+        "location": "Fleet Battles: 1-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "zaalbar": [
+      {
+        "location": "Light Side Battles: 5-D (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "zeb-orrelios-new-republic-pilot": [
+      {
+        "location": "Cantina Battles: 9-F",
+        "shardsPerWin": 1
+      }
+    ],
+    "zorii-bliss": [
+      {
+        "location": "Dark Side Battles: 1-C (Hard)",
+        "shardsPerWin": 2
+      }
+    ],
+    "zuckuss": [
+      {
+        "location": "Fleet Battles: 4-B (Hard)",
+        "shardsPerWin": 2
+      }
+    ]
+  }
+}

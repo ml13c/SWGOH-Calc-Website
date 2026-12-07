@@ -1,5 +1,5 @@
 # Monthly data refresh (see CLAUDE.md, "Monthly auto-update").
-# Regenerates src/data/units.json, relics.json and meta.json from the game's own data
+# Regenerates src/data/units.json, nodes.json, relics.json and meta.json from the game's own data
 # via swgoh-comlink, runs the safety checks, and if anything changed commits to main
 # and redeploys. If any check fails, nothing is committed and the site keeps the last
 # good data. New units without farming data are listed in the run's summary.
@@ -73,7 +73,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/units.json src/data/relics.json src/data/meta.json
+          git add src/data/units.json src/data/nodes.json src/data/relics.json src/data/meta.json
           git commit -m "chore(data): monthly update $(date -u +%Y-%m)"
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"

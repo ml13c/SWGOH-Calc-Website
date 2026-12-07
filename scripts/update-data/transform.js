@@ -148,6 +148,105 @@ export function buildRelicCosts(gameData, texts) {
   };
 }
 
+/** Campaigns with energy nodes, and the side name players see in the node label. */
+const NODE_CAMPAIGNS = {
+  C01L: 'Light Side Battles',
+  C01D: 'Dark Side Battles',
+  C01H: 'Cantina Battles',
+  C01SP: 'Fleet Battles',
+};
+
+/**
+ * The label players see for a campaign mission, e.g. "Dark Side Battles: 4-A (Hard)".
+ * Light/Dark/Cantina: from descKey, e.g. MISSION_TU40_DARKSIDEBATTLE_HARD_4A_DESC.
+ * Fleet: descKey like SHORT_C01SP_SHP01_Mi02_DIFF01_HARD_DESC, mission 02 = B.
+ * Returns null if the key doesn't have a shape we know, or names another chapter.
+ *
+ * @param {string} campaignId
+ * @param {string} mapId     e.g. "M04"
+ * @param {string} descKey
+ * @returns {string | null}
+ */
+export function nodeLabel(campaignId, mapId, descKey) {
+  const side = NODE_CAMPAIGNS[campaignId];
+  const chapter = Number(/^M0*(\d+)$/.exec(mapId)?.[1]);
+  if (!side || !chapter) return null;
+  let match;
+  let label = null;
+  if (campaignId === 'C01SP') {
+    match = /C01SP_SHP0*(\d+)_Mi0*(\d+)_DIFF\d+(_HARD)?_DESC/.exec(descKey ?? '');
+    if (match) label = `${match[1]}-${String.fromCharCode(64 + Number(match[2]))}${match[3] ? ' (Hard)' : ''}`;
+  } else {
+    match = /^MISSION_TU\d+_[A-Z]+BATTLE(_HARD)?_(\d+)([A-Z])_DESC/.exec(descKey ?? '');
+    if (match) label = `${match[2]}-${match[3]}${match[1] ? ' (Hard)' : ''}`;
+  }
+  // Cross-check: the chapter in the key must be the chapter the mission is in.
+  if (!label || Number(label.split('-')[0]) !== chapter) return null;
+  return `${side}: ${label}`;
+}
+
+/**
+ * Energy nodes that drop each unit's shards, from the campaign data:
+ * every repeatable reward (`rewardPreview`, not first-clear rewards) that is a unit shard,
+ * in the Light Side, Dark Side, Cantina and Fleet campaigns.
+ *
+ * @param {GameData & { campaign: object[] }} gameData
+ * @param {{ key: string, baseId: string }[]} units  output of buildUnits
+ * @returns {{ nodes: Record<string, { location: string, shardsPerWin: number }[]>, problems: string[] }}
+ */
+export function buildNodes(gameData, units) {
+  const keyOf = new Map(units.map((unit) => [unit.baseId, unit.key]));
+  const unitOfShard = new Map();
+  for (const material of gameData.material) {
+    if (material.unitDefReference) unitOfShard.set(material.id, material.unitDefReference.split(':')[0]);
+  }
+
+  const problems = [];
+  const drops = new Map(); // key -> Map(location -> shardsPerWin)
+  for (const campaign of gameData.campaign) {
+    if (!NODE_CAMPAIGNS[campaign.id]) continue;
+    for (const map of campaign.campaignMap ?? []) {
+      for (const group of map.campaignNodeDifficultyGroup ?? []) {
+        for (const node of group.campaignNode ?? []) {
+          for (const mission of node.campaignNodeMission ?? []) {
+            for (const reward of mission.rewardPreview ?? []) {
+              const baseId = unitOfShard.get(reward.id);
+              if (!baseId) continue; // not a unit shard
+              const key = keyOf.get(baseId);
+              if (!key) continue; // a unit players can't own (PvE only)
+              const where = `${campaign.id}/${map.id}/${mission.id}`;
+              const location = nodeLabel(campaign.id, map.id, mission.descKey);
+              if (!location) {
+                problems.push(`node ${where} drops ${baseId} but its label can't be read from "${mission.descKey}"`);
+                continue;
+              }
+              if (reward.minQuantity !== reward.maxQuantity) {
+                problems.push(`${location} drops ${reward.minQuantity}-${reward.maxQuantity} ${baseId} shards, expected a fixed amount`);
+                continue;
+              }
+              if (!(reward.minQuantity > 0)) continue;
+              const unitDrops = drops.get(key) ?? drops.set(key, new Map()).get(key);
+              const known = unitDrops.get(location);
+              if (known !== undefined && known !== reward.minQuantity) {
+                problems.push(`${location} lists ${baseId} twice with different amounts (${known}, ${reward.minQuantity})`);
+              }
+              unitDrops.set(location, reward.minQuantity);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  const byLocation = (a, b) => a.location.localeCompare(b.location, 'en', { numeric: true });
+  const nodes = Object.fromEntries(
+    [...drops.keys()]
+      .sort()
+      .map((key) => [key, [...drops.get(key)].map(([location, shardsPerWin]) => ({ location, shardsPerWin })).sort(byLocation)]),
+  );
+  return { nodes, problems };
+}
+
 function mostCommon(values) {
   const counts = new Map();
   for (const value of values) counts.set(value, (counts.get(value) ?? 0) + 1);

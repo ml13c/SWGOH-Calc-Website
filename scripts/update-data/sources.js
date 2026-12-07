@@ -4,7 +4,7 @@
 //   gamedataDirSource(dir) a local copy of https://github.com/swgoh-utils/gamedata
 //                          (the same data, already split into files; for local runs without Docker)
 //
-// Both return { version, gameData: { units, material, recipe, table }, texts: Map }.
+// Both return { version, gameData: { units, material, recipe, table, campaign }, texts: Map, notes }.
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -18,6 +18,7 @@ const ITEMS = {
   material: 16384n, // material names
   recipe: 67108864n, // relic_promotion_recipe_NN
   units: 137438953472n,
+  campaign: 274877906944n, // energy nodes and their shard drops (large: tens of MB)
 };
 export const ITEMS_MASK = String(Object.values(ITEMS).reduce((sum, bit) => sum + bit, 0n));
 
@@ -27,7 +28,7 @@ const USER_AGENT = 'swgoh-farming-calculator-update-data (https://github.com/ml1
  * POST JSON with a timeout and a few retries for network errors, 429 and 5xx.
  * Comlink rate limits are about 20 requests a second per IP; we make three requests in total.
  */
-async function postJson(url, body, { attempts = 3, timeoutMs = 180_000 } = {}) {
+async function postJson(url, body, { attempts = 3, timeoutMs = 300_000 } = {}) {
   let lastError;
   for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
@@ -114,6 +115,7 @@ export function gamedataDirSource(dir) {
       material: unwrap('material.json'),
       recipe: unwrap('recipe.json'),
       table: unwrap('table.json'),
+      campaign: unwrap('campaign.json'),
     }),
     texts: parseLocalization({ 'Loc_ENG_US.txt': unwrap('Loc_ENG_US.txt.json') }),
     notes: [],
@@ -122,7 +124,7 @@ export function gamedataDirSource(dir) {
 
 function pick(collections) {
   const gameData = {};
-  for (const name of ['units', 'material', 'recipe', 'table']) {
+  for (const name of ['units', 'material', 'recipe', 'table', 'campaign']) {
     if (!Array.isArray(collections[name])) throw new Error(`Game data is missing the "${name}" collection`);
     gameData[name] = collections[name];
   }

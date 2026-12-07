@@ -1,18 +1,18 @@
-// Monthly data update: regenerates src/data/units.json, relics.json and meta.json
-// from the game's own data.
+// Monthly data update: regenerates src/data/units.json, nodes.json, relics.json and
+// meta.json from the game's own data.
 //
 //   npm run update-data                          # swgoh-comlink at $COMLINK_URL (default http://localhost:3000)
 //   npm run update-data -- --from-gamedata DIR   # a local copy of github.com/swgoh-utils/gamedata (no Docker needed)
 //
-// Nothing is written if any safety check fails (exit code 1). farming.json and
-// rewards.json are never touched: they are maintained by hand.
+// Nothing is written if any safety check fails (exit code 1). farming.json (stores,
+// events, shipments) and rewards.json are never touched: they are maintained by hand.
 
 import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { metaSchema, relicsSchema, unitsSchema } from '../../src/data/schemas.js';
-import { checkRelics, checkUnits, farmingCoverage, namesMovedToAnotherUnit } from './checks.js';
+import { metaSchema, nodesSchema, relicsSchema, unitsSchema } from '../../src/data/schemas.js';
+import { checkNodes, checkRelics, checkUnits, farmingCoverage, namesMovedToAnotherUnit, nodeChanges } from './checks.js';
 import { comlinkSource, gamedataDirSource } from './sources.js';
-import { buildRelicCosts, buildUnits } from './transform.js';
+import { buildNodes, buildRelicCosts, buildUnits } from './transform.js';
 
 const dataDir = fileURLToPath(new URL('../../src/data/', import.meta.url));
 const today = new Date().toISOString().slice(0, 10);
@@ -34,7 +34,7 @@ function schemaErrors(file, schema, data) {
 }
 
 /** Markdown for the GitHub Actions job summary (also printed to the console). */
-function summaryMarkdown({ sourceLabel, version, notes, errors, written, units, relics, coverage, moved }) {
+function summaryMarkdown({ sourceLabel, version, notes, errors, written, units, nodes, relics, coverage, moved, changes }) {
   const lines = [`## Monthly data update`, '', `Source: ${sourceLabel}, game data version \`${version}\``, ''];
   if (notes.length) lines.push(...notes.map((note) => `- ${note}`), '');
   if (errors.length) {
@@ -45,6 +45,7 @@ function summaryMarkdown({ sourceLabel, version, notes, errors, written, units, 
     written.length ? `Updated: ${written.map((file) => `\`${file}\``).join(', ')}` : 'No changes.',
     '',
     `- ${units.length} units (${units.filter((u) => u.combatType === 'character').length} characters, ${units.filter((u) => u.combatType === 'ship').length} ships)`,
+    `- ${Object.keys(nodes).length} units drop from energy nodes`,
     `- Relic levels 0–${Object.keys(relics.levels).length - 1}`,
     '',
   );
@@ -53,7 +54,11 @@ function summaryMarkdown({ sourceLabel, version, notes, errors, written, units, 
     lines.push(...(items.length ? items.map((item) => `- ${item}`) : ['- none']), '');
   };
   list(
-    'New units with no farming data in farming.json',
+    'Node drops that changed since last month',
+    changes.map((change) => `${change.name}: ${change.before} → ${change.after}`),
+  );
+  list(
+    'Units with no farming.json entry (store info not checked; the site shows node drops only)',
     coverage.missingFarming.map((unit) => `${unit.name}${unit.combatType === 'ship' ? ' (ship)' : ''} — \`${unit.key}\``),
   );
   list(
@@ -80,11 +85,15 @@ async function main() {
 
   const previousUnits = readJson('units.json');
   const previousRelics = readJson('relics.json');
+  const previousNodes = readJson('nodes.json');
   const farming = readJson('farming.json');
 
   const errors = [];
   const { units, problems } = buildUnits(gameData, texts);
   errors.push(...problems, ...checkUnits(units, previousUnits?.units ?? null));
+
+  const { nodes, problems: nodeProblems } = buildNodes(gameData, units);
+  errors.push(...nodeProblems, ...checkNodes(nodes, previousNodes?.units ?? null));
 
   let relics = null;
   try {
@@ -98,6 +107,10 @@ async function main() {
     ? 'Game data from github.com/swgoh-utils/gamedata (same data as swgoh-comlink)'
     : 'Game data from swgoh-comlink';
   const unitsFile = { source, units };
+  const nodesFile = {
+    source: `${source} (campaign missions: Light Side, Dark Side, Cantina and Fleet Battles; repeatable shard rewards)`,
+    units: nodes,
+  };
   const relicsFile = relics && {
     source: `${source} (relic_promotion_table recipes). Cumulative totals from relic 0.`,
     checked: today,
@@ -105,6 +118,7 @@ async function main() {
   };
   const meta = { dataUpdated: today, source: sourceLabel };
   errors.push(...schemaErrors('units.json', unitsSchema, unitsFile));
+  errors.push(...schemaErrors('nodes.json', nodesSchema, nodesFile));
   if (relicsFile) errors.push(...schemaErrors('relics.json', relicsSchema, relicsFile));
   errors.push(...schemaErrors('meta.json', metaSchema, meta));
 
@@ -113,6 +127,10 @@ async function main() {
     if (!sameJson(unitsFile, previousUnits)) {
       writeJson('units.json', unitsFile);
       written.push('units.json');
+    }
+    if (!sameJson(nodesFile, previousNodes)) {
+      writeJson('nodes.json', nodesFile);
+      written.push('nodes.json');
     }
     // `checked` alone changing isn't a change worth a commit.
     if (!previousRelics || !sameJson({ ...relicsFile, checked: null }, { ...previousRelics, checked: null })) {
@@ -132,9 +150,11 @@ async function main() {
     errors,
     written,
     units,
+    nodes,
     relics: relicsFile,
     coverage: farming ? farmingCoverage(units, farming) : { missingFarming: [], farmingWithoutUnit: [], outdated: [] },
     moved: namesMovedToAnotherUnit(units, previousUnits?.units ?? null),
+    changes: nodeChanges(nodes, previousNodes?.units ?? null, units),
   });
   console.log(`\n${summary}`);
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`);

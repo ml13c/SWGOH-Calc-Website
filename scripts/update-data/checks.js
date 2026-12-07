@@ -87,3 +87,45 @@ export function namesMovedToAnotherUnit(units, previousUnits) {
     .filter((unit) => previous.has(unit.key) && previous.get(unit.key) !== unit.baseId)
     .map((unit) => ({ key: unit.key, name: unit.name, previousBaseId: previous.get(unit.key), baseId: unit.baseId }));
 }
+
+/**
+ * Abort if fewer units than this fraction of last month's are on a node. Looser than
+ * the unit count check: the game does move units off nodes now and then, but a broken
+ * read of the campaign data would drop most of them at once.
+ */
+export const MAX_NODE_UNIT_DROP = 0.1;
+
+/**
+ * @param {Record<string, unknown[]>} nodes  newly built: unit key -> node drops
+ * @param {Record<string, unknown[]> | null} previousNodes  nodes.json `units` in the repo
+ * @returns {string[]} errors
+ */
+export function checkNodes(nodes, previousNodes) {
+  const count = Object.keys(nodes).length;
+  if (count === 0) return ['no unit drops from any energy node'];
+  const previousCount = previousNodes ? Object.keys(previousNodes).length : 0;
+  const minimum = Math.ceil(previousCount * (1 - MAX_NODE_UNIT_DROP));
+  if (count < minimum) {
+    return [`units on energy nodes dropped from ${previousCount} to ${count} (more than ${MAX_NODE_UNIT_DROP * 100}%)`];
+  }
+  return [];
+}
+
+/**
+ * Report (not errors): how node drops changed since the last run, for the summary.
+ *
+ * @param {Record<string, { location: string, shardsPerWin: number }[]>} nodes
+ * @param {Record<string, { location: string, shardsPerWin: number }[]> | null} previousNodes
+ * @param {{ key: string, name: string }[]} units
+ * @returns {{ key: string, name: string, before: string, after: string }[]}
+ */
+export function nodeChanges(nodes, previousNodes, units) {
+  if (!previousNodes) return [];
+  const describe = (drops) =>
+    drops?.length ? drops.map((drop) => `${drop.location} ×${drop.shardsPerWin}`).join('; ') : 'no node';
+  const names = new Map(units.map((unit) => [unit.key, unit.name]));
+  return [...new Set([...Object.keys(previousNodes), ...Object.keys(nodes)])]
+    .sort()
+    .map((key) => ({ key, name: names.get(key) ?? key, before: describe(previousNodes[key]), after: describe(nodes[key]) }))
+    .filter((change) => change.before !== change.after);
+}

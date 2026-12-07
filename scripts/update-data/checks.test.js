@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { checkRelics, checkUnits, farmingCoverage, namesMovedToAnotherUnit } from './checks.js';
+import { checkNodes, checkRelics, checkUnits, farmingCoverage, namesMovedToAnotherUnit, nodeChanges } from './checks.js';
 
 const makeUnits = (count) =>
   Array.from({ length: count }, (_, i) => ({ key: `unit-${i}`, baseId: `UNIT${i}`, name: `Unit ${i}`, combatType: 'character' }));
@@ -75,5 +75,44 @@ describe('farmingCoverage', () => {
       farmingWithoutUnit: [{ key: 'old-name', name: 'Old Name' }],
       outdated: [{ key: 'darth-vader', name: 'Darth Vader' }],
     });
+  });
+});
+
+describe('checkNodes', () => {
+  const nodesFor = (count) =>
+    Object.fromEntries(Array.from({ length: count }, (_, i) => [`unit-${i}`, [{ location: 'Cantina Battles: 1-A', shardsPerWin: 2 }]]));
+
+  it('allows the game to move a few units off nodes', () => {
+    expect(checkNodes(nodesFor(90), nodesFor(100))).toEqual([]);
+    expect(checkNodes(nodesFor(5), null)).toEqual([]);
+  });
+
+  it('fails when most node drops disappear at once (a broken read, not a game change)', () => {
+    expect(checkNodes(nodesFor(89), nodesFor(100))).toEqual(['units on energy nodes dropped from 100 to 89 (more than 10%)']);
+    expect(checkNodes({}, nodesFor(100))).toEqual(['no unit drops from any energy node']);
+  });
+});
+
+describe('nodeChanges', () => {
+  it('lists units whose node drops changed, for the run summary', () => {
+    const units = [
+      { key: 'carth-onasi', name: 'Carth Onasi' },
+      { key: 'darth-nihilus', name: 'Darth Nihilus' },
+      { key: 'kix', name: 'Kix' },
+    ];
+    const before = {
+      'carth-onasi': [{ location: 'Cantina Battles: 8-E', shardsPerWin: 2 }],
+      'darth-nihilus': [{ location: 'Dark Side Battles: 9-A (Hard)', shardsPerWin: 2 }],
+      kix: [{ location: 'Light Side Battles: 1-D (Hard)', shardsPerWin: 2 }],
+    };
+    const after = {
+      'carth-onasi': [{ location: 'Cantina Battles: 4-G', shardsPerWin: 2 }],
+      kix: before.kix,
+    };
+    expect(nodeChanges(after, before, units)).toEqual([
+      { key: 'carth-onasi', name: 'Carth Onasi', before: 'Cantina Battles: 8-E ×2', after: 'Cantina Battles: 4-G ×2' },
+      { key: 'darth-nihilus', name: 'Darth Nihilus', before: 'Dark Side Battles: 9-A (Hard) ×2', after: 'no node' },
+    ]);
+    expect(nodeChanges(after, null, units)).toEqual([]);
   });
 });

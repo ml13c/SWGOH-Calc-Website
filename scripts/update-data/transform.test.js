@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { relicsSchema, unitsSchema } from '../../src/data/schemas.js';
-import { buildRelicCosts, buildUnits, parseLocalization } from './transform.js';
+import { nodesSchema, relicsSchema, unitsSchema } from '../../src/data/schemas.js';
+import { buildNodes, buildRelicCosts, buildUnits, nodeLabel, parseLocalization } from './transform.js';
 
 // Trimmed-down game data in the shape swgoh-comlink returns (checked against the
 // swgoh-utils/gamedata dump for game version 0.41.1, November 2026).
@@ -122,5 +122,83 @@ describe('buildRelicCosts', () => {
   it('fails when relic tiers have a gap', () => {
     const gappy = { ...gameData, table: [{ id: 'relic_promotion_table', row: [{ key: 'TIER_02', value: 'relic_promotion_recipe_02' }] }] };
     expect(() => buildRelicCosts(gappy, texts)).toThrow(/not 1\.\.1/);
+  });
+});
+
+// Campaign data in the game's shape: campaign -> map (chapter) -> difficulty -> node -> mission.
+const mission = (id, descKey, rewards, firstClear = []) => ({
+  id,
+  descKey,
+  rewardPreview: rewards.map(([rewardId, quantity]) => ({ id: rewardId, type: 7, minQuantity: quantity, maxQuantity: quantity })),
+  firstCompleteRewardPreview: firstClear.map(([rewardId, quantity]) => ({ id: rewardId, type: 7, minQuantity: quantity, maxQuantity: quantity })),
+});
+const campaign = (id, mapId, missions) => ({
+  id,
+  campaignMap: [{ id: mapId, campaignNodeDifficultyGroup: [{ campaignNodeDifficulty: 5, campaignNode: [{ id: 'N01', campaignNodeMission: missions }] }] }],
+});
+const shard = (baseId) => ({ id: `unitshard_${baseId}`, nameKey: `UNIT_${baseId}_NAME`, unitDefReference: `${baseId}:SEVEN_STAR` });
+const nodeGameData = {
+  ...gameData,
+  material: [...gameData.material, shard('VADER'), shard('CHIRRUTIMWE'), shard('EXECUTOR'), shard('NPC_ONLY')],
+  campaign: [
+    campaign('C01D', 'M04', [
+      mission('Mi03', 'MISSION_TU40_DARKSIDEBATTLE_HARD_4A_DESC', [['GRIND', 1000], ['unitshard_VADER', 2], ['unitshard_NPC_ONLY', 1]]),
+    ]),
+    campaign('C01H', 'M05', [mission('Mi02', 'MISSION_TU40_CANTINABATTLE_5B_DESC', [['unitshard_CHIRRUTIMWE', 2]])]),
+    campaign('C01SP', 'M01', [mission('Mi02', 'SHORT_C01SP_SHP01_Mi02_DIFF01_HARD_DESC_V2', [['unitshard_EXECUTOR', 1], ['unitshard_VADER', 1]])]),
+    // Not an energy node campaign, and a first-clear-only reward: both ignored.
+    campaign('EVENTS', 'MARQUEE', [mission('Mi01', 'X', [['unitshard_CHIRRUTIMWE', 50]])]),
+    campaign('C01L', 'M01', [mission('Mi02', 'MISSION_TU40_LIGHTSIDEBATTLE_HARD_1A_DESC', [], [['unitshard_CHIRRUTIMWE', 5]])]),
+  ],
+};
+
+describe('nodeLabel', () => {
+  it('reads the label players see from the mission keys', () => {
+    expect(nodeLabel('C01D', 'M04', 'MISSION_TU40_DARKSIDEBATTLE_HARD_4A_DESC')).toBe('Dark Side Battles: 4-A (Hard)');
+    expect(nodeLabel('C01L', 'M09', 'MISSION_TU40_LIGHTSIDEBATTLE_HARD_9C_DESC')).toBe('Light Side Battles: 9-C (Hard)');
+    expect(nodeLabel('C01H', 'M05', 'MISSION_TU40_CANTINABATTLE_5B_DESC')).toBe('Cantina Battles: 5-B');
+    expect(nodeLabel('C01SP', 'M01', 'SHORT_C01SP_SHP01_Mi02_DIFF01_HARD_DESC_V2')).toBe('Fleet Battles: 1-B (Hard)');
+  });
+
+  it('refuses keys it does not understand, or that name another chapter', () => {
+    expect(nodeLabel('C01D', 'M04', 'SOMETHING_NEW')).toBeNull();
+    expect(nodeLabel('C01D', 'M05', 'MISSION_TU40_DARKSIDEBATTLE_HARD_4A_DESC')).toBeNull();
+    expect(nodeLabel('EVENTS', 'M04', 'MISSION_TU40_DARKSIDEBATTLE_HARD_4A_DESC')).toBeNull();
+  });
+});
+
+describe('buildNodes', () => {
+  const { units } = buildUnits(nodeGameData, texts);
+
+  it('lists every energy node that drops each unit, with shards per win', () => {
+    const { nodes, problems } = buildNodes(nodeGameData, units);
+    expect(problems).toEqual([]);
+    expect(nodes).toEqual({
+      'chirrut-imwe': [{ location: 'Cantina Battles: 5-B', shardsPerWin: 2 }],
+      'darth-vader': [
+        { location: 'Dark Side Battles: 4-A (Hard)', shardsPerWin: 2 },
+        { location: 'Fleet Battles: 1-B (Hard)', shardsPerWin: 1 },
+      ],
+      executor: [{ location: 'Fleet Battles: 1-B (Hard)', shardsPerWin: 1 }],
+    });
+    expect(nodesSchema.safeParse({ source: 'test', units: nodes }).success).toBe(true);
+  });
+
+  it('reports nodes it cannot label, and shard amounts that are a range', () => {
+    const odd = {
+      ...nodeGameData,
+      campaign: [
+        campaign('C01D', 'M04', [
+          mission('Mi03', 'SOMETHING_NEW', [['unitshard_VADER', 2]]),
+          { ...mission('Mi04', 'MISSION_TU40_DARKSIDEBATTLE_HARD_4B_DESC', []), rewardPreview: [{ id: 'unitshard_VADER', minQuantity: 1, maxQuantity: 3 }] },
+        ]),
+      ],
+    };
+    const { nodes, problems } = buildNodes(odd, units);
+    expect(nodes).toEqual({});
+    expect(problems).toEqual([
+      `node C01D/M04/Mi03 drops VADER but its label can't be read from "SOMETHING_NEW"`,
+      'Dark Side Battles: 4-B (Hard) drops 1-3 VADER shards, expected a fixed amount',
+    ]);
   });
 });
