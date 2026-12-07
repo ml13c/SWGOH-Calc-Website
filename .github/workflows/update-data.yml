@@ -1,6 +1,7 @@
 # Monthly data refresh (see CLAUDE.md, "Monthly auto-update").
 # Regenerates src/data/units.json, nodes.json, relics.json and meta.json from the game's own data
-# via swgoh-comlink, runs the safety checks, and if anything changed commits to main
+# via swgoh-comlink, adds portraits for new units (public/portraits, via the swgoh-ae2 asset
+# extractor), runs the safety checks, and if anything changed commits to main
 # and redeploys. If any check fails, nothing is committed and the site keeps the last
 # good data. New units without farming data are listed in the run's summary.
 name: Monthly data update
@@ -41,6 +42,11 @@ jobs:
           cache: npm
       - run: npm ci
 
+      # cwebp turns the extracted portraits into small WebP files.
+      - name: Install cwebp
+        continue-on-error: true # portraits are optional
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends webp
+
       - name: Wait for Comlink to start
         run: |
           for i in $(seq 1 60); do
@@ -52,12 +58,32 @@ jobs:
           echo "::error::Comlink did not start within 2 minutes"
           exit 1
 
+      # Comlink's asset extractor (swgoh-ae2): downloads one texture from the game's CDN and
+      # returns it as an image. Started here rather than as a service so that portraits stay
+      # optional: if it can't be pulled or doesn't start, the data update still runs.
+      # ASPNETCORE_URLS pins the port (the README maps 8080, the Dockerfile exposes 80).
+      - name: Start the asset extractor
+        id: ae2
+        continue-on-error: true
+        run: |
+          docker run -d --name ae2 -e ASPNETCORE_URLS=http://+:8080 -p 3200:8080 ghcr.io/swgoh-utils/swgoh-ae2:latest
+          for i in $(seq 1 60); do
+            if curl -s -o /dev/null http://localhost:3200/swagger/index.html; then
+              echo "Asset extractor is up"; echo "url=http://localhost:3200" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            sleep 2
+          done
+          echo "::warning::The asset extractor did not start; portraits are skipped this month"
+          docker logs ae2 2>&1 | tail -20
+          exit 1
+
       # Includes the safety checks: aborts without writing if the unit count drops by
       # more than 5%, a required field is missing, or the relic table looks wrong.
       - name: Update data
         run: npm run update-data
         env:
           COMLINK_URL: http://localhost:3000
+          AE2_URL: ${{ steps.ae2.outputs.url }}
 
       - run: npm run validate-data
       - run: npm test
@@ -66,14 +92,14 @@ jobs:
       - name: Commit if anything changed
         id: commit
         run: |
-          if git diff --quiet -- src/data; then
+          if [ -z "$(git status --porcelain -- src/data public/portraits)" ]; then
             echo "No data changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/units.json src/data/nodes.json src/data/relics.json src/data/meta.json
+          git add src/data/units.json src/data/nodes.json src/data/relics.json src/data/meta.json public/portraits
           git commit -m "chore(data): monthly update $(date -u +%Y-%m)"
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"
