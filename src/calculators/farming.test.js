@@ -1,24 +1,34 @@
 import { describe, expect, it } from 'vitest';
 import farming from '../data/farming.json';
+import nodes from '../data/nodes.json';
+import units from '../data/units.json';
 import {
   SHIPMENTS_UNKNOWN_NOTE,
   battlesPerDay,
   calculateFarming,
+  farmingUnit,
   outdatedLocationWarnings,
   shardsRemaining,
 } from './farming.js';
 import { parseWholeNumber } from './input.js';
 
 const nodeUnit = {
+  key: 'node-unit',
   name: 'Node Unit',
   combatType: 'character',
+  nodes: [{ location: 'Dark Side Battles: 1-A (Hard)', shardsPerWin: 2 }],
   locations: ['Dark Side Battles: 1-A (Hard)'],
-  nodes: 1,
-  shardsPerDrop: 2,
   shipmentShardsPerDay: 0,
+  storeInfoChecked: '2023-11-27',
+  formerNodes: [],
 };
-const shipmentUnit = { ...nodeUnit, name: 'Store Unit', nodes: 0, shardsPerDrop: 0, shipmentShardsPerDay: 5 };
-const unfarmableUnit = { ...nodeUnit, name: 'Event Unit', nodes: 0, shardsPerDrop: 0, shipmentShardsPerDay: 0 };
+const shipmentUnit = { ...nodeUnit, name: 'Store Unit', nodes: [], locations: [], shipmentShardsPerDay: 5 };
+const unfarmableUnit = { ...nodeUnit, name: 'Event Unit', nodes: [], locations: [], shipmentShardsPerDay: 0 };
+
+/** Every unit on the site, merged the way FarmingCalculator does. */
+const allUnits = units.units.map((unit) =>
+  farmingUnit(unit, nodes.units[unit.key], farming.units[unit.key], farming.checked),
+);
 
 function expectFiniteNumbers(result) {
   for (const [key, value] of Object.entries(result)) {
@@ -120,8 +130,22 @@ describe('calculateFarming', () => {
     expect(calculateFarming({ unit: nodeUnit, stars: 3, shards: 0, refreshes: 1.5 })).toBeNull();
   });
 
-  it('never returns NaN or Infinity for any unit in farming.json', () => {
-    for (const unit of Object.values(farming.units)) {
+  it('adds up shards from every node, each with its own amount', () => {
+    const twoNodes = {
+      ...nodeUnit,
+      nodes: [
+        { location: 'Dark Side Battles: 1-A (Hard)', shardsPerWin: 2 },
+        { location: 'Cantina Battles: 1-B', shardsPerWin: 1 },
+      ],
+    };
+    const result = calculateFarming({ unit: twoNodes, stars: 0, shards: 0, refreshes: 0 });
+    expect(result.nodeShardsPerDay).toBeCloseTo(5 * 0.33 * 3, 10);
+    expect(result.notes).not.toContain('Unit not accelerated (only drops 1 shard).');
+  });
+
+  it('never returns NaN or Infinity for any unit on the site', () => {
+    expect(allUnits).toHaveLength(units.units.length);
+    for (const unit of allUnits) {
       for (const stars of [0, 3, 6, 7]) {
         const result = calculateFarming({ unit, stars, shards: null, refreshes: null });
         expect(result).not.toBeNull();
@@ -150,10 +174,39 @@ describe('outdatedLocationWarnings', () => {
   });
 
   it('flags the 17 Squad Arena Store units in farming.json', () => {
-    const flagged = Object.values(farming.units).filter(
-      (unit) => outdatedLocationWarnings(unit, farming.outdatedLocations).length > 0,
-    );
+    const flagged = allUnits.filter((unit) => outdatedLocationWarnings(unit, farming.outdatedLocations).length > 0);
     expect(flagged.length).toBe(17);
+  });
+});
+
+describe('farmingUnit', () => {
+  const unit = { key: 'kix', name: 'Kix', combatType: 'character' };
+  const drops = [{ location: 'Light Side Battles: 1-D (Hard)', shardsPerWin: 2 }];
+
+  it('puts node drops from game data first, then hand-checked stores and events', () => {
+    const entry = { locations: ['Marquee event'], shipmentShardsPerDay: null, checked: '2026-12-06' };
+    expect(farmingUnit(unit, drops, entry, '2023-11-27')).toEqual({
+      ...unit,
+      nodes: drops,
+      locations: ['Light Side Battles: 1-D (Hard)', 'Marquee event'],
+      shipmentShardsPerDay: null,
+      storeInfoChecked: '2026-12-06',
+      formerNodes: [],
+    });
+  });
+
+  // A unit the monthly update just added: no farming.json entry yet.
+  it('treats a unit with no farming.json entry as store info not checked', () => {
+    const merged = farmingUnit(unit, drops, undefined, '2023-11-27');
+    expect(merged).toMatchObject({ shipmentShardsPerDay: null, storeInfoChecked: null, locations: [drops[0].location] });
+    expect(calculateFarming({ unit: merged, stars: 0, shards: 0, refreshes: 0 }).status).toBe('ok');
+    expect(calculateFarming({ unit: farmingUnit(unit, undefined, undefined, '2023-11-27'), stars: 0, shards: 0, refreshes: 0 }).status).toBe('unknown');
+  });
+
+  it('only reports former nodes while the unit is on no node', () => {
+    const entry = { locations: [], shipmentShardsPerDay: 0, formerNodes: ['Dark Side Battles: 9-A (Hard)'] };
+    expect(farmingUnit(unit, undefined, entry, '2023-11-27').formerNodes).toEqual(['Dark Side Battles: 9-A (Hard)']);
+    expect(farmingUnit(unit, drops, entry, '2023-11-27').formerNodes).toEqual([]);
   });
 });
 

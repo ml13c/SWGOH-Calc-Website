@@ -12,7 +12,8 @@ import Relics from './pages/Relics.jsx';
 import Ships from './pages/Ships.jsx';
 import { formatDate } from './format.js';
 
-// Most entries date from the 2023 site; units added later carry their own `checked` date.
+// Store info (farming.json) mostly dates from the 2023 site; entries added later carry
+// their own `checked` date. Energy nodes come from game data (meta.dataUpdated).
 const latestUnitCheck = Object.values(farming.units)
   .map((unit) => unit.checked)
   .filter((date) => date && date > farming.checked)
@@ -27,7 +28,7 @@ export default function App() {
       <main className={styles.main}>
         <h1>SWGOH Farming Calculator</h1>
         <p>
-          Data updated: {formatDate(meta.dataUpdated)} · Farm locations checked: {formatDate(farming.checked)}
+          Game data updated: {formatDate(meta.dataUpdated)} · Store info checked: {formatDate(farming.checked)}
           {latestUnitCheck && ` (newer units: ${formatDate(latestUnitCheck)})`}
         </p>
         <Routes>

@@ -1,18 +1,42 @@
 import { useId, useState } from 'react';
-import { battlesPerDay, calculateFarming, outdatedLocationWarnings, shardsRemaining } from '../calculators/farming.js';
+import {
+  battlesPerDay,
+  calculateFarming,
+  farmingUnit,
+  outdatedLocationWarnings,
+  shardsRemaining,
+} from '../calculators/farming.js';
 import { parseWholeNumber } from '../calculators/input.js';
 import { MAX_STARS } from '../constants.js';
 import farming from '../data/farming.json';
+import meta from '../data/meta.json';
+import nodes from '../data/nodes.json';
+import units from '../data/units.json';
 import { formatDate } from '../format.js';
 import styles from '../styles/Form.module.css';
 
 const STAR_OPTIONS = Array.from({ length: MAX_STARS + 1 }, (_, stars) => stars);
 
-/** Units of one combat type as [id, unit] pairs, in the file's (alphabetical) order. */
-function unitsOf(combatType) {
-  return Object.entries(farming.units).filter(([, unit]) => unit.combatType === combatType);
+// Every unit in the game (units.json, sorted by name), with its node drops (nodes.json)
+// and, if someone has checked it, its store info (farming.json).
+const ALL_UNITS = new Map(
+  units.units.map((unit) => [
+    unit.key,
+    farmingUnit(unit, nodes.units[unit.key], farming.units[unit.key], farming.checked),
+  ]),
+);
+const UNITS = {
+  character: [...ALL_UNITS.values()].filter((unit) => unit.combatType === 'character'),
+  ship: [...ALL_UNITS.values()].filter((unit) => unit.combatType === 'ship'),
+};
+
+/** "Dark Side Battles: 4-A (Hard) (2 shards a win), Fleet Arena Store" */
+function locationText(unit) {
+  const nodeText = unit.nodes.map(
+    (drop) => `${drop.location} (${drop.shardsPerWin} shard${drop.shardsPerWin === 1 ? '' : 's'} a win)`,
+  );
+  return [...nodeText, ...unit.locations.slice(unit.nodes.length)].join(', ');
 }
-const UNITS = { character: unitsOf('character'), ship: unitsOf('ship') };
 
 function formatDays(days) {
   return days.toFixed(1);
@@ -32,7 +56,7 @@ export default function FarmingCalculator({ combatType }) {
   const [shards, setShards] = useState('');
   const [refreshes, setRefreshes] = useState('');
 
-  const unit = farming.units[unitId];
+  const unit = ALL_UNITS.get(unitId);
   const starCount = parseWholeNumber(stars);
   const shardCount = parseWholeNumber(shards);
   const refreshCount = parseWholeNumber(refreshes);
@@ -55,8 +79,8 @@ export default function FarmingCalculator({ combatType }) {
       <div className={styles.field}>
         <select id={`${id}-unit`} value={unitId} onChange={(event) => setUnitId(event.target.value)}>
           <option value="">choose</option>
-          {UNITS[combatType].map(([unitKey, option]) => (
-            <option key={unitKey} value={unitKey}>
+          {UNITS[combatType].map((option) => (
+            <option key={option.key} value={option.key}>
               {option.name}
             </option>
           ))}
@@ -107,7 +131,7 @@ export default function FarmingCalculator({ combatType }) {
         />
       </div>
       {refreshesInvalid && <p className={styles.hint}>Enter a whole number of refreshes (0 or more).</p>}
-      {battles !== null && unit?.nodes > 0 && <p>Total battles: {battles} a day per node</p>}
+      {battles !== null && unit?.nodes.length > 0 && <p>Total battles: {battles} a day per node</p>}
 
       <div className={styles.result} aria-live="polite">
         {unit && (
@@ -115,8 +139,16 @@ export default function FarmingCalculator({ combatType }) {
             <p>
               {Noun}: {unit.name}
             </p>
-            <p>Location: {unit.locations.join(', ') || 'unknown'}</p>
-            <p className={styles.hint}>Farm locations checked: {formatDate(unit.checked ?? farming.checked)}</p>
+            <p>Location: {locationText(unit) || 'unknown'}</p>
+            {unit.formerNodes.length > 0 && (
+              <p className={styles.hint}>
+                No longer on any energy node. It used to drop from {unit.formerNodes.join(' and ')}.
+              </p>
+            )}
+            <p className={styles.hint}>
+              Energy nodes from game data: {formatDate(meta.dataUpdated)} · Store info checked:{' '}
+              {unit.storeInfoChecked ? formatDate(unit.storeInfoChecked) : 'not yet'}
+            </p>
             {warnings.map((warning) => (
               <p key={warning.location} className={styles.hint}>
                 ⚠ {warning.location} is out of date: {warning.reason}

@@ -27,24 +27,28 @@ export const NODE_LOCATION = /^(Light Side|Dark Side|Cantina|Fleet) Battles: \d+
 const nodeLocation = z.string().regex(NODE_LOCATION, 'expected a node label like "Dark Side Battles: 4-A (Hard)"');
 
 // ---- farming.json (curated by hand) ----
+// Everything about a unit that the game data doesn't tell us: stores, events, packs and
+// store shipments. Energy node drops are generated into nodes.json instead.
 
 export const farmingUnitSchema = z
   .object({
     name: cleanText,
     combatType: z.enum(['character', 'ship']),
-    locations: z.array(cleanText),
-    nodes: count,
-    shardsPerDrop: count,
+    locations: z.array(
+      cleanText.refine((location) => !NODE_LOCATION.test(location), {
+        message: 'energy nodes come from nodes.json (generated); list only stores, events, etc. here',
+      }),
+    ),
     // null = not checked yet (no game data source for store shipments). The site then
     // counts nodes only and says so, or shows "unknown" if there are no nodes either.
     shipmentShardsPerDay: z.number().nonnegative().nullable(),
     // When this entry was last checked, if later than the file's `checked` date.
     checked: isoDate.optional(),
+    // Nodes an older version of this file listed that no longer drop the unit, so the
+    // site can say so. Only for units that are no longer on any node.
+    formerNodes: z.array(nodeLocation).min(1).optional(),
   })
-  .strict()
-  .refine((unit) => unit.nodes === 0 || unit.shardsPerDrop > 0, {
-    message: 'a unit with farming nodes needs shardsPerDrop > 0',
-  });
+  .strict();
 
 export const farmingSchema = z
   .object({

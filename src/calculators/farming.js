@@ -8,15 +8,49 @@ import {
 import { isWholeNumber } from './input.js';
 
 /**
+ * @typedef {object} NodeDrop
+ * @property {string} location      e.g. "Dark Side Battles: 4-A (Hard)"
+ * @property {number} shardsPerWin  shards a successful drop gives
+ */
+
+/**
+ * A unit as the calculator sees it: units.json + nodes.json (generated from game data)
+ * + its farming.json entry (hand-maintained store info), merged by farmingUnit().
+ *
  * @typedef {object} FarmingUnit
+ * @property {string} key
  * @property {string} name
  * @property {'character' | 'ship'} combatType
- * @property {string[]} locations
- * @property {number} nodes                 energy nodes the unit drops from
- * @property {number} shardsPerDrop         shards per successful node drop
+ * @property {NodeDrop[]} nodes             energy nodes that drop the unit (from game data)
+ * @property {string[]} locations           node labels first, then stores, events, ...
  * @property {number | null} shipmentShardsPerDay  shards a day from store shipments; null = not checked yet
- * @property {string} [checked]             when this entry was last checked (YYYY-MM-DD)
+ * @property {string | null} storeInfoChecked  when the store info was checked (YYYY-MM-DD); null = never
+ * @property {string[]} formerNodes         nodes it used to drop from, if it's on none now
  */
+
+/**
+ * Merge the three data sources for one unit.
+ *
+ * @param {{ key: string, name: string, combatType: 'character' | 'ship' }} unit  from units.json
+ * @param {NodeDrop[] | undefined} nodeDrops    nodes.json `units[key]`
+ * @param {{ locations: string[], shipmentShardsPerDay: number | null, checked?: string, formerNodes?: string[] } | undefined} entry
+ *   farming.json `units[key]`, if anyone has checked this unit's store info
+ * @param {string} farmingChecked  farming.json `checked`, the date for entries without their own
+ * @returns {FarmingUnit}
+ */
+export function farmingUnit(unit, nodeDrops, entry, farmingChecked) {
+  const nodes = nodeDrops ?? [];
+  return {
+    key: unit.key,
+    name: unit.name,
+    combatType: unit.combatType,
+    nodes,
+    locations: [...nodes.map((drop) => drop.location), ...(entry?.locations ?? [])],
+    shipmentShardsPerDay: entry ? entry.shipmentShardsPerDay : null,
+    storeInfoChecked: entry ? (entry.checked ?? farmingChecked) : null,
+    formerNodes: nodes.length ? [] : (entry?.formerNodes ?? []),
+  };
+}
 
 /**
  * @typedef {object} FarmingResult
@@ -106,14 +140,15 @@ export function calculateFarming({ unit, stars, shards, refreshes }) {
   const battles = battlesPerDay(refreshes);
   if (shardsNeeded === null || battles === null) return null;
 
-  const nodeShardsPerDay = unit.nodes * battles * NODE_DROP_RATE * unit.shardsPerDrop;
+  const shardsPerRoundOfWins = unit.nodes.reduce((sum, drop) => sum + drop.shardsPerWin, 0);
+  const nodeShardsPerDay = battles * NODE_DROP_RATE * shardsPerRoundOfWins;
   const shipmentsUnknown = unit.shipmentShardsPerDay === null || unit.shipmentShardsPerDay === undefined;
   const shipmentShardsPerDay = shipmentsUnknown ? 0 : unit.shipmentShardsPerDay;
   const shardsPerDay = nodeShardsPerDay + shipmentShardsPerDay;
 
   const notes = [];
-  if (unit.nodes === 0) notes.push('This unit is not accessible through energy nodes.');
-  else if (unit.shardsPerDrop === 1) notes.push('Unit not accelerated (only drops 1 shard).');
+  if (unit.nodes.length === 0) notes.push('This unit is not accessible through energy nodes.');
+  else if (unit.nodes.every((drop) => drop.shardsPerWin === 1)) notes.push('Unit not accelerated (only drops 1 shard).');
   if (shipmentsUnknown && nodeShardsPerDay > 0) notes.push(SHIPMENTS_UNKNOWN_NOTE);
 
   const result = {
