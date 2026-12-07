@@ -88,6 +88,8 @@ export const unitsSchema = z
             name: cleanText,
             combatType: z.enum(['character', 'ship']),
             alignment: z.enum(['light', 'dark', 'neutral']),
+            role: z.enum(['attacker', 'support', 'tank', 'healer', 'capital']),
+            leader: z.boolean(),
           })
           .strict(),
       )

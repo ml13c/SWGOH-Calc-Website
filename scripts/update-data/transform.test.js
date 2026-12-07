@@ -14,6 +14,7 @@ const unit = (baseId, rarity, extra = {}) => ({
   combatType: 1,
   forceAlignment: 3,
   relicDefinition: { relicTierDefinitionId: [], upgradeTableId: 'relic_promotion_table' },
+  categoryId: ['alignment_dark', 'role_attacker', 'role_leader', 'affiliation_empire'],
   ...extra,
 });
 const ingredient = (id, quantity) => ({ id, type: id === 'GRIND' ? 3 : 7, minQuantity: quantity, maxQuantity: quantity });
@@ -22,8 +23,8 @@ const gameData = {
   units: [
     unit('VADER', 6),
     unit('VADER', 7),
-    unit('CHIRRUTIMWE', 7, { forceAlignment: 2 }),
-    unit('EXECUTOR', 7, { combatType: 2, relicDefinition: null }),
+    unit('CHIRRUTIMWE', 7, { forceAlignment: 2, categoryId: ['alignment_light', 'role_tank'] }),
+    unit('EXECUTOR', 7, { combatType: 2, relicDefinition: null, categoryId: ['role_capital'] }),
     unit('NPC_ONLY', 7, { obtainable: false }),
     unit('FUTURE_UNIT', 7, { obtainableTime: '1767225600000' }),
   ],
@@ -81,9 +82,9 @@ describe('buildUnits', () => {
     const { units, problems } = buildUnits(gameData, texts);
     expect(problems).toEqual([]);
     expect(units).toEqual([
-      { key: 'chirrut-imwe', baseId: 'CHIRRUTIMWE', name: 'Chirrut Îmwe', combatType: 'character', alignment: 'light' },
-      { key: 'darth-vader', baseId: 'VADER', name: 'Darth Vader', combatType: 'character', alignment: 'dark' },
-      { key: 'executor', baseId: 'EXECUTOR', name: 'Executor', combatType: 'ship', alignment: 'dark' },
+      { key: 'chirrut-imwe', baseId: 'CHIRRUTIMWE', name: 'Chirrut Îmwe', combatType: 'character', alignment: 'light', role: 'tank', leader: false },
+      { key: 'darth-vader', baseId: 'VADER', name: 'Darth Vader', combatType: 'character', alignment: 'dark', role: 'attacker', leader: true },
+      { key: 'executor', baseId: 'EXECUTOR', name: 'Executor', combatType: 'ship', alignment: 'dark', role: 'capital', leader: false },
     ]);
     expect(unitsSchema.safeParse({ source: 'test', units }).success).toBe(true);
   });
@@ -92,6 +93,15 @@ describe('buildUnits', () => {
     const { units, problems } = buildUnits({ ...gameData, units: [unit('NONAME', 7)] }, texts);
     expect(units).toEqual([]);
     expect(problems).toEqual(['unit NONAME is missing name']);
+  });
+
+  it('reports a unit without exactly one main role (attacker, support, tank, healer, capital)', () => {
+    const units = [unit('LEADERONLY', 7, { categoryId: ['role_leader'] }), unit('TWO', 7, { categoryId: ['role_tank', 'role_healer'] })];
+    const named = new Map([...texts, ['UNIT_LEADERONLY_NAME', 'Leader Only'], ['UNIT_TWO_NAME', 'Two Roles']]);
+    expect(buildUnits({ ...gameData, units }, named).problems).toEqual([
+      'unit LEADERONLY has no main role',
+      'unit TWO has several main roles (role_tank, role_healer)',
+    ]);
   });
 });
 

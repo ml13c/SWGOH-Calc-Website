@@ -15,6 +15,16 @@ const COMBAT_TYPES = { 1: 'character', 2: 'ship' };
 /** Comlink forceAlignment -> ours. */
 const ALIGNMENTS = { 1: 'neutral', 2: 'light', 3: 'dark' };
 
+/** Main role category -> ours. Every unit has exactly one (checked 2026-12-06). */
+const ROLES = {
+  role_attacker: 'attacker',
+  role_support: 'support',
+  role_tank: 'tank',
+  role_healer: 'healer',
+  role_capital: 'capital',
+};
+const LEADER_CATEGORY = 'role_leader';
+
 /** In-game id for credits in recipes. */
 export const CREDITS_ID = 'GRIND';
 
@@ -65,12 +75,20 @@ export function buildUnits(gameData, texts) {
       problems.push(`unit ${row.baseId || row.id || '?'} is missing ${!row.baseId ? 'baseId' : !name ? 'name' : 'combatType'}`);
       continue;
     }
+    const categories = row.categoryId ?? [];
+    const roles = categories.filter((category) => ROLES[category]);
+    if (roles.length !== 1) {
+      problems.push(`unit ${row.baseId} has ${roles.length ? `several main roles (${roles.join(', ')})` : 'no main role'}`);
+      continue;
+    }
     units.push({
       key: unitSlug(name),
       baseId: row.baseId,
       name,
       combatType,
       alignment: ALIGNMENTS[row.forceAlignment] ?? 'neutral',
+      role: ROLES[roles[0]],
+      leader: categories.includes(LEADER_CATEGORY),
     });
   }
   units.sort((a, b) => a.name.localeCompare(b.name, 'en') || a.baseId.localeCompare(b.baseId));
