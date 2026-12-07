@@ -8,7 +8,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Scoundrel"
+      ]
     },
     {
       "key": "4-lom",
@@ -17,7 +21,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Droid",
+        "Scoundrel"
+      ]
     },
     {
       "key": "50r-t",
@@ -26,7 +35,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Droid",
+        "Old Republic"
+      ]
     },
     {
       "key": "aayla-secura",
@@ -35,7 +48,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "adelphi-ranger",
@@ -44,7 +62,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "New Republic",
+        "Rebel"
+      ]
     },
     {
       "key": "admiral-ackbar",
@@ -53,7 +75,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Fleet Commander",
+        "Rebel"
+      ]
     },
     {
       "key": "admiral-piett",
@@ -62,7 +88,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Fleet Commander",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "admiral-raddus",
@@ -71,7 +102,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Fleet Commander",
+        "Rebel",
+        "Rogue One"
+      ]
     },
     {
       "key": "admiral-trench",
@@ -80,7 +116,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Separatist"
+      ]
     },
     {
       "key": "ahsoka-tano",
@@ -89,7 +128,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Legend",
+        "Spectre",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "ahsoka-tano-fulcrum",
@@ -98,7 +142,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Spectre",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "ahsoka-tano-snips",
@@ -107,7 +156,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "501st",
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "ahsoka-tanos-jedi-starfighter",
@@ -116,7 +170,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "amilyn-holdo",
@@ -125,7 +183,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Fleet Commander",
+        "Resistance"
+      ]
     },
     {
       "key": "anakins-eta-2-starfighter",
@@ -134,7 +196,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "arc-trooper",
@@ -143,7 +209,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "501st",
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "asajj-ventress",
@@ -152,7 +223,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Nightsister",
+        "Separatist",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "asajj-ventress-dark-disciple",
@@ -161,7 +237,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Nightsister",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "aurra-sing",
@@ -170,7 +251,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "b-28-extinction-class-bomber",
@@ -179,7 +265,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "b1-battle-droid",
@@ -188,7 +278,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Separatist"
+      ]
     },
     {
       "key": "b2-super-battle-droid",
@@ -197,7 +291,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Separatist"
+      ]
     },
     {
       "key": "bail-organa",
@@ -206,7 +304,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "barriss-offee",
@@ -215,7 +316,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "bastila-shan",
@@ -224,7 +330,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Jedi",
+        "Old Republic"
+      ]
     },
     {
       "key": "bastila-shan-fallen",
@@ -233,7 +343,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "batcher",
@@ -242,7 +356,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bad Batch"
+      ]
     },
     {
       "key": "baylan-skoll",
@@ -251,7 +368,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mercenary",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "baze-malbus",
@@ -260,7 +381,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "bb-8",
@@ -269,7 +395,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Resistance"
+      ]
     },
     {
       "key": "ben-solo",
@@ -278,7 +408,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "biggs-darklighter",
@@ -287,7 +420,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "biggs-darklighters-x-wing",
@@ -296,7 +433,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "bistan",
@@ -305,7 +445,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "bistans-u-wing",
@@ -314,7 +459,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rogue One"
+      ]
     },
     {
       "key": "bo-katan-mandalor",
@@ -323,7 +472,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mandalorian"
+      ]
     },
     {
       "key": "bo-katan-kryze",
@@ -332,7 +484,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mandalorian",
+        "Scoundrel"
+      ]
     },
     {
       "key": "boba-fett",
@@ -341,7 +497,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Hutt Cartel",
+        "Scoundrel"
+      ]
     },
     {
       "key": "boba-fett-scion-of-jango",
@@ -350,7 +511,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "bodhi-rook",
@@ -359,7 +525,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "boss-nass",
@@ -368,7 +539,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Gungan"
+      ]
     },
     {
       "key": "bossk",
@@ -377,7 +551,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Scoundrel"
+      ]
     },
     {
       "key": "boushh-leia-organa",
@@ -386,7 +564,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Hutt Cartel",
+        "Scoundrel"
+      ]
     },
     {
       "key": "brutus",
@@ -395,7 +578,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Pirate",
+        "Scoundrel"
+      ]
     },
     {
       "key": "bt-1",
@@ -404,7 +591,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Scoundrel"
+      ]
     },
     {
       "key": "btl-b-y-wing-starfighter",
@@ -413,7 +604,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic"
+      ]
     },
     {
       "key": "c-3po",
@@ -422,7 +616,14 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Galactic Republic",
+        "New Republic",
+        "Rebel",
+        "Resistance"
+      ]
     },
     {
       "key": "cad-bane",
@@ -431,7 +632,13 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Hutt Cartel",
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "cal-kestis",
@@ -440,7 +647,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "canderous-ordo",
@@ -449,7 +659,13 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mandalorian",
+        "Mercenary",
+        "Old Republic",
+        "Scoundrel"
+      ]
     },
     {
       "key": "captain-carson-teva",
@@ -458,7 +674,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Constable",
+        "New Republic",
+        "Rebel"
+      ]
     },
     {
       "key": "captain-drogan",
@@ -467,7 +688,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "New Republic",
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "captain-enoch",
@@ -476,7 +702,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Imperial Remnant"
+      ]
     },
     {
       "key": "captain-han-solo",
@@ -485,7 +714,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Scoundrel"
+      ]
     },
     {
       "key": "captain-ithano",
@@ -494,7 +727,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Pirate",
+        "Scoundrel"
+      ]
     },
     {
       "key": "captain-phasma",
@@ -503,7 +740,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "captain-rex",
@@ -512,7 +752,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Phoenix",
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "captain-silvo",
@@ -521,7 +767,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Pirate",
+        "Scoundrel",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "captain-tarpals",
@@ -530,7 +781,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Gungan"
+      ]
     },
     {
       "key": "cara-dune",
@@ -539,7 +793,15 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Constable",
+        "Mercenary",
+        "New Republic",
+        "Rebel",
+        "Rebel Fighter",
+        "Scoundrel"
+      ]
     },
     {
       "key": "carth-onasi",
@@ -548,7 +810,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Old Republic"
+      ]
     },
     {
       "key": "cassian-andor",
@@ -557,7 +822,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "cassian-andor-undercover",
@@ -566,7 +836,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "cassians-u-wing",
@@ -575,7 +849,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rogue One"
+      ]
     },
     {
       "key": "cc-1119-appo",
@@ -584,7 +862,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Empire"
+      ]
     },
     {
       "key": "cc-2224-cody",
@@ -593,7 +875,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "cere-junda",
@@ -602,7 +888,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Scoundrel",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "chewbacca",
@@ -611,7 +901,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Scoundrel",
+        "Smuggler",
+        "Wookiee"
+      ]
     },
     {
       "key": "chief-chirpa",
@@ -620,7 +916,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Ewok"
+      ]
     },
     {
       "key": "chief-nebit",
@@ -629,7 +928,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Jawa"
+      ]
     },
     {
       "key": "chimaera",
@@ -638,7 +940,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire"
+      ]
     },
     {
       "key": "chirrut-imwe",
@@ -647,7 +952,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "chopper",
@@ -656,7 +966,14 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "New Republic",
+        "Phoenix",
+        "Rebel",
+        "Spectre"
+      ]
     },
     {
       "key": "cinta-kaz",
@@ -665,7 +982,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "clone-sergeant-phase-i",
@@ -674,7 +995,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "clone-sergeants-arc-170",
@@ -683,7 +1008,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "clone-wars-chewbacca",
@@ -692,7 +1021,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Scoundrel",
+        "Wookiee"
+      ]
     },
     {
       "key": "cobb-vanth",
@@ -701,7 +1035,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Constable"
+      ]
     },
     {
       "key": "colonel-starck",
@@ -710,7 +1047,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "colonel-ward",
@@ -719,7 +1060,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "New Republic"
+      ]
     },
     {
       "key": "comeuppance",
@@ -728,7 +1072,12 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "commander-ahsoka-tano",
@@ -737,7 +1086,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Scoundrel",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "commander-luke-skywalker",
@@ -746,7 +1100,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "coruscant-underworld-police",
@@ -755,7 +1113,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Constable",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "count-dooku",
@@ -764,7 +1126,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Separatist",
+        "Sith"
+      ]
     },
     {
       "key": "crosshair-scarred",
@@ -773,7 +1139,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bad Batch"
+      ]
     },
     {
       "key": "ct-21-0408-echo",
@@ -782,7 +1151,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "501st",
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "ct-5555-fives",
@@ -791,7 +1165,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "501st",
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "ct-7567-rex",
@@ -800,7 +1179,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "501st",
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "cx-2",
@@ -809,7 +1193,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Empire"
+      ]
     },
     {
       "key": "dark-trooper",
@@ -818,7 +1206,13 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Empire",
+        "Imperial Remnant",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "dark-trooper-moff-gideon",
@@ -827,7 +1221,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Imperial Remnant"
+      ]
     },
     {
       "key": "darth-bane",
@@ -836,7 +1234,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "darth-jar-jar",
@@ -845,7 +1246,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Gungan",
+        "Sith"
+      ]
     },
     {
       "key": "darth-malak",
@@ -854,7 +1259,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "darth-malgus",
@@ -863,7 +1272,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "darth-maul",
@@ -872,7 +1285,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "darth-nihilus",
@@ -881,7 +1297,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "darth-revan",
@@ -890,7 +1309,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Fleet Commander",
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "darth-sidious",
@@ -899,7 +1323,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "darth-sion",
@@ -908,7 +1335,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "darth-talon",
@@ -917,7 +1347,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "darth-traya",
@@ -926,7 +1359,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "darth-vader",
@@ -935,7 +1371,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Sith"
+      ]
     },
     {
       "key": "darth-vader-duels-end",
@@ -944,7 +1384,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Sith"
+      ]
     },
     {
       "key": "dash-rendar",
@@ -953,7 +1397,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mercenary",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "dathcha",
@@ -962,7 +1411,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Jawa"
+      ]
     },
     {
       "key": "death-trooper",
@@ -971,7 +1423,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Remnant",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "death-trooper-peridea",
@@ -980,7 +1437,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Imperial Remnant",
+        "Nightsister"
+      ]
     },
     {
       "key": "dedra-meero",
@@ -989,7 +1450,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "ISB"
+      ]
     },
     {
       "key": "dengar",
@@ -998,7 +1463,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "depa-billaba",
@@ -1007,7 +1477,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "director-krennic",
@@ -1016,7 +1491,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "ISB"
+      ]
     },
     {
       "key": "disguised-clone-trooper",
@@ -1025,7 +1504,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Empire"
+      ]
     },
     {
       "key": "doctor-aphra",
@@ -1034,7 +1517,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "droideka",
@@ -1043,7 +1530,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Separatist"
+      ]
     },
     {
       "key": "ebon-hawk",
@@ -1052,7 +1543,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Cargo Ship",
+        "Old Republic"
+      ]
     },
     {
       "key": "echo",
@@ -1061,7 +1556,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bad Batch",
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "edrio-two-tubes",
@@ -1070,7 +1570,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "eeth-koth",
@@ -1079,7 +1584,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "eighth-brother",
@@ -1088,7 +1598,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Inquisitorius",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "embo",
@@ -1097,7 +1612,13 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Hutt Cartel",
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "embo-keibu",
@@ -1106,7 +1627,13 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Hutt Cartel",
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "emperor-palpatine",
@@ -1115,7 +1642,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Sith"
+      ]
     },
     {
       "key": "emperors-shuttle",
@@ -1124,7 +1655,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Sith"
+      ]
     },
     {
       "key": "endurance",
@@ -1133,7 +1668,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "enfys-nest",
@@ -1142,7 +1681,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Pirate",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "ewok-elder",
@@ -1151,7 +1695,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Ewok"
+      ]
     },
     {
       "key": "ewok-scout",
@@ -1160,7 +1707,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Ewok"
+      ]
     },
     {
       "key": "executor",
@@ -1169,7 +1719,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire"
+      ]
     },
     {
       "key": "executrix",
@@ -1178,7 +1731,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire"
+      ]
     },
     {
       "key": "ezra-bridger",
@@ -1187,7 +1743,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi",
+        "Phoenix",
+        "Rebel"
+      ]
     },
     {
       "key": "ezra-bridger-exile",
@@ -1196,7 +1757,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi",
+        "Spectre"
+      ]
     },
     {
       "key": "fennec-shand",
@@ -1205,7 +1770,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "fifth-brother",
@@ -1214,7 +1784,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Inquisitorius",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "finalizer",
@@ -1223,7 +1798,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "finn",
@@ -1232,7 +1810,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "first-order-executioner",
@@ -1241,7 +1822,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "first-order-officer",
@@ -1250,7 +1834,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "first-order-sf-tie-fighter",
@@ -1259,7 +1846,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "first-order-sf-tie-pilot",
@@ -1268,7 +1858,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "first-order-stormtrooper",
@@ -1277,7 +1870,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "first-order-tie-fighter",
@@ -1286,7 +1882,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "first-order-tie-pilot",
@@ -1295,7 +1894,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "fury-class-interceptor",
@@ -1304,7 +1906,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "gamorrean-guard",
@@ -1313,7 +1919,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Hutt Cartel",
+        "Scoundrel"
+      ]
     },
     {
       "key": "gar-saxon",
@@ -1322,7 +1932,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Mandalorian"
+      ]
     },
     {
       "key": "garazeb-zeb-orrelios",
@@ -1331,7 +1945,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Phoenix",
+        "Rebel"
+      ]
     },
     {
       "key": "gauntlet-starfighter",
@@ -1340,7 +1958,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire"
+      ]
     },
     {
       "key": "general-draven",
@@ -1349,7 +1970,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "general-grievous",
@@ -1358,7 +1983,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Droid",
+        "Fleet Commander",
+        "Separatist"
+      ]
     },
     {
       "key": "general-hux",
@@ -1367,7 +1997,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "First Order",
+        "Fleet Commander"
+      ]
     },
     {
       "key": "general-kenobi",
@@ -1376,7 +2010,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Fleet Commander",
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "general-merrick",
@@ -1385,7 +2024,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "general-skywalker",
@@ -1394,7 +2037,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "501st",
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "general-syndulla",
@@ -1403,7 +2051,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "New Republic",
+        "Spectre"
+      ]
     },
     {
       "key": "general-veers",
@@ -1412,7 +2064,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "geonosian-brood-alpha",
@@ -1421,7 +2077,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Geonosian",
+        "Separatist"
+      ]
     },
     {
       "key": "geonosian-soldier",
@@ -1430,7 +2090,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Geonosian",
+        "Separatist"
+      ]
     },
     {
       "key": "geonosian-soldiers-starfighter",
@@ -1439,7 +2103,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Geonosian",
+        "Separatist"
+      ]
     },
     {
       "key": "geonosian-spy",
@@ -1448,7 +2116,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Geonosian",
+        "Separatist"
+      ]
     },
     {
       "key": "geonosian-spys-starfighter",
@@ -1457,7 +2129,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Geonosian",
+        "Separatist"
+      ]
     },
     {
       "key": "ghost",
@@ -1466,7 +2142,12 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Cargo Ship",
+        "Phoenix",
+        "Rebel"
+      ]
     },
     {
       "key": "grand-admiral-thrawn",
@@ -1475,7 +2156,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Fleet Commander"
+      ]
     },
     {
       "key": "grand-inquisitor",
@@ -1484,7 +2169,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Inquisitorius",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "grand-master-yoda",
@@ -1493,7 +2183,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "grand-moff-tarkin",
@@ -1502,7 +2196,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Fleet Commander"
+      ]
     },
     {
       "key": "great-mothers",
@@ -1511,7 +2209,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "greedo",
@@ -1520,7 +2221,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Hutt Cartel",
+        "Scoundrel"
+      ]
     },
     {
       "key": "greef-karga",
@@ -1529,7 +2235,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Scoundrel"
+      ]
     },
     {
       "key": "grogu-anzellans",
@@ -1538,7 +2248,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mandalorian",
+        "New Republic",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "gungan-boomadier",
@@ -1547,7 +2262,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Gungan"
+      ]
     },
     {
       "key": "gungan-phalanx",
@@ -1556,7 +2274,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Gungan"
+      ]
     },
     {
       "key": "han-solo",
@@ -1565,7 +2286,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Rebel",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "hans-millennium-falcon",
@@ -1574,7 +2301,12 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Cargo Ship",
+        "Rebel",
+        "Scoundrel"
+      ]
     },
     {
       "key": "hera-syndulla",
@@ -1583,7 +2315,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Phoenix",
+        "Rebel"
+      ]
     },
     {
       "key": "hermit-yoda",
@@ -1592,7 +2328,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi"
+      ]
     },
     {
       "key": "hk-47",
@@ -1601,7 +2340,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Droid",
+        "Sith Empire"
+      ]
     },
     {
       "key": "home-one",
@@ -1610,7 +2353,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "hondo-ohnaka",
@@ -1619,7 +2365,13 @@
       "combatType": "character",
       "alignment": "neutral",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Pirate",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "hoth-rebel-scout",
@@ -1628,7 +2380,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "hoth-rebel-soldier",
@@ -1637,7 +2393,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "hounds-tooth",
@@ -1646,7 +2406,12 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bounty Hunter",
+        "Cargo Ship",
+        "Scoundrel"
+      ]
     },
     {
       "key": "hunter",
@@ -1655,7 +2420,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bad Batch",
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "hunter-mercenary",
@@ -1664,7 +2434,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bad Batch",
+        "Mercenary"
+      ]
     },
     {
       "key": "huyang",
@@ -1673,7 +2447,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Spectre"
+      ]
     },
     {
       "key": "hyena-bomber",
@@ -1682,7 +2460,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Separatist"
+      ]
     },
     {
       "key": "iden-versio",
@@ -1691,7 +2473,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "ig-100-magnaguard",
@@ -1700,7 +2486,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Separatist"
+      ]
     },
     {
       "key": "ig-11",
@@ -1709,7 +2499,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Scoundrel"
+      ]
     },
     {
       "key": "ig-12-grogu",
@@ -1718,7 +2512,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mandalorian"
+      ]
     },
     {
       "key": "ig-2000",
@@ -1727,7 +2524,12 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bounty Hunter",
+        "Droid",
+        "Scoundrel"
+      ]
     },
     {
       "key": "ig-86-sentinel-droid",
@@ -1736,7 +2538,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid"
+      ]
     },
     {
       "key": "ig-88",
@@ -1745,7 +2550,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Droid",
+        "Scoundrel"
+      ]
     },
     {
       "key": "ig-90",
@@ -1754,7 +2564,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Droid",
+        "Scoundrel"
+      ]
     },
     {
       "key": "ima-gun-di",
@@ -1763,7 +2578,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "imperial-probe-droid",
@@ -1772,7 +2592,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Empire",
+        "ISB"
+      ]
     },
     {
       "key": "imperial-super-commando",
@@ -1781,7 +2606,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Mandalorian"
+      ]
     },
     {
       "key": "imperial-tie-bomber",
@@ -1790,7 +2619,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire"
+      ]
     },
     {
       "key": "imperial-tie-fighter",
@@ -1799,7 +2631,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire"
+      ]
     },
     {
       "key": "inquisitor-barriss",
@@ -1808,7 +2643,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "healer",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Inquisitorius",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "jabba-the-hutt",
@@ -1817,7 +2657,13 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Galactic Legend",
+        "Hutt Cartel",
+        "Smuggler"
+      ]
     },
     {
       "key": "jango-fett",
@@ -1826,7 +2672,14 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Mandalorian",
+        "Mercenary",
+        "Scoundrel",
+        "Separatist"
+      ]
     },
     {
       "key": "jar-jar-binks",
@@ -1835,7 +2688,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Gungan"
+      ]
     },
     {
       "key": "jawa",
@@ -1844,7 +2700,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jawa"
+      ]
     },
     {
       "key": "jawa-engineer",
@@ -1853,7 +2712,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jawa"
+      ]
     },
     {
       "key": "jawa-scavenger",
@@ -1862,7 +2724,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jawa"
+      ]
     },
     {
       "key": "jaxxon",
@@ -1871,7 +2736,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "jedi-consular",
@@ -1880,7 +2750,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "jedi-consulars-starfighter",
@@ -1889,7 +2764,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "jedi-knight-anakin",
@@ -1898,7 +2777,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "jedi-knight-cal-kestis",
@@ -1907,7 +2790,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Jedi",
+        "Mercenary"
+      ]
     },
     {
       "key": "jedi-knight-guardian",
@@ -1916,7 +2803,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "jedi-knight-luke-skywalker",
@@ -1925,7 +2817,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Jedi"
+      ]
     },
     {
       "key": "jedi-knight-revan",
@@ -1934,7 +2829,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Jedi",
+        "Old Republic"
+      ]
     },
     {
       "key": "jedi-master-kenobi",
@@ -1943,7 +2842,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Legend",
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "jedi-master-luke-skywalker",
@@ -1952,7 +2856,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Legend",
+        "Jedi"
+      ]
     },
     {
       "key": "jedi-master-mace-windu",
@@ -1961,7 +2869,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "jocasta-nu",
@@ -1970,7 +2883,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "jolee-bindo",
@@ -1979,7 +2897,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi",
+        "Old Republic"
+      ]
     },
     {
       "key": "juhani",
@@ -1988,7 +2910,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi",
+        "Old Republic"
+      ]
     },
     {
       "key": "jyn-erso",
@@ -1997,7 +2923,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "jyn-erso-undercover",
@@ -2006,7 +2937,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "k-2so",
@@ -2015,7 +2951,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "kanan-jarrus",
@@ -2024,7 +2966,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi",
+        "Phoenix",
+        "Rebel"
+      ]
     },
     {
       "key": "kelleran-beq",
@@ -2033,7 +2980,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "ki-adi-mundi",
@@ -2042,7 +2994,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "kit-fisto",
@@ -2051,7 +3007,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "kix",
@@ -2060,7 +3021,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Pirate",
+        "Scoundrel"
+      ]
     },
     {
       "key": "kleya-marki",
@@ -2069,7 +3035,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "krrsantan",
@@ -2078,7 +3048,14 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Hutt Cartel",
+        "Mercenary",
+        "Scoundrel",
+        "Wookiee"
+      ]
     },
     {
       "key": "kuiil",
@@ -2087,7 +3064,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Scoundrel"
+      ]
     },
     {
       "key": "kx-security-droid",
@@ -2096,7 +3076,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Empire",
+        "ISB"
+      ]
     },
     {
       "key": "kyle-katarn",
@@ -2105,7 +3090,14 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi",
+        "Mercenary",
+        "New Republic",
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "kylo-ren",
@@ -2114,7 +3106,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "kylo-ren-unmasked",
@@ -2123,7 +3119,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "First Order",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "kylo-rens-command-shuttle",
@@ -2132,7 +3132,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "l3-37",
@@ -2141,7 +3144,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Mercenary",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "lando-calrissian",
@@ -2150,7 +3159,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Scoundrel"
+      ]
     },
     {
       "key": "landos-millennium-falcon",
@@ -2159,7 +3173,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Cargo Ship",
+        "Scoundrel"
+      ]
     },
     {
       "key": "leia-jedi-training",
@@ -2168,7 +3186,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi"
+      ]
     },
     {
       "key": "leia-organa",
@@ -2177,7 +3198,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Legend",
+        "Rebel"
+      ]
     },
     {
       "key": "leviathan",
@@ -2186,7 +3211,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "lobot",
@@ -2195,7 +3224,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Constable",
+        "Rebel"
+      ]
     },
     {
       "key": "logray",
@@ -2204,7 +3237,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Ewok"
+      ]
     },
     {
       "key": "lord-vader",
@@ -2213,7 +3249,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Galactic Legend",
+        "Sith"
+      ]
     },
     {
       "key": "luke-skywalker-farmboy",
@@ -2222,7 +3263,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "luminara-unduli",
@@ -2231,7 +3275,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "luthen-rael",
@@ -2240,7 +3289,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "mace-windu",
@@ -2249,7 +3302,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Fleet Commander",
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "magmatrooper",
@@ -2258,7 +3316,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "major-partagaz",
@@ -2267,7 +3329,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "ISB"
+      ]
     },
     {
       "key": "malevolence",
@@ -2276,7 +3342,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Separatist"
+      ]
     },
     {
       "key": "mara-jade-skywalker",
@@ -2285,7 +3355,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi",
+        "New Republic"
+      ]
     },
     {
       "key": "mara-jade-the-emperors-hand",
@@ -2294,7 +3368,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "marauder",
@@ -2303,7 +3381,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "mark-vi-interceptor",
@@ -2312,7 +3394,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "marrok",
@@ -2321,7 +3407,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Inquisitorius",
+        "Mercenary",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "master-qui-gon",
@@ -2330,7 +3421,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "maul",
@@ -2339,7 +3434,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mandalorian",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "maul-hate-fueled",
@@ -2348,7 +3447,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "maz-kanata",
@@ -2357,7 +3459,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Pirate",
+        "Scoundrel",
+        "Smuggler",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "mercenary-guard-droid-b1",
@@ -2366,7 +3474,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Hutt Cartel",
+        "Mercenary"
+      ]
     },
     {
       "key": "merrin",
@@ -2375,7 +3488,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "mg-100-starfortress-sf-17",
@@ -2384,7 +3500,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "mission-vao",
@@ -2393,7 +3512,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Old Republic",
+        "Scoundrel"
+      ]
     },
     {
       "key": "mob-enforcer",
@@ -2402,7 +3526,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Hutt Cartel",
+        "Scoundrel"
+      ]
     },
     {
       "key": "moff-gideon",
@@ -2411,7 +3539,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Imperial Remnant",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "mon-mothma",
@@ -2420,7 +3553,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "New Republic",
+        "Rebel"
+      ]
     },
     {
       "key": "morgan-elsbeth",
@@ -2429,7 +3566,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "moroff",
@@ -2438,7 +3578,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "mother-talzin",
@@ -2447,7 +3592,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "negotiator",
@@ -2456,7 +3604,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "night-trooper",
@@ -2465,7 +3617,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Imperial Remnant",
+        "Nightsister"
+      ]
     },
     {
       "key": "nightsister-acolyte",
@@ -2474,7 +3630,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "nightsister-initiate",
@@ -2483,7 +3642,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "nightsister-spirit",
@@ -2492,7 +3654,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "nightsister-zombie",
@@ -2501,7 +3666,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "ninth-sister",
@@ -2510,7 +3678,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Inquisitorius",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "nute-gunray",
@@ -2519,7 +3692,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Scoundrel",
+        "Separatist"
+      ]
     },
     {
       "key": "obi-wan-kenobi-old-ben",
@@ -2528,7 +3705,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Jedi",
+        "Rebel"
+      ]
     },
     {
       "key": "old-daka",
@@ -2537,7 +3718,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "healer",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "omega",
@@ -2546,7 +3730,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bad Batch",
+        "Clone Trooper"
+      ]
     },
     {
       "key": "omega-fugitive",
@@ -2555,7 +3743,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bad Batch"
+      ]
     },
     {
       "key": "outrider",
@@ -2564,7 +3755,13 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Cargo Ship",
+        "Rebel",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "padawan-obi-wan",
@@ -2573,7 +3770,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "padawan-sabine-wren",
@@ -2582,7 +3783,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mandalorian",
+        "Spectre",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "padme-amidala",
@@ -2591,7 +3797,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic"
+      ]
     },
     {
       "key": "pao",
@@ -2600,7 +3809,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "paploo",
@@ -2609,7 +3823,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Ewok"
+      ]
     },
     {
       "key": "paz-vizsla",
@@ -2618,7 +3835,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mandalorian"
+      ]
     },
     {
       "key": "phantom-ii",
@@ -2627,7 +3847,12 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Cargo Ship",
+        "Phoenix",
+        "Rebel"
+      ]
     },
     {
       "key": "pirate-king-hondo-ohnaka",
@@ -2636,7 +3861,13 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Legend",
+        "Pirate",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "plo-koon",
@@ -2645,7 +3876,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "plo-koons-jedi-starfighter",
@@ -2654,7 +3890,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi"
+      ]
     },
     {
       "key": "poe-dameron",
@@ -2663,7 +3903,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "poe-damerons-x-wing",
@@ -2672,7 +3915,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "poggle-the-lesser",
@@ -2681,7 +3927,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Geonosian",
+        "Separatist"
+      ]
     },
     {
       "key": "princess-kneesaa",
@@ -2690,7 +3940,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Ewok"
+      ]
     },
     {
       "key": "princess-leia",
@@ -2699,7 +3952,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "profundity",
@@ -2708,7 +3964,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "punishing-one",
@@ -2717,7 +3976,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bounty Hunter",
+        "Scoundrel"
+      ]
     },
     {
       "key": "qira",
@@ -2726,7 +3989,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mercenary",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "queen-amidala",
@@ -2735,7 +4003,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic"
+      ]
     },
     {
       "key": "qui-gon-jinn",
@@ -2744,7 +4015,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "quiggold",
@@ -2753,7 +4029,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Pirate",
+        "Scoundrel"
+      ]
     },
     {
       "key": "r2-d2",
@@ -2762,7 +4042,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Galactic Republic",
+        "Rebel",
+        "Resistance"
+      ]
     },
     {
       "key": "r5-d4",
@@ -2771,7 +4057,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "New Republic",
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "raddus",
@@ -2780,7 +4072,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "capital",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "range-trooper",
@@ -2789,7 +4084,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "ravens-claw",
@@ -2798,7 +4097,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Jedi",
+        "Rebel"
+      ]
     },
     {
       "key": "razor-crest",
@@ -2807,7 +4110,12 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bounty Hunter",
+        "Cargo Ship",
+        "Scoundrel"
+      ]
     },
     {
       "key": "rc-1262-scorch",
@@ -2816,7 +4124,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Empire"
+      ]
     },
     {
       "key": "rebel-b-wing",
@@ -2825,7 +4137,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "rebel-officer-leia-organa",
@@ -2834,7 +4149,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "rebel-y-wing",
@@ -2843,7 +4161,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "resistance-hero-finn",
@@ -2852,7 +4173,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "resistance-hero-poe",
@@ -2861,7 +4185,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "resistance-pilot",
@@ -2870,7 +4197,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "resistance-trooper",
@@ -2879,7 +4209,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "resistance-x-wing",
@@ -2888,7 +4221,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "rexs-arc-170",
@@ -2897,7 +4233,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "rey",
@@ -2906,7 +4246,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Legend",
+        "Resistance",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "rey-dark-side-vision",
@@ -2915,7 +4260,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order",
+        "Sith"
+      ]
     },
     {
       "key": "rey-jedi-training",
@@ -2924,7 +4273,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Resistance",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "rey-scavenger",
@@ -2933,7 +4286,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "reys-millennium-falcon",
@@ -2942,7 +4299,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Cargo Ship",
+        "Resistance"
+      ]
     },
     {
       "key": "rogue-one",
@@ -2951,7 +4312,12 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Cargo Ship",
+        "Rebel",
+        "Rogue One"
+      ]
     },
     {
       "key": "rose-tico",
@@ -2960,7 +4326,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance"
+      ]
     },
     {
       "key": "rotta-the-hutt",
@@ -2969,7 +4338,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Hutt Cartel"
+      ]
     },
     {
       "key": "royal-guard",
@@ -2978,7 +4350,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire"
+      ]
     },
     {
       "key": "sabine-wren",
@@ -2987,7 +4362,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mandalorian",
+        "Phoenix",
+        "Rebel"
+      ]
     },
     {
       "key": "sana-starros",
@@ -2996,7 +4376,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mercenary",
+        "Pirate",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "satele-shan",
@@ -3005,7 +4391,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Jedi",
+        "Old Republic"
+      ]
     },
     {
       "key": "savage-opress",
@@ -3014,7 +4404,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "saw-gerrera",
@@ -3023,7 +4416,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "scarif-rebel-pathfinder",
@@ -3032,7 +4429,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "scimitar",
@@ -3041,7 +4443,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "scout-trooper",
@@ -3050,7 +4455,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Remnant",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "scythe",
@@ -3059,7 +4469,12 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Inquisitorius",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "second-sister",
@@ -3068,7 +4483,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Inquisitorius",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "sergeant-melshi",
@@ -3077,7 +4497,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter",
+        "Rogue One"
+      ]
     },
     {
       "key": "seventh-sister",
@@ -3086,7 +4511,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "healer",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Inquisitorius",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "shaak-ti",
@@ -3095,7 +4525,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "shin-hati",
@@ -3104,7 +4539,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "shoretrooper",
@@ -3113,7 +4552,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "sith-assassin",
@@ -3122,7 +4565,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "sith-empire-trooper",
@@ -3131,7 +4578,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "sith-eternal-emperor",
@@ -3140,7 +4591,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Galactic Legend",
+        "Sith"
+      ]
     },
     {
       "key": "sith-fighter",
@@ -3149,7 +4604,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "sith-marauder",
@@ -3158,7 +4617,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith",
+        "Sith Empire"
+      ]
     },
     {
       "key": "sith-trooper",
@@ -3167,7 +4630,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order",
+        "Sith"
+      ]
     },
     {
       "key": "skiff-guard-lando-calrissian",
@@ -3176,7 +4643,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Hutt Cartel",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "slave-i",
@@ -3185,7 +4657,12 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bounty Hunter",
+        "Cargo Ship",
+        "Scoundrel"
+      ]
     },
     {
       "key": "sm-33",
@@ -3194,7 +4671,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Pirate",
+        "Scoundrel"
+      ]
     },
     {
       "key": "snowtrooper",
@@ -3203,7 +4685,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Remnant",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "snowtrooper-commander",
@@ -3212,7 +4699,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Imperial Remnant",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "stap",
@@ -3221,7 +4713,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Separatist"
+      ]
     },
     {
       "key": "starkiller",
@@ -3230,7 +4726,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "starkiller-luke-concept",
@@ -3239,7 +4738,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "stormtrooper",
@@ -3248,7 +4751,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Remnant",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "stormtrooper-concept",
@@ -3257,7 +4765,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Trooper"
+      ]
     },
     {
       "key": "stormtrooper-han",
@@ -3266,7 +4778,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel",
+        "Scoundrel"
+      ]
     },
     {
       "key": "stormtrooper-luke",
@@ -3275,7 +4791,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "sun-fac",
@@ -3284,7 +4803,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Geonosian",
+        "Separatist"
+      ]
     },
     {
       "key": "sun-facs-geonosian-starfighter",
@@ -3293,7 +4816,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Geonosian",
+        "Separatist"
+      ]
     },
     {
       "key": "supreme-leader-kylo-ren",
@@ -3302,7 +4829,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "First Order",
+        "Galactic Legend",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "t3-m4",
@@ -3311,7 +4843,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Old Republic"
+      ]
     },
     {
       "key": "talia",
@@ -3320,7 +4856,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "healer",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Nightsister"
+      ]
     },
     {
       "key": "tarfful",
@@ -3329,7 +4868,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Wookiee"
+      ]
     },
     {
       "key": "taron-malicos",
@@ -3338,7 +4880,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "tech",
@@ -3347,7 +4892,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bad Batch",
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "teebo",
@@ -3356,7 +4906,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Ewok"
+      ]
     },
     {
       "key": "temple-guard",
@@ -3365,7 +4918,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Jedi Vanguard"
+      ]
     },
     {
       "key": "the-armorer",
@@ -3374,7 +4932,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mandalorian"
+      ]
     },
     {
       "key": "the-mandalorian",
@@ -3383,7 +4944,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Mandalorian",
+        "Scoundrel"
+      ]
     },
     {
       "key": "the-mandalorian-beskar-armor",
@@ -3392,7 +4958,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Mandalorian",
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "the-mandalorian-and-grogu",
@@ -3401,7 +4972,15 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Galactic Legend",
+        "Mandalorian",
+        "New Republic",
+        "Scoundrel",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "the-ronin",
@@ -3410,7 +4989,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "the-stranger",
@@ -3419,7 +5001,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "third-sister",
@@ -3428,7 +5013,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Empire",
+        "Inquisitorius",
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "threepio-chewie",
@@ -3437,7 +5027,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Rebel",
+        "Wookiee"
+      ]
     },
     {
       "key": "tie-advanced-x1",
@@ -3446,7 +5041,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Sith"
+      ]
     },
     {
       "key": "tie-dagger",
@@ -3455,7 +5054,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order",
+        "Sith"
+      ]
     },
     {
       "key": "tie-defender",
@@ -3464,7 +5067,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire"
+      ]
     },
     {
       "key": "tie-echelon",
@@ -3473,7 +5079,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "tie-fighter-pilot",
@@ -3482,7 +5091,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Imperial Remnant"
+      ]
     },
     {
       "key": "tie-reaper",
@@ -3491,7 +5104,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire"
+      ]
     },
     {
       "key": "tie-silencer",
@@ -3500,7 +5116,10 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "First Order"
+      ]
     },
     {
       "key": "tie-in-interceptor-prototype",
@@ -3509,7 +5128,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Empire",
+        "Inquisitorius"
+      ]
     },
     {
       "key": "tusken-chieftain",
@@ -3518,7 +5141,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Tusken"
+      ]
     },
     {
       "key": "tusken-raider",
@@ -3527,7 +5153,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Tusken"
+      ]
     },
     {
       "key": "tusken-shaman",
@@ -3536,7 +5165,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Tusken"
+      ]
     },
     {
       "key": "tusken-warrior",
@@ -3545,7 +5177,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Tusken"
+      ]
     },
     {
       "key": "ugnaught",
@@ -3554,7 +5189,8 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": []
     },
     {
       "key": "umbaran-starfighter",
@@ -3563,7 +5199,11 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "urorrurrr",
@@ -3572,7 +5212,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Tusken"
+      ]
     },
     {
       "key": "vandor-chewbacca",
@@ -3581,7 +5224,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Scoundrel",
+        "Smuggler",
+        "Wookiee"
+      ]
     },
     {
       "key": "vane",
@@ -3590,7 +5239,11 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Pirate",
+        "Scoundrel"
+      ]
     },
     {
       "key": "vel-sartha",
@@ -3599,7 +5252,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "veteran-smuggler-chewbacca",
@@ -3608,7 +5265,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance",
+        "Scoundrel",
+        "Smuggler",
+        "Wookiee"
+      ]
     },
     {
       "key": "veteran-smuggler-han-solo",
@@ -3617,7 +5280,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Resistance",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "visas-marr",
@@ -3626,7 +5295,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Unaligned Force User"
+      ]
     },
     {
       "key": "vulture-droid",
@@ -3635,7 +5307,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Droid",
+        "Separatist"
+      ]
     },
     {
       "key": "wampa",
@@ -3644,7 +5320,8 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": []
     },
     {
       "key": "wat-tambor",
@@ -3653,7 +5330,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Separatist"
+      ]
     },
     {
       "key": "wedge-antilles",
@@ -3662,7 +5342,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Rebel",
+        "Rebel Fighter"
+      ]
     },
     {
       "key": "wedge-antilless-x-wing",
@@ -3671,7 +5355,10 @@
       "combatType": "ship",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Rebel"
+      ]
     },
     {
       "key": "wicket",
@@ -3680,7 +5367,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Ewok"
+      ]
     },
     {
       "key": "wrecker",
@@ -3689,7 +5379,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bad Batch",
+        "Clone Trooper",
+        "Galactic Republic"
+      ]
     },
     {
       "key": "wrecker-mercenary",
@@ -3698,7 +5393,11 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bad Batch",
+        "Mercenary"
+      ]
     },
     {
       "key": "xanadu-blood",
@@ -3707,7 +5406,11 @@
       "combatType": "ship",
       "alignment": "dark",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Bounty Hunter",
+        "Scoundrel"
+      ]
     },
     {
       "key": "yoda-dark-side-vision",
@@ -3716,7 +5419,10 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "healer",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Sith"
+      ]
     },
     {
       "key": "yoda-chewie",
@@ -3725,7 +5431,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Galactic Republic",
+        "Jedi",
+        "Wookiee"
+      ]
     },
     {
       "key": "young-han-solo",
@@ -3734,7 +5445,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "young-lando-calrissian",
@@ -3743,7 +5459,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "attacker",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "zaalbar",
@@ -3752,7 +5473,13 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Mercenary",
+        "Old Republic",
+        "Scoundrel",
+        "Wookiee"
+      ]
     },
     {
       "key": "zam-wesell",
@@ -3761,7 +5488,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "attacker",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Mercenary",
+        "Scoundrel"
+      ]
     },
     {
       "key": "zeb-orrelios-new-republic-pilot",
@@ -3770,7 +5502,10 @@
       "combatType": "character",
       "alignment": "light",
       "role": "tank",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "New Republic"
+      ]
     },
     {
       "key": "zorii-bliss",
@@ -3779,7 +5514,12 @@
       "combatType": "character",
       "alignment": "light",
       "role": "support",
-      "leader": false
+      "leader": false,
+      "factions": [
+        "Resistance",
+        "Scoundrel",
+        "Smuggler"
+      ]
     },
     {
       "key": "zuckuss",
@@ -3788,7 +5528,12 @@
       "combatType": "character",
       "alignment": "dark",
       "role": "tank",
-      "leader": true
+      "leader": true,
+      "factions": [
+        "Bounty Hunter",
+        "Scoundrel",
+        "Unaligned Force User"
+      ]
     }
   ]
 }

@@ -4,7 +4,8 @@
 //   gamedataDirSource(dir) a local copy of https://github.com/swgoh-utils/gamedata
 //                          (the same data, already split into files; for local runs without Docker)
 //
-// Both return { version, gameData: { units, material, recipe, table, campaign }, texts: Map, notes }.
+// Both return { version, assetVersion, gameData: { units, material, recipe, table, campaign, category },
+// texts: Map, notes }. assetVersion is the game's art version, which the portrait step needs.
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -14,6 +15,7 @@ import { parseLocalization } from './transform.js';
 // Comlink /data "items" bit mask: one bit per collection, summed. From the Comlink wiki
 // (Game-Data page). BigInt because the sum is larger than 2^53.
 const ITEMS = {
+  category: 1n, // unit tags: factions (Empire, Sith, ...)
   tables: 32n, // table + xpTable: relic_promotion_table
   material: 16384n, // material names
   recipe: 67108864n, // relic_promotion_recipe_NN
@@ -74,6 +76,7 @@ export async function comlinkSource(baseUrl) {
   const collections = data.units ? data : (data.data ?? {});
   return {
     version,
+    assetVersion: metadata.assetVersion ?? null,
     gameData: pick(collections),
     texts: parseLocalization(localization),
     notes: [`Comlink /data: ${describeDataShape(data)}`, `Comlink /localization: ${describeLocalizationShape(localization)}`],
@@ -108,14 +111,17 @@ export function gamedataDirSource(dir) {
   };
   const unwrap = (name) => read(name).data;
   const units = read('units.json');
+  const metadata = existsSync(join(dir, 'metadata.json')) ? unwrap('metadata.json') : {};
   return {
     version: units.version,
+    assetVersion: metadata.assetVersion ?? null,
     gameData: pick({
       units: units.data,
       material: unwrap('material.json'),
       recipe: unwrap('recipe.json'),
       table: unwrap('table.json'),
       campaign: unwrap('campaign.json'),
+      category: unwrap('category.json'),
     }),
     texts: parseLocalization({ 'Loc_ENG_US.txt': unwrap('Loc_ENG_US.txt.json') }),
     notes: [],
@@ -124,7 +130,7 @@ export function gamedataDirSource(dir) {
 
 function pick(collections) {
   const gameData = {};
-  for (const name of ['units', 'material', 'recipe', 'table', 'campaign']) {
+  for (const name of ['units', 'material', 'recipe', 'table', 'campaign', 'category']) {
     if (!Array.isArray(collections[name])) throw new Error(`Game data is missing the "${name}" collection`);
     gameData[name] = collections[name];
   }

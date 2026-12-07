@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { nodesSchema, relicsSchema, unitsSchema } from '../../src/data/schemas.js';
-import { buildNodes, buildRelicCosts, buildUnits, nodeLabel, parseLocalization } from './transform.js';
+import { buildNodes, buildRelicCosts, buildUnits, factionNames, nodeLabel, parseLocalization } from './transform.js';
 
 // Trimmed-down game data in the shape swgoh-comlink returns (checked against the
 // swgoh-utils/gamedata dump for game version 0.41.1, November 2026).
@@ -14,7 +14,7 @@ const unit = (baseId, rarity, extra = {}) => ({
   combatType: 1,
   forceAlignment: 3,
   relicDefinition: { relicTierDefinitionId: [], upgradeTableId: 'relic_promotion_table' },
-  categoryId: ['alignment_dark', 'role_attacker', 'role_leader', 'affiliation_empire'],
+  categoryId: ['alignment_dark', 'role_attacker', 'role_leader', 'profession_sith', 'affiliation_empire', 'raid_x_allowed', 'selftag_vader'],
   ...extra,
 });
 const ingredient = (id, quantity) => ({ id, type: id === 'GRIND' ? 3 : 7, minQuantity: quantity, maxQuantity: quantity });
@@ -23,7 +23,7 @@ const gameData = {
   units: [
     unit('VADER', 6),
     unit('VADER', 7),
-    unit('CHIRRUTIMWE', 7, { forceAlignment: 2, categoryId: ['alignment_light', 'role_tank'] }),
+    unit('CHIRRUTIMWE', 7, { forceAlignment: 2, categoryId: ['alignment_light', 'role_tank', 'affiliation_rogue_one'] }),
     unit('EXECUTOR', 7, { combatType: 2, relicDefinition: null, categoryId: ['role_capital'] }),
     unit('NPC_ONLY', 7, { obtainable: false }),
     unit('FUTURE_UNIT', 7, { obtainableTime: '1767225600000' }),
@@ -39,6 +39,16 @@ const gameData = {
       id: 'relic_promotion_recipe_02',
       ingredients: [ingredient('GRIND', 25000), ingredient('SCV_001', 30), ingredient('SCV_002', 40), ingredient('RM_001', 15)],
     },
+  ],
+  // Unit tags. Only "visible" ones are shown to players; roles and sides are stored separately.
+  category: [
+    { id: 'affiliation_empire', descKey: 'CATEGORY_EMPIRE', visible: true },
+    { id: 'profession_sith', descKey: 'CATEGORY_SITH', visible: true },
+    { id: 'affiliation_rogue_one', descKey: 'CATEGORY_ROGUEONE', visible: true },
+    { id: 'role_attacker', descKey: 'CATEGORY_ATTACKER', visible: true },
+    { id: 'alignment_dark', descKey: 'CATEGORY_DARK', visible: false },
+    { id: 'raid_x_allowed', descKey: 'CATEGORY_RAID', visible: true },
+    { id: 'selftag_vader', descKey: 'UNIT_VADER_NAME', visible: false },
   ],
   table: [
     {
@@ -60,6 +70,12 @@ const texts = new Map([
   ['SCV_001_NAME', 'Carbonite Circuit Board'],
   ['SCV_002_NAME', 'Bronzium Wiring'],
   ['RM_001_NAME', 'Fragmented Signal Data'],
+  ['CATEGORY_EMPIRE', 'Empire'],
+  ['CATEGORY_SITH', 'Sith'],
+  ['CATEGORY_ROGUEONE', 'Rogue One'],
+  ['CATEGORY_ATTACKER', 'Attacker'],
+  ['CATEGORY_DARK', 'Dark Side'],
+  ['CATEGORY_RAID', '[c][ffff33]Some Raid[-][/c]'],
 ]);
 
 describe('parseLocalization', () => {
@@ -82,9 +98,9 @@ describe('buildUnits', () => {
     const { units, problems } = buildUnits(gameData, texts);
     expect(problems).toEqual([]);
     expect(units).toEqual([
-      { key: 'chirrut-imwe', baseId: 'CHIRRUTIMWE', name: 'Chirrut Îmwe', combatType: 'character', alignment: 'light', role: 'tank', leader: false },
-      { key: 'darth-vader', baseId: 'VADER', name: 'Darth Vader', combatType: 'character', alignment: 'dark', role: 'attacker', leader: true },
-      { key: 'executor', baseId: 'EXECUTOR', name: 'Executor', combatType: 'ship', alignment: 'dark', role: 'capital', leader: false },
+      { key: 'chirrut-imwe', baseId: 'CHIRRUTIMWE', name: 'Chirrut Îmwe', combatType: 'character', alignment: 'light', role: 'tank', leader: false, factions: ['Rogue One'] },
+      { key: 'darth-vader', baseId: 'VADER', name: 'Darth Vader', combatType: 'character', alignment: 'dark', role: 'attacker', leader: true, factions: ['Empire', 'Sith'] },
+      { key: 'executor', baseId: 'EXECUTOR', name: 'Executor', combatType: 'ship', alignment: 'dark', role: 'capital', leader: false, factions: [] },
     ]);
     expect(unitsSchema.safeParse({ source: 'test', units }).success).toBe(true);
   });
@@ -101,6 +117,16 @@ describe('buildUnits', () => {
     expect(buildUnits({ ...gameData, units }, named).problems).toEqual([
       'unit LEADERONLY has no main role',
       'unit TWO has several main roles (role_tank, role_healer)',
+    ]);
+  });
+});
+
+describe('factionNames', () => {
+  it('keeps the tags players see: visible, not a role or side, no raid markup', () => {
+    expect([...factionNames(gameData.category, texts)]).toEqual([
+      ['affiliation_empire', 'Empire'],
+      ['profession_sith', 'Sith'],
+      ['affiliation_rogue_one', 'Rogue One'],
     ]);
   });
 });

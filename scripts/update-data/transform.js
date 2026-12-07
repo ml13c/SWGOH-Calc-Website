@@ -8,6 +8,8 @@ import { unitSlug } from '../slug.js';
  * @property {object[]} material
  * @property {object[]} recipe
  * @property {object[]} table
+ * @property {object[]} campaign
+ * @property {object[]} category  unit tags (factions, roles, ...)
  */
 
 /** Comlink combatType -> ours. */
@@ -24,6 +26,25 @@ const ROLES = {
   role_capital: 'capital',
 };
 const LEADER_CATEGORY = 'role_leader';
+
+/**
+ * Faction tags: the categories the game shows players (Empire, Sith, Bounty Hunter, Droid,
+ * Galactic Legend, ...). Those are the ones marked `visible`, minus roles and sides (stored
+ * separately) and minus raid tags, whose names carry colour markup like "[c][ffff33]...".
+ *
+ * @param {object[]} categories  the game's `category` collection
+ * @param {Map<string, string>} texts
+ * @returns {Map<string, string>} category id -> name players see
+ */
+export function factionNames(categories, texts) {
+  const names = new Map();
+  for (const category of categories) {
+    if (category.visible !== true || /^(role|alignment)_/.test(category.id)) continue;
+    const name = texts.get(category.descKey)?.trim();
+    if (name && !/[[\]]/.test(name)) names.set(category.id, name);
+  }
+  return names;
+}
 
 /** In-game id for credits in recipes. */
 export const CREDITS_ID = 'GRIND';
@@ -67,6 +88,7 @@ export function parseLocalization(response) {
 export function buildUnits(gameData, texts) {
   const problems = [];
   const units = [];
+  const factions = factionNames(gameData.category, texts);
   for (const row of gameData.units) {
     if (row.rarity !== 7 || row.obtainable !== true || String(row.obtainableTime) !== '0') continue;
     const name = texts.get(row.nameKey)?.trim();
@@ -89,6 +111,9 @@ export function buildUnits(gameData, texts) {
       alignment: ALIGNMENTS[row.forceAlignment] ?? 'neutral',
       role: ROLES[roles[0]],
       leader: categories.includes(LEADER_CATEGORY),
+      factions: [...new Set(categories.filter((id) => factions.has(id)).map((id) => factions.get(id)))].sort((a, b) =>
+        a.localeCompare(b, 'en'),
+      ),
     });
   }
   units.sort((a, b) => a.name.localeCompare(b.name, 'en') || a.baseId.localeCompare(b.baseId));
