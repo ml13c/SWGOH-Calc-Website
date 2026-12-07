@@ -1,5 +1,5 @@
 {
-  "source": "Game data from github.com/swgoh-utils/gamedata (same data as swgoh-comlink) (campaign missions: Light Side, Dark Side, Cantina and Fleet Battles; repeatable shard rewards)",
+  "source": "Game data from swgoh-comlink (campaign missions: Light Side, Dark Side, Cantina and Fleet Battles; repeatable shard rewards)",
   "units": {
     "0-0-0": [
       {
