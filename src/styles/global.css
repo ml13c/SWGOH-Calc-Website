@@ -38,25 +38,25 @@ a {
   color: #8ab4f8;
 }
 
-/* Laptop */
+/* Laptop. Form controls never go below 16px: smaller text makes iOS Safari zoom in on focus. */
 @media screen and (min-width: 1100px) {
   h1, h2, h3, h4 { font-size: 3vw; }
   p, label, li { font-size: 1.5vw; }
-  select, input { font-size: 1vw; }
+  select, input { font-size: max(16px, 1vw); }
 }
 
 /* Tablet */
 @media screen and (max-width: 1099px) {
   h1, h2, h3, h4 { font-size: 4.5vw; }
   p, label, li { font-size: 3vw; }
-  select, input { font-size: 2.5vw; }
+  select, input { font-size: max(16px, 2.5vw); }
 }
 
 /* Phone */
 @media screen and (max-width: 990px) {
   h1, h2, h3, h4 { font-size: 6.5vw; }
   p, label, li { font-size: 4vw; }
-  select, input { font-size: 4vw; }
+  select, input { font-size: max(16px, 4vw); }
 }
 
 :focus-visible {

@@ -34,3 +34,152 @@
 .list {
   list-style: none;
 }
+
+/* ---- Controls: same native look as 2023, but big enough to tap. ---- */
+
+.field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+}
+
+.field label {
+  margin-right: 0;
+}
+
+.field select,
+.field input,
+.filters select,
+.filters input {
+  min-height: 2.25em;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+}
+
+.field input {
+  flex: 0 1 12rem;
+  min-width: 6rem;
+}
+
+/* Touch screens and phones: about a fingertip (Apple and Google suggest 44-48px). */
+@media (pointer: coarse), (max-width: 600px) {
+  .field select,
+  .field input,
+  .filters select,
+  .filters input,
+  .button,
+  .chip {
+    min-height: 44px;
+  }
+
+  .linkButton {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+/* ---- Search and filters ---- */
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 0.5rem 0.75rem;
+  max-width: 48rem;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.filters > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.filters label {
+  font-size: 0.95rem;
+}
+
+.filters select,
+.filters input {
+  width: 100%;
+}
+
+.searchBox {
+  grid-column: 1 / -1;
+}
+
+.matchCount {
+  font-size: 0.95rem;
+  color: #d8d9dc;
+}
+
+.linkButton {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #8ab4f8;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.quickPicks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.4rem 0;
+  list-style: none;
+}
+
+.chip {
+  padding: 0.35em 0.9em;
+  border: 1px solid rgb(201, 206, 57);
+  border-radius: 999px;
+  background: #12171e;
+  color: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.chip:hover,
+.chip[aria-pressed='true'] {
+  background: rgb(201, 206, 57);
+  color: #000;
+}
+
+/* ---- Share ---- */
+
+.share {
+  margin-top: 1rem;
+}
+
+.button {
+  padding: 0.4em 1.1em;
+  border: 1px solid rgb(201, 206, 57);
+  border-radius: 12px;
+  background: #12171e;
+  color: #fff;
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: rgb(201, 206, 57);
+  color: #000;
+}
+
+.share .hint {
+  min-height: 1.5em;
+  font-size: 0.95rem;
+}
+
+.shareUrl {
+  width: 100%;
+  max-width: 40rem;
+  min-height: 44px;
+  padding: 0.2em 0.4em;
+  font-size: 16px;
+}
