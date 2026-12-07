@@ -1,40 +1,25 @@
 import { useId, useMemo, useState } from 'react';
-import { useLocation, useNavigate, useParams } from 'react-router';
-import {
-  battlesPerDay,
-  calculateFarming,
-  farmingUnit,
-  outdatedLocationWarnings,
-  shardsRemaining,
-} from '../calculators/farming.js';
+import { Link, useLocation, useNavigate, useParams } from 'react-router';
+import { battlesPerDay, calculateFarming, outdatedLocationWarnings, shardsRemaining } from '../calculators/farming.js';
 import { parseWholeNumber } from '../calculators/input.js';
-import { ROLE_OPTIONS, SIDE_OPTIONS, SOURCE_OPTIONS, filterUnits } from '../calculators/unitSearch.js';
+import { addToQueuePath } from '../calculators/queue.js';
+import { ROLE_OPTIONS, SIDE_OPTIONS, SOURCE_OPTIONS, factionOptions, filterUnits } from '../calculators/unitSearch.js';
 import { MAX_STARS } from '../constants.js';
 import farming from '../data/farming.json';
 import meta from '../data/meta.json';
-import nodes from '../data/nodes.json';
-import units from '../data/units.json';
 import { formatDate } from '../format.js';
+import { readSaved, useRememberedInputs, writeSaved } from '../remember.js';
 import styles from '../styles/Form.module.css';
+import { ALL_UNITS, ROLE_LABELS, SIDE_LABELS, UNITS_BY_TYPE } from '../units.js';
 import { useQueryState } from '../urlState.js';
+import Portrait from './Portrait.jsx';
 import ShareButton from './ShareButton.jsx';
+import StarProgress from './StarProgress.jsx';
 
 const STAR_OPTIONS = Array.from({ length: MAX_STARS + 1 }, (_, stars) => String(stars));
-const QUICK_PICKS = 8;
-const NO_FILTERS = { query: '', side: '', role: '', source: '' };
-
-// Every unit in the game (units.json, sorted by name), with its node drops (nodes.json)
-// and, if someone has checked it, its store info (farming.json).
-const ALL_UNITS = new Map(
-  units.units.map((unit) => [
-    unit.key,
-    farmingUnit(unit, nodes.units[unit.key], farming.units[unit.key], farming.checked),
-  ]),
-);
-const UNITS = {
-  character: [...ALL_UNITS.values()].filter((unit) => unit.combatType === 'character'),
-  ship: [...ALL_UNITS.values()].filter((unit) => unit.combatType === 'ship'),
-};
+const CARDS = 12;
+const NO_FILTERS = { query: '', side: '', role: '', source: '', faction: '' };
+const FACTIONS = { character: factionOptions(UNITS_BY_TYPE.character), ship: factionOptions(UNITS_BY_TYPE.ship) };
 
 /** "Dark Side Battles: 4-A (Hard) (2 shards a win), Fleet Arena Store" */
 function locationText(unit) {
@@ -51,7 +36,8 @@ function formatDays(days) {
 /**
  * Days-to-7-stars calculator, shared by the Characters and Ships pages.
  * The chosen unit is in the path and the inputs in the query string
- * (#/characters/darth-vader?stars=4&shards=20&refresh=3), so the address is a share link.
+ * (#/characters/darth-vader?stars=4&shards=20&refresh=3), so the address is a share link;
+ * it's also saved, so the page opens where you left it.
  *
  * @param {{ combatType: 'character' | 'ship' }} props
  */
@@ -60,6 +46,7 @@ export default function FarmingCalculator({ combatType }) {
   const noun = combatType === 'ship' ? 'ship' : 'character';
   const Noun = combatType === 'ship' ? 'Ship' : 'Character';
   const page = combatType === 'ship' ? 'ships' : 'characters';
+  useRememberedInputs(page);
 
   const { unitKey = '' } = useParams();
   const navigate = useNavigate();
@@ -68,19 +55,25 @@ export default function FarmingCalculator({ combatType }) {
   const [shards, setShards] = useQueryState('shards');
   const [refreshes, setRefreshes] = useQueryState('refresh');
   const [filters, setFilters] = useState(NO_FILTERS);
+  const [showAll, setShowAll] = useState(false);
+  const [queued, setQueued] = useState(null);
 
   const candidate = ALL_UNITS.get(unitKey);
   const unit = candidate?.combatType === combatType ? candidate : undefined;
   const stars = STAR_OPTIONS.includes(starsParam) ? starsParam : '';
 
-  const allOfType = UNITS[combatType];
+  const allOfType = UNITS_BY_TYPE[combatType];
   const matches = useMemo(() => filterUnits(allOfType, filters), [allOfType, filters]);
   const filtering = Object.values(filters).some(Boolean);
   // Keep the chosen unit in the list even when the filters would hide it.
   const options = unit && !matches.includes(unit) ? [unit, ...matches] : matches;
   const roleOptions = ROLE_OPTIONS.filter((role) => !role.combatType || role.combatType === combatType);
+  const cards = showAll ? matches : matches.slice(0, CARDS);
 
-  const setFilter = (name) => (event) => setFilters((previous) => ({ ...previous, [name]: event.target.value }));
+  const setFilter = (name) => (event) => {
+    setShowAll(false);
+    setFilters((previous) => ({ ...previous, [name]: event.target.value }));
+  };
   const chooseUnit = (key) =>
     navigate({ pathname: key ? `/${page}/${key}` : `/${page}`, search: location.search }, { replace: true });
 
@@ -97,6 +90,17 @@ export default function FarmingCalculator({ combatType }) {
       ? null
       : calculateFarming({ unit, stars: starCount, shards: shardCount, refreshes: refreshCount });
   const warnings = outdatedLocationWarnings(unit, farming.outdatedLocations);
+  const inputs = location.pathname + location.search;
+
+  function addToQueue() {
+    const saved = readSaved('queue');
+    const added = addToQueuePath(saved, { key: unit.key, stars, shards: shardCount ? String(shardCount) : '' });
+    let path = added.path;
+    // A new queue takes this page's refreshes.
+    if (!saved && refreshCount) path += `&refresh=${refreshCount}`;
+    writeSaved('queue', path);
+    setQueued({ inputs, ...added });
+  }
 
   return (
     <>
@@ -135,6 +139,17 @@ export default function FarmingCalculator({ combatType }) {
           </select>
         </div>
         <div>
+          <label htmlFor={`${id}-faction`}>Faction</label>
+          <select id={`${id}-faction`} value={filters.faction} onChange={setFilter('faction')}>
+            <option value="">Any</option>
+            {FACTIONS[combatType].map((faction) => (
+              <option key={faction} value={faction}>
+                {faction}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div>
           <label htmlFor={`${id}-source`}>Farm from</label>
           <select id={`${id}-source`} value={filters.source} onChange={setFilter('source')}>
             <option value="">Anywhere</option>
@@ -154,21 +169,29 @@ export default function FarmingCalculator({ combatType }) {
           </button>
         </p>
       )}
-      {filters.query && matches.length > 0 && matches.length <= QUICK_PICKS && (
-        <ul className={styles.quickPicks} aria-label={`Matching ${noun}s`}>
-          {matches.map((match) => (
-            <li key={match.key}>
-              <button
-                type="button"
-                className={styles.chip}
-                aria-pressed={match === unit}
-                onClick={() => chooseUnit(match.key)}
-              >
-                {match.name}
-              </button>
-            </li>
-          ))}
-        </ul>
+      {filtering && matches.length > 0 && (
+        <>
+          <ul className={styles.unitCards} aria-label={`Matching ${noun}s`}>
+            {cards.map((match) => (
+              <li key={match.key}>
+                <button
+                  type="button"
+                  className={styles.unitCard}
+                  aria-pressed={match === unit}
+                  onClick={() => chooseUnit(match.key)}
+                >
+                  <Portrait key={match.key} unit={match} size={36} />
+                  <span>{match.name}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          {matches.length > CARDS && (
+            <button type="button" className={styles.linkButton} onClick={() => setShowAll((value) => !value)}>
+              {showAll ? `Show the first ${CARDS}` : `Show all ${matches.length}`}
+            </button>
+          )}
+        </>
       )}
 
       <p>
@@ -204,7 +227,12 @@ export default function FarmingCalculator({ combatType }) {
           ))}
         </select>
       </div>
-      {remaining !== null && <p>Shards remaining: {remaining}</p>}
+      {remaining !== null && (
+        <>
+          <p>Shards remaining: {remaining}</p>
+          <StarProgress remaining={remaining} />
+        </>
+      )}
 
       <p>How many shards?</p>
       <div className={styles.field}>
@@ -240,9 +268,22 @@ export default function FarmingCalculator({ combatType }) {
       <div className={styles.result} aria-live="polite">
         {unit && (
           <>
-            <p>
-              {Noun}: {unit.name}
-            </p>
+            <div className={styles.unitHeader}>
+              <Portrait key={unit.key} unit={unit} size={64} />
+              <div>
+                <p>
+                  {Noun}: {unit.name}
+                </p>
+                <ul className={styles.tags} aria-label="Tags">
+                  <li>{SIDE_LABELS[unit.alignment]}</li>
+                  <li>{ROLE_LABELS[unit.role]}</li>
+                  {unit.leader && <li>Leader</li>}
+                  {unit.factions.map((faction) => (
+                    <li key={faction}>{faction}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
             <p>Location: {locationText(unit) || 'unknown'}</p>
             {unit.formerNodes.length > 0 && (
               <p className={styles.hint}>
@@ -288,7 +329,22 @@ export default function FarmingCalculator({ combatType }) {
           <p className={styles.hint}>Choose a star level to see how long it takes.</p>
         )}
         {result && (
-          <ShareButton key={location.pathname + location.search} title={`${unit.name}: days to 7 stars`} />
+          <div className={styles.actions}>
+            <ShareButton key={inputs} title={`${unit.name}: days to 7 stars`} />
+            <div className={styles.share}>
+              <button type="button" className={styles.button} onClick={addToQueue}>
+                Add to farming queue
+              </button>
+              <p className={styles.hint} role="status">
+                {queued?.inputs === inputs && (
+                  <>
+                    {queued.updated ? 'Updated in' : 'Added to'} your farming queue ({queued.count}{' '}
+                    {queued.count === 1 ? 'unit' : 'units'}). <Link to="/queue">See the queue</Link>
+                  </>
+                )}
+              </p>
+            </div>
+          </div>
         )}
       </div>
     </>

@@ -4,6 +4,7 @@ import { calculateCrystals } from '../calculators/crystals.js';
 import { parseWholeNumber } from '../calculators/input.js';
 import rewards from '../data/rewards.json';
 import styles from '../styles/Form.module.css';
+import { useRememberedInputs } from '../remember.js';
 import { useQueryState } from '../urlState.js';
 
 const LEAGUE_ORDER = ['Carbonite', 'Bronzium', 'Chromium', 'Aurodium', 'Kyber'];
@@ -20,6 +21,7 @@ const number = new Intl.NumberFormat('en-US');
 export default function Crystals() {
   // In the URL, so the address is a share link: #/crystals?fleet=12&tb=30&gac=2&league=Kyber&division=1
   // Values that don't fit the reward tables (an old or edited link) fall back to the defaults.
+  useRememberedInputs('crystals');
   const location = useLocation();
   const [fleetRank, setFleetRank] = useQueryState('fleet');
   const [tbParam, setTbStars] = useQueryState('tb');

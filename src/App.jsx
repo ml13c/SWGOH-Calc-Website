@@ -8,6 +8,7 @@ import Characters from './pages/Characters.jsx';
 import Contact from './pages/Contact.jsx';
 import Crystals from './pages/Crystals.jsx';
 import Home from './pages/Home.jsx';
+import Queue from './pages/Queue.jsx';
 import Relics from './pages/Relics.jsx';
 import Ships from './pages/Ships.jsx';
 import { formatDate } from './format.js';
@@ -36,6 +37,7 @@ export default function App() {
           <Route path="/characters/:unitKey?" element={<Characters />} />
           <Route path="/relics" element={<Relics />} />
           <Route path="/ships/:unitKey?" element={<Ships />} />
+          <Route path="/queue" element={<Queue />} />
           <Route path="/crystals" element={<Crystals />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<Navigate to="/" replace />} />

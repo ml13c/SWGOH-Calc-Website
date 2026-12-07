@@ -4,6 +4,7 @@ import { parseWholeNumber } from '../calculators/input.js';
 import { calculateRelics } from '../calculators/relics.js';
 import relics from '../data/relics.json';
 import styles from '../styles/Form.module.css';
+import { useRememberedInputs } from '../remember.js';
 import { useQueryState } from '../urlState.js';
 
 const LEVELS = Object.keys(relics.levels)
@@ -15,7 +16,8 @@ const DESIRED_OPTIONS = LEVELS.slice(1).map(String);
 const number = new Intl.NumberFormat('en-US');
 
 export default function Relics() {
-  // In the URL, so the address is a share link: #/relics?from=5&to=9&refresh=1
+  // In the URL, so the address is a share link (#/relics?from=5&to=9&refresh=1), and saved for next visit.
+  useRememberedInputs('relics');
   const location = useLocation();
   const [currentParam, setCurrent] = useQueryState('from');
   const [desiredParam, setDesired] = useQueryState('to');

@@ -8,6 +8,7 @@ const LINKS = [
   { to: '/characters', label: 'Characters', icon: 'body' },
   { to: '/relics', label: 'Relics', icon: 'doughnut' },
   { to: '/ships', label: 'Ships', icon: 'plane' },
+  { to: '/queue', label: 'Farming Queue', short: 'Queue', icon: 'listCheck' },
   { to: '/crystals', label: 'Crystal Income', short: 'Crystals', icon: 'sketch' },
   { to: '/contact', label: 'Contact', icon: 'envelope' },
 ];

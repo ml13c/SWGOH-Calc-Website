@@ -51,7 +51,11 @@
 .field select,
 .field input,
 .filters select,
-.filters input {
+.filters input,
+.addForm select,
+.addForm input,
+.queueInputs select,
+.queueInputs input {
   min-height: 2.25em;
   padding: 0.15em 0.4em;
   border-radius: 4px;
@@ -68,8 +72,12 @@
   .field input,
   .filters select,
   .filters input,
+  .addForm select,
+  .addForm input,
+  .queueInputs select,
+  .queueInputs input,
   .button,
-  .chip {
+  .unitCard {
     min-height: 44px;
   }
 
@@ -124,32 +132,131 @@
   cursor: pointer;
 }
 
-.quickPicks {
-  display: flex;
-  flex-wrap: wrap;
+/* Matching units as cards with portraits. */
+.unitCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
   gap: 0.4rem;
+  max-width: 48rem;
   margin: 0.4rem 0;
   list-style: none;
 }
 
-.chip {
-  padding: 0.35em 0.9em;
+.unitCard {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.25em 0.75em 0.25em 0.3em;
   border: 1px solid rgb(201, 206, 57);
   border-radius: 999px;
   background: #12171e;
   color: #fff;
   font: inherit;
   font-size: 0.95rem;
+  text-align: left;
   cursor: pointer;
 }
 
-.chip:hover,
-.chip[aria-pressed='true'] {
+.unitCard:hover,
+.unitCard[aria-pressed='true'] {
   background: rgb(201, 206, 57);
   color: #000;
 }
 
-/* ---- Share ---- */
+/* ---- Portraits ---- */
+
+.portrait,
+.portraitPlaceholder {
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #12171e;
+}
+
+.portrait {
+  object-fit: cover;
+}
+
+.portraitPlaceholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #3a4250;
+  color: #8a919c;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.unitHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.25rem 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.2rem;
+  list-style: none;
+}
+
+.tags li {
+  padding: 0.05em 0.6em;
+  border: 1px solid #3a4250;
+  border-radius: 999px;
+  background: #12171e;
+  font-size: 0.85rem;
+}
+
+/* ---- Progress toward 7 stars ---- */
+
+.progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+  max-width: 32rem;
+  margin: 0.3rem 0;
+}
+
+.progressTrack {
+  position: relative;
+  flex: 1 1 12rem;
+  height: 0.8rem;
+  overflow: hidden;
+  border: 1px solid rgb(201, 206, 57);
+  border-radius: 999px;
+  background: #12171e;
+}
+
+.progressFill {
+  height: 100%;
+  background: rgb(201, 206, 57);
+}
+
+/* Where each star level starts. */
+.progressTick {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #5a6270;
+}
+
+.progressText {
+  font-size: 0.9rem;
+  color: #d8d9dc;
+}
+
+/* ---- Share and add to queue ---- */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}
 
 .share {
   margin-top: 1rem;
@@ -182,4 +289,104 @@
   min-height: 44px;
   padding: 0.2em 0.4em;
   font-size: 16px;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.button:disabled:hover {
+  background: #12171e;
+  color: #fff;
+}
+
+/* ---- Farming queue ---- */
+
+.addForm {
+  display: grid;
+  grid-template-columns: minmax(12rem, 2fr) repeat(2, minmax(6rem, 1fr)) auto;
+  align-items: end;
+  gap: 0.5rem 0.75rem;
+  max-width: 48rem;
+  margin: 0.75rem 0;
+}
+
+.addForm > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.addForm select,
+.addForm input {
+  width: 100%;
+}
+
+.queueHeading {
+  margin-top: 0.75rem;
+}
+
+.queueList {
+  max-width: 40rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: queue;
+}
+
+.queueItem {
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #3a4250;
+  border-radius: 12px;
+  background: rgba(18, 23, 30, 0.85);
+}
+
+ol > .queueItem {
+  counter-increment: queue;
+}
+
+ol > .queueItem .unitHeader p:first-child::before {
+  content: counter(queue) '. ';
+  color: rgb(201, 206, 57);
+}
+
+.queueItem a {
+  color: #fff;
+}
+
+.queueDetails {
+  font-size: 0.9rem;
+  color: #d8d9dc;
+}
+
+.queueInputs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+}
+
+.queueInputs input {
+  width: 5.5rem;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .addForm {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .addForm > div:first-child,
+  .addForm button {
+    grid-column: 1 / -1;
+  }
 }
